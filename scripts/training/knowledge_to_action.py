@@ -36,7 +36,7 @@ def _training_dir():
     for _c in cands:
         if os.path.isdir(_c):
             return _c
-    return os.path.join(str(_home), "AppData", "Local", "openamer", "scripts", "training")
+    return os.path.join(str(_home), "AppData", "Local", "openamer-laptop", "scripts", "training")
 
 
 T = _training_dir()
@@ -84,6 +84,42 @@ def experiment_lora_rank():
             "measurable": True, "artifact": art}
 
 
+def _legacy_experiment_lora_rank():
+    """Retired 30.11.2026 — kept only as the record of what it used to do."""
+    import urllib.request
+    losses = {}
+    # We can't easily change LoRA rank at runtime (needs rebuild).
+    # Instead: measure the CURRENT r=16 performance as baseline, log for later A/B.
+    #
+    # Retry contract (fixed 20.09.2026): a single 5s attempt reported
+    # "server down" whenever the tool server was mid-restart (live evidence:
+    # 2026-09-20T07:46:21, right after the desktop relaunch at 07:39:50 —
+    # a curl seconds later answered {"status":"alive","tools":9}). One refused
+    # connection during a rebind is not "server down"; it is a retry miss, and
+    # it burned a whole rotation slot. Probe a few times with backoff.
+    h = None
+    last_err = None
+    for _attempt in range(3):
+        try:
+            req = urllib.request.Request(LIVE + "/health")
+            h = json.load(urllib.request.urlopen(req, timeout=5))
+            break
+        except Exception as e:
+            last_err = e
+            time.sleep(2 * (_attempt + 1))
+    try:
+        if h is None:
+            raise last_err
+        return {
+            "action": "LoRA rank experiment: baseline recorded (r=16 live)",
+            "result": f"current server: {h.get('tools')} tools, loss history in meta_state",
+            "measurable": True,
+            "next": "when GPU training runs next, try r=8 variant and compare loss-drop",
+        }
+    except Exception as e:
+        return {"action": "LoRA rank experiment", "result": f"server down: {e}",
+                "measurable": False}
+
 def experiment_predict_world():
     """Insight: 'project future states'. Add a prediction to the world model.
 
@@ -114,18 +150,91 @@ def experiment_predict_world():
                 "result": "no prediction-free fact available",
                 "measurable": False}
 
+    # Projection identity is the projected event itself. It must not be wrapped
+    # in an "If '...' recurs" shell: world_model_guard refuses every edge whose
+    # text contains "recurs" (self-quotation), and CONTENT_MARKERS rejects a
+    # cause starting with "If '". Measured 2026-12-08: the previous shell form
+    # was refused on every cycle since the guard shipped on 2026-12-02, while
+    # this function ignored observe()'s return value and logged
+    # "added PREDICTION edge" anyway -- 6 false successes in the last 30 cycles
+    # and zero admitted predictions since 2026-10-31.
+    # A failure NOTICE is not a state transition (measured 2026-12-09).
+    # 26 of 47 facts in the live store are cron exit notices whose effect is
+    # "produced no result in this run / stays stale until a run succeeds".
+    # Projecting one produced a tautology: the "prediction" simply restated the
+    # error it was built from. Its text varies only by JOB NAME, so _cycle_sig
+    # never repeated, the experiment never stalled, and it absorbed 12 of 12
+    # consecutive cycles -- a heartbeat dressed as an experiment. Only facts
+    # carrying a checkable consequence may be projected.
+    _NOTICE_MARKS = ("produced no result", "stays stale",
+                     "no result in this run", "exited with an error")
+    checkable = [e for e in sources
+                 if not any(m in (e.get("effect") or "").lower()
+                            for m in _NOTICE_MARKS)]
+    # Fixture text is not experience either (measured 2026-12-13). A hand probe
+    # wrote `test cause -> test effect` into the LIVE store on 2026-10-18. The
+    # admission gate refuses that text, so it can never be re-added -- but it
+    # was already a fact and sat at the head of the projection queue. It
+    # absorbed 3 consecutive cycles (measurable:false, `guard refused
+    # projection`) and would have done so for ever: this arm never deletes, so
+    # a fixture row does not age out. Skipping fixtures here is the durable
+    # half of the fix; the row itself was purged from the store (backup
+    # world_model.jsonl.bak-kta-fixture-*). Same reasoning as the notice filter
+    # above: only text with a checkable consequence may be projected.
+    _FIXTURE_MARKS = ("test cause", "test effect", "test health edge",
+                      "dummy ", "placeholder", "pytest-17")
+    checkable = [e for e in checkable
+                 if not any(m in (e.get("cause") or "").lower()
+                            for m in _FIXTURE_MARKS)]
+    if not checkable:
+        # Constant by design: the count is the only thing that can move, and a
+        # moving digit must not make a frozen experiment look alive.
+        return {"action": "world-model prediction",
+                "result": "no checkable fact: newest facts are failure notices",
+                "measurable": False}
+    sources = checkable
+
     already = {e.get("cause", "") for e in edges if e.get("kind") == "prediction"}
+    # Pre-flight every candidate through the SAME gate observe() uses (measured
+    # 2026-12-13). The arm used to take the newest unprojected fact blind, then
+    # report `measurable:false` when observe() refused it. Because this arm
+    # never deletes, one unprojectable fact at the head of the queue (a leaked
+    # fixture, then a raw chat transcript stored as cause/effect) absorbed the
+    # cycle on every retry: 3 identical refusals, STALL_LIMIT reached, arm
+    # retired for 6h, then the same row refused again. The gate's own verdict is
+    # the only honest selector -- walk back to the newest fact that would
+    # actually be admitted, and report how many unprojectable rows were passed
+    # over, so the queue's junk is visible instead of silent.
+    # The guard module lives in scripts/, one level above the training dir, so
+    # it needs the same path bootstrap world_model.py uses (a bare `import
+    # world_model_guard` fails from here: only scripts/training is on sys.path).
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import world_model_guard
     picked = None
+    refused_by_gate = []
     for e in reversed(sources):        # newest fact first
-        if f"If '{e['cause'][:80]}' recurs" not in already:
-            picked = e
-            break
+        if e["cause"][:200] in already:
+            continue
+        candidate_effect = f"expect: {(e.get('effect') or '')[:180]}"
+        ok, why = world_model_guard.verdict(e["cause"][:200], candidate_effect)
+        if not ok:
+            refused_by_gate.append((e["cause"][:60], why))
+            continue
+        picked = e
+        break
     if picked is None:
+        if refused_by_gate:
+            return {"action": "world-model prediction",
+                    "result": (f"no projectable fact: {len(refused_by_gate)} "
+                               f"unprojected facts refused by the gate "
+                               f"(first: {refused_by_gate[0][1]} on "
+                               f"'{refused_by_gate[0][0][:40]}')"),
+                    "measurable": False}
         return {"action": "world-model prediction",
                 "result": "every recent fact already has a projection",
                 "measurable": False}
 
-    cause = picked["cause"]
+    cause = picked["cause"][:200]
     effect = picked.get("effect", "")
     # Do not observe when the effect is empty — a prediction with no
     # consequence attached carries no information and only pads the store.
@@ -134,26 +243,101 @@ def experiment_predict_world():
                 "result": f"latest fact '{cause[:60]}' has no effect recorded",
                 "measurable": False}
 
-    world_model.observe(
-        f"If '{cause[:80]}' recurs",
-        f"expect: {effect[:80]}",
+    res = world_model.observe(
+        cause,
+        f"expect: {effect[:180]}",
         kind="prediction",
         confidence=0.6,
     )
+    if res is None:
+        # The admission guard refused the projection. Report that honestly
+        # instead of claiming an edge that does not exist in the store.
+        return {"action": "world-model prediction (refused by guard)",
+                "predicted_from": cause[:100],
+                "result": f"guard refused projection for '{cause[:60]}'",
+                "measurable": False}
     return {"action": "world-model: added PREDICTION edge (from an observed fact)",
             "predicted_from": cause[:100],
-            "result": f"If '{cause[:80]}' recurs, expect {effect[:80]}",
+            "result": f"from '{cause[:60]}' expect {effect[:80]}",
             "measurable": True}
+
+def _buffer_probe(n_recent=20):
+    """Content-based churn probe for a SATURATED buffer.
+
+    Why this exists (2026-12-07): with the buffer pinned at its cap, the old
+    measurement could only ever return "at cap 300/300". That string is a
+    constant, so `_cycle_sig` was a constant, so this experiment stalled and was
+    re-tried every 6h forever (36 identical repeats observed) — a measurement
+    that could not move had no discriminating power left. At cap the useful
+    question is not "how full" but "is anything NEW still entering", because a
+    saturated buffer that stopped receiving examples is a DEAD upstream
+    producer (internet_learner / session export), and training on it silently
+    re-learns the same 300 rows.
+
+    mtime is useless here: enforce_cap rewrites the file on every call, so the
+    timestamp always looks fresh. Only the CONTENT can prove churn.
+    """
+    import hashlib
+    buf_file = os.path.join(T, "online_buffer.jsonl")
+    recent = []
+    if os.path.exists(buf_file):
+        with open(buf_file, encoding="utf-8") as f:
+            rows = f.readlines()
+        for line in rows[-n_recent:]:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                d = json.loads(line)
+            except Exception:
+                continue
+            key = (str(d.get("u", "")) + "\x00" + str(d.get("a", ""))).encode()
+            recent.append(hashlib.sha1(key).hexdigest()[:8])
+    probe_file = os.path.join(T, ".kta_buffer_probe.json")
+    prev = None
+    prev_ts = 0.0
+    prev_since = 0.0
+    if os.path.exists(probe_file):
+        try:
+            with open(probe_file, encoding="utf-8") as f:
+                probe = json.load(f)
+            prev = probe.get("recent")
+            prev_ts = float(probe.get("checked_at") or 0)
+            prev_since = float(probe.get("unchanged_since") or 0)
+        except Exception:
+            prev, prev_ts, prev_since = None, 0.0, 0.0
+    # Only compare when the tail window has the same size, otherwise a short
+    # file would report every row as "new".
+    if prev and len(prev) == len(recent) and recent:
+        new = sum(1 for x in recent if x not in set(prev))
+    else:
+        new = None
+    # How long has this tail been identical? A batch producer appends every
+    # ~30min, so two probes minutes apart can show new == 0 while the upstream
+    # is perfectly alive (measured 20.12.26: 8 of 589 runs said "FROZEN /
+    # producer appears idle", every one of them with an inter-check gap of
+    # 0.1h, while online_learning.py --loop kept appending +50 rows). The span
+    # is the evidence; a single short interval is not.
+    now_ts = time.time()
+    if new == 0:
+        since = prev_since or prev_ts or now_ts
+    else:
+        since = now_ts
+    try:
+        tmp = probe_file + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"recent": recent, "checked_at": now_ts,
+                       "unchanged_since": since}, f)
+        os.replace(tmp, probe_file)
+    except Exception:
+        pass
+    return recent, new, prev_ts, since
+
 
 def experiment_tune_buffer():
     """Insight from self-improvement: buffer cap tuning. Measure + enforce cap."""
     buf_file = os.path.join(T, "online_buffer.jsonl")
-    # The file is only opened when it exists - a ``with`` block cannot be
-    # used inside a conditional expression without making the open eager.
-    n = 0
-    if os.path.exists(buf_file):
-        with open(buf_file, encoding="utf-8") as _fh:
-            n = sum(1 for _ in _fh)
+    n = sum(1 for _ in open(buf_file, encoding="utf-8")) if os.path.exists(buf_file) else 0
     # Cap is enforced on EVERY append via buffer_store (single source of truth).
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -165,7 +349,27 @@ def experiment_tune_buffer():
         #  e.g. 138/300 — a measurement that did not measure.)
         fill = f"{n}/{cap}"
         if n >= cap:
-            state = f"buffer at cap {fill} — trim enforced on every write"
+            # Saturated: fill is a constant, so measure CHURN instead.
+            _, new, prev_ts, unchanged_since = _buffer_probe()
+            age_h = ((time.time() - prev_ts) / 3600.0) if prev_ts else 0.0
+            span_h = ((time.time() - unchanged_since) / 3600.0) if unchanged_since else 0.0
+            # A tail that has not moved for STALL_H hours is a stalled producer.
+            # Below that, "unchanged" is just the sampling window.
+            STALL_H = 3.0
+            if new is None:
+                verdict = ("BASELINE — tail window recorded, churn measurable next cycle")
+            elif new == 0 and span_h < STALL_H:
+                verdict = (f"UNCHANGED — tail identical for {span_h:.1f}h "
+                           f"(last check {age_h:.1f}h ago); below the {STALL_H:.0f}h "
+                           f"stall span, producer appends in batches → not a stall yet")
+            elif new == 0:
+                verdict = (f"FROZEN — no new example entered the tail for "
+                           f"{span_h:.1f}h (last check {age_h:.1f}h ago), "
+                           f"producer is stalled")
+            else:
+                verdict = (f"CHURNING — {new} new examples in the last 20 since the "
+                           f"last check {age_h:.1f}h ago")
+            state = f"buffer at cap {fill} — {verdict}"
         else:
             state = (f"buffer at {fill} ({cap - n} slots free) — "
                      f"trim enforced on every write")
@@ -199,32 +403,32 @@ def experiment_competitor_gap():
     competitors = []
     # Our OWN output is not competitor intelligence (24.12.26). Live: this
     # function's signal row was "only local capability gap audit for competitor
-    # adoption — ## Ergebnis: <German audit text>", a previous knowledge-to-
-    # action verdict that a writer put back into the buffer. It carried no
-    # capability, classified as off-subject, and consumed the arm's slot one
-    # cycle short of arming a 6h stall (repeats was already 2). Measured over
-    # the 13 competitor rows read that day: 1 hit and that hit IS the signal
-    # -> 0 mis-maps; see buffer_store._SELF_OUTPUT_MARKERS for the 59,804-row
-    # precision measurement, which also refuses it at write time.
+    # adoption — ## Ergebnis: <German audit text>", i.e. a previous knowledge-to-
+    # action verdict that some writer put back into the buffer. It carried no
+    # capability, was classified `off-subject`, and consumed the arm's slot —
+    # one cycle short of arming a 6h stall (repeats was already 2). Measured
+    # over the 13 competitor rows read today: 1 hit and that hit IS the signal
+    # -> 0 mis-maps; over 6 corpora / 59,804 rows the same marker scores 0
+    # false positives outside our own text (see buffer_store._SELF_OUTPUT_MARKERS,
+    # which now also refuses it at write time).
     _SELF_ECHO_MARKERS = ("capability gap audit",)
     self_echo_skipped = 0
     buf_file = os.path.join(T, "online_buffer.jsonl")
     if os.path.exists(buf_file):
-        with open(buf_file, encoding="utf-8") as _fh:
-            for line in _fh:
-                line = line.strip()
-                if not line:
-                    continue
-                try:
-                    d = json.loads(line)
-                except Exception:
-                    continue
-                text = (d.get("u", "") + " " + d.get("a", "")).lower()
-                if any(m in text for m in _SELF_ECHO_MARKERS):
-                    self_echo_skipped += 1
-                    continue
-                if any(k in text for k in signal_keys):
-                    competitors.append(d)
+        for line in open(buf_file, encoding="utf-8"):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                d = json.loads(line)
+            except Exception:
+                continue
+            text = (d.get("u", "") + " " + d.get("a", "")).lower()
+            if any(m in text for m in _SELF_ECHO_MARKERS):
+                self_echo_skipped += 1
+                continue
+            if any(k in text for k in signal_keys):
+                competitors.append(d)
     if not competitors:
         return {"action": "competitor gap analysis",
                 "result": "no competitor data yet", "measurable": False}
@@ -256,6 +460,31 @@ def experiment_competitor_gap():
                     _seen.add(_ik[:60])
     except OSError:
         pass
+
+    # --- DRY PIPE: nothing new to analyse is NOT a measurement (19.12.26) --
+    # Live: 19/19 competitor rows were already in kta_log (0 unseen in the 12-row
+    # window), so the fallback below re-analysed the newest row, printed the same
+    # "signal NOT mappable" line for the 13th time since 04.11.26, accrued this
+    # arm's own stall (repeats=2, and 3 arms the 6h cooldown) and -- because it
+    # still returned measurable=True -- SUPPRESSED the bounded fallback in
+    # run_cycle() that would let a live arm measure. A cycle therefore logged a
+    # non-result while other arms sat idle. Re-reading a row the log already
+    # holds is not new evidence about the competitor; saying so is the honest
+    # verdict and hands the slot to an arm that can still measure.
+    _unseen = [c for c in competitors[-12:]
+               if (c.get("a") or "").strip()[:60] not in _seen]
+    if not _unseen:
+        _newest = (competitors[-1].get("a") or "").strip()
+        return {"action": "competitor gap analysis",
+                "signal_candidates": len(competitors),
+                "self_echo_skipped": self_echo_skipped,
+                "insight_analyzed": _newest[:100],
+                "result": (f"no new competitor signal: all {len(competitors)} "
+                           f"competitor rows in the buffer are already in "
+                           f"kta_log, 0 unseen in the last 12; newest "
+                           f"'{_newest[:50]}' - pipe dry, no capability to "
+                           f"map (not a lexicon gap)"),
+                "measurable": False}
     latest = competitors[-1]
     for _cand in reversed(competitors[-12:]):
         if (_cand.get("a") or "").strip()[:60] not in _seen:
@@ -292,6 +521,24 @@ def experiment_competitor_gap():
         # `agent framework` already covers more precisely).
         ("multi-agent modes", "multi-agent orchestration"),
         ("multi-agent systems", "multi-agent orchestration"),
+        # Grown from a REAL signal (09.12.26): the competitor-intelligence row
+        #   "Architect AI agent systems around explicit multi-agent orchestration
+        #    with integrated monitoring and incident-management feedback loops,
+        #    rather than treating agents as isolated models."
+        # is a capability description (explicit orchestration layer + monitoring
+        # feedback), and the consumer reported it as unmappable -- a lexicon gap,
+        # not broken upstream. Re-measured over the 27 competitor rows this
+        # function reads today: `multi-agent orchestration` matches 11/27, and all
+        # 11 are paraphrases of THIS one claim (verified by reading the rows, not
+        # just counting) -> 0 mis-maps onto unrelated prose. The low discrimination
+        # is corpus duplication, not token sloppiness. The earlier 0/40 verdict
+        # above was correct for that day's corpus; the corpus changed, so the
+        # token is now supported. `orchestration` alone stays rejected (13/27,
+        # catches rows that state no orchestration capability).
+        # NOTE for the next reader: that 11-row cluster is the SAME insight learned
+        # ~11 times. A gap derived from it is one gap, not 11; the duplication is
+        # an upstream learner hygiene issue, not a lexicon problem.
+        ("multi-agent orchestration", "explicit multi-agent orchestration layer"),
         ("parallel agent", "parallel multi-agent execution"),
         ("spec-driven", "spec-driven development workflow"),
         ("executable spec", "spec -> executable-plan pipeline"),
@@ -338,6 +585,30 @@ def experiment_competitor_gap():
         # runtime", "local LLMs" prose) and never `local model` (0/47 rows, i.e.
         # a token the corpus does not support).
         ("local hardware", "on-device / local-hardware agent runtime"),
+        # Grown from a REAL signal (11.12.26): the 2026-architecture advice row
+        #   "For 2026 AI agent systems, prioritize production-proven architecture
+        #    patterns such as ReAct loops and multi-agent swarms, embedded within
+        #    a structured enterprise framework, rather than adopting experimental
+        #    architectures without operational guardrails."
+        # is a capability description (production-proven architecture patterns +
+        # operational guardrails), not cost/status/incident/code/nav: no currency
+        # amount, no dated phase, no destructive outcome, no constructor brace,
+        # no verbatim-repeated segment, and len 232 so the headline bound misses.
+        # Measured over the 24 competitor rows this function reads today (scoring
+        # `a` only, which is all `signal` ever is): `architecture pattern` matches
+        # 2 rows and BOTH are paraphrases of this one claim -> 0 mis-maps. The
+        # second row reads
+        #   "For production AI agents in 2026, prioritize proven architecture
+        #    patterns such as ReAct loops and multi-agent swarms, and define clear
+        #    structural boundaries for autonomy before selecting frameworks."
+        # i.e. the same insight learned twice, so 2 hits is corpus duplication,
+        # not token sloppiness. Rejected, all measured on the same 24:
+        #   `production-proven` 1/24, `enterprise framework` 1/24,
+        #   `operational guardrail` 1/24 (each reaches only the newer paraphrase,
+        #   so it would leave the older sibling unmappable);
+        #   `production` 2/24 and `swarm` 2/24 (same rows, but generic -- they
+        #   mis-map the moment another row says "production" or "swarm").
+        ("architecture pattern", "production-proven architecture patterns"),
         # Grown from a REAL signal (22.09.26, second one that day): the
         # competitor-intelligence row
         #   "Engineers who want an agent to autonomously plan, edit across files
@@ -427,32 +698,6 @@ def experiment_competitor_gap():
         # a reason to leave the capability sentence unmapped.
         ("emailed contract", "email/calendar agent integration (inbox + scheduling)"),
         ("schedule a meeting", "email/calendar agent integration (inbox + scheduling)"),
-        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
-        #   "An autonomous AI agent must analyze actual source code, commit
-        #    history, and semantic relationships rather than relying on static
-        #    file listings to derive meaningful technical insights."
-        # That IS a capability description (semantic source-code analysis over a
-        # repository: code + commit history + symbol relations), so the lexicon
-        # having no token for it is a lexicon gap (class 1), not broken upstream.
-        # Predicates all measured clean on that row, scoring `a` only (which is
-        # all `signal` ever is): echo 0.17 at 183 chars (the headline test needs
-        # echo >= 0.6 AND < 160), 0 currency amounts, no dated phase, no
-        # rogue/destructive outcome, no `new X({` constructor -- so the
-        # code-sample predicate above still wins for real samples -- and no
-        # verbatim-repeated nav segment.
-        # Measured over the 21 competitor rows this function reads today,
-        # scoring `a` only: `source code` 1/21 and that row IS this signal
-        # -> 0 mis-maps. Rejected on the same corpus: `actual source code` /
-        # `commit history` / `semantic relationships` 1/21 each (same row, but
-        # narrower or more brittle phrasings of one clause); `analyze source
-        # code` / `code intelligence` / `codebase` / `repository` /
-        # `static analysis` / `read code` / `code analysis` 0/21 (unsupported by
-        # the corpus); `autonomous ai agent` 1/21 (generic, mis-maps the moment
-        # another row describes any autonomous agent).
-        # The two-word phrase names the artefact analysed, the label names the
-        # capability. Longest-match selection is unaffected: no other token in
-        # this tuple matches the row.
-        ("source code", "semantic source-code analysis over repo history"),
         # Grown from a REAL signal (10.12.26): the competitor pipeline landed
         #   "Deciding what an authenticated user may do - enforcing at the data
         #    layer, preventing IDOR, and modelling roles without permission sprawl."
@@ -469,28 +714,49 @@ def experiment_competitor_gap():
         # moment another row merely mentions a permission), `authorization` /
         # `access control` / `rbac` / `policy` / `authz` 0/26 (the corpus does
         # not support them). The two-word phrase states the capability itself.
-        ("authenticated user", "authorization / access-policy layer"),        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
+        ("authenticated user", "authorization / access-policy layer"),
+        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
+        #   "An autonomous AI agent must analyze actual source code, commit
+        #    history, and semantic relationships rather than relying on static
+        #    file listings to derive meaningful technical insights."
+        # That IS a capability description (semantic source-code analysis over a
+        # repository: code + commit history + symbol relations), so the lexicon
+        # having no token for it is a lexicon gap (class 1), not broken upstream.
+        # Predicates all measured clean on that row, scoring `a` only (which is
+        # all `signal` ever is): echo 0.17 at 183 chars (the headline test needs
+        # echo >= 0.6 AND < 160), 0 currency amounts, no dated phase, no
+        # rogue/destructive outcome, no `new X({` constructor, no
+        # verbatim-repeated nav segment.
+        # Measured over the 21 competitor rows this function reads today:
+        #   `source code`             1/21 -> that row IS this signal, 0 mis-maps
+        #   `actual source code`     1/21, `commit history` 1/21,
+        #   `semantic relationships` 1/21 -> same row, but narrower or more
+        #   brittle phrasings of the same clause.
+        # Rejected, all measured over the same 21: `analyze source code` /
+        # `code intelligence` / `codebase` / `repository` / `static analysis` /
+        # `read code` / `code analysis` 0/21 (the corpus does not support them),
+        # and `autonomous ai agent` 1/21 (same row, but a generic phrase that
+        # mis-maps the moment another row describes any autonomous agent).
+        # The chosen two-word phrase names the artefact being analysed, the
+        # label names the capability. Longest-match selection is unaffected:
+        # no other token in this tuple matches the row.
+        ("source code", "semantic source-code analysis over repo history"),
+        # Live 13.12.26: the competitor pipeline landed a CHANGELOG row --
         #   "Jun 18, 2026 63% Token Reduction, /ask-matt, /writing-great-skills
         #    Skills v1.0 update: 63% token reduction, new routing skills,
         #    domain modeling & codebase design."
-        # The date + slug list is scrape chrome around a REAL capability
-        # sentence: a skills pack that cuts prompt tokens by routing a prompt
-        # to the one skill it needs instead of loading the whole index. So this
-        # is a lexicon gap (class 1), not a changelog blob to discard.
-        # Every predicate measured clean on that row: echo 0.12 at 162 chars
-        # (headline needs >= 0.6 AND < 160), no verbatim-repeated nav segment,
-        # 0 currency amounts, no dated phase, no rogue/destructive outcome, no
-        # `new X({` constructor.
-        # Measured over the 21 competitor rows the running cycle reads (scoring
-        # `a` only, which is all that `signal` ever is):
-        #   `routing skills` 1/21 -> that row IS this signal, 0 mis-maps
-        # Rejected, all measured on the same 21: `skill routing` 0 (word
-        # order), `routing layer` 0, `prompt routing` 0, `skills v1.0` 1 (the
-        # release label, not a capability), `token reduction` 1, `domain
-        # modeling` 1 and `codebase design` 1 (a claimed metric and two topic
-        # packs -- none of them names the dispatch mechanism behind the cut).
-        # The two-word phrase states the mechanism itself.
-        ("routing skills", "skill-routing layer (dispatch to one skill, not the whole index)"),
+        # Date + slug list is chrome around a REAL capability sentence. Every
+        # discriminator measured clean on that row: echo 0.12 (headline needs
+        # >= 0.6), len 162, no repeated nav segment, no currency, no dated
+        # phase, no incident, no constructor call. So it reached the lexicon.
+        # MEASURED over the live competitor rows: `routing skills` hits 1 row
+        # and that row IS this signal -> 0 mis-maps. Rejected, all measured on
+        # the same corpus: `skill routing` 0 rows (word order), `routing layer`
+        # 0, `prompt routing` 0, `token reduction` 1 but it names a claimed
+        # metric, not a mechanism, `domain modeling` 1 / `codebase design` 1
+        # but each names a topic pack, not the dispatch mechanism behind the
+        # claimed 63% cut.
+        ("routing skills", "skill-routing layer"),
         # Grown from a REAL signal (18.12.26): the competitor pipeline landed
         #   "In 2026 AI agent architecture, tools are the component that let
         #    agents act on and interact with external systems -- extending them
@@ -516,6 +782,33 @@ def experiment_competitor_gap():
         # `robust tool` 0/13, `act on external` 0/13, `actionable agent`
         # 0/13, `reasoning-only` 1/13 (a state, not the capability).
         ("tool integration", "tool-integration layer (agent acts on external systems)"),
+        # Grown from a REAL signal (13.12.26): the competitor pipeline landed
+        #   "While ChatGPT Plus and Pro subscriptions offer access to OpenAI's
+        #    latest AI models and premium features, higher-priced tiers greatly
+        #    expand what's included."
+        # That IS a capability/positioning sentence (tier-gated access to
+        # premium model features), not scrape chrome, so the lexicon having no
+        # token for it is a lexicon gap (class 1), not broken upstream.
+        # All six discriminators measured clean on that row, scoring `a` only
+        # (which is all `signal` ever is): echo 0.10 at 156 chars (the headline
+        # test needs echo >= 0.6 AND < 160), 0 currency amounts (so NOT the
+        # cost class -- the tiering is named, no price is quoted), no dated
+        # phase, no rogue/destructive outcome, no `new X({` constructor, no
+        # verbatim-repeated nav segment. Corpus-wide the structural predicates
+        # score 0/27, 0/27, 0/27, 0/27 over the same 27 competitor rows, so
+        # there was nothing to classify and the row had to reach the lexicon.
+        # MEASURED over those 27 rows: `premium features` 1/27 and that row IS
+        # this signal -> 0 mis-maps. It is the longest phrase that states what
+        # the higher tiers unlock, so longest-match selection cannot be
+        # shadowed by the short entries above.
+        # Rejected, all measured on the same 27: `subscription` 1/27 and
+        # `pro subscription` 1/27 and `chatgpt plus` 1/27 (same row, but the
+        # first is generic enough to mis-map the moment a competitor describes
+        # subscription billing at all, and the other two name a tier or a
+        # product, not the capability); `subscription tier` / `model access` /
+        # `paid tier` / `pricing tier` / `usage limit` / `free tier` all 0/27
+        # (the corpus does not support them).
+        ("premium features", "tier-gated access to premium model features"),
 
     )
     # --- the latest row may be an ARTICLE TITLE, not a capability description ---
@@ -561,8 +854,7 @@ def experiment_competitor_gap():
     stats = {"lines": 0, "tool_funcs": 0, "has_tools_pkg": False}
     ts_path = os.path.join(T, "tool_server.py")
     if os.path.exists(ts_path):
-        with open(ts_path, encoding="utf-8", errors="replace") as _fh1:
-            src = _fh1.read()
+        src = open(ts_path, encoding="utf-8", errors="replace").read()
         stats["lines"] = src.count("\n") + 1
         stats["tool_funcs"] = len(re.findall(r"^def t_\w+\(", src, re.M))
         # A bare `tools/` dir is NOT a package: T/tools holds the vendored
@@ -612,15 +904,18 @@ def experiment_competitor_gap():
     # lexicon content, which is not a predicate. The narrow set trips 1/40: this
     # row, 0 mis-maps, and it spares the `edit across files` row on lexicon content
     # alone -- verified by the test that pins exactly that ordering.
-        # A price TABLE is a cost datapoint even when it never says "bill"/"spend"
+    # A price TABLE is a cost datapoint even when it never says "bill"/"spend"
     # (measured 19.12.26): the row that stalled this arm 13x since 04.11.26 is
     # "Here is the graph: Here is Anthropic pricing data, priced per million
-    # tokens (MTok): Opus 4.5 $5/MTok ..." -- 9 currency amounts and the words
-    # pricing/MTok, but ZERO of bills/spend/spent, so the narrow set let a price
-    # table land on the lexicon-gap branch and claim the lexicon lacked a token.
-    # Widened set over the 19 competitor rows of the 300-row buffer: trips 1 row
-    # and that row IS this signal -> 0 mis-maps. Ordering is unchanged: the
-    # lexicon is tested FIRST, so a capability row that quotes prices still maps.
+    # tokens (MTok): Opus 4.5 $5/MTok ... Sonnet 4.5 $3/MTok ..." -- 9 currency
+    # amounts and the words pricing/MTok, but ZERO of bills/spend/spent, so the
+    # narrow money-word set let a price table land on the lexicon-gap branch and
+    # claim the lexicon was missing a token for it. Precision of the widened set
+    # over the 300-row buffer (19 competitor rows): trips 1 row and that row IS
+    # this signal -> 0 mis-maps; "pricing|price|MTok" occurs in no other row of
+    # the buffer, so no capability sentence is swallowed. Ordering is unchanged:
+    # the lexicon is tested FIRST, so a capability row that also quotes prices
+    # still maps onto its capability.
     _MONEY = re.compile(r"\b(bills?|spend|spent|pricing|price[sd]?|mtok)\b", re.I)
     is_cost_datapoint = len(_CUR.findall(signal)) >= 2 and bool(_MONEY.search(signal))
     # --- the latest row may be a PROJECT STATUS LOG, not a capability ---------
@@ -657,14 +952,23 @@ def experiment_competitor_gap():
     # in it -- so the lexicon having no token for it is CORRECT. It is not a
     # headline: its echo against its own source question is 0.17 at 100 chars, so
     # the headline discriminator (echo >= 0.6 AND len(a) < 160) leaves it alone.
+    # Measured over the 37 competitor rows this function reads (scoring `a` only,
+    # which is all `signal` ever is): `rogue` 1/37, `deleted` 1/37, `delete`
+    # 1/37, `scrambling` 1/37 -- every one a word FROM the report, which would map
+    # an incident onto a capability. `guardrail` 1/36 is a DIFFERENT row
+    # (VoltAgent), so it does not stand for this signal. `recovery` / `backup` /
+    # `permission` / `containment` / `rollback` / `destructive` / `audit` /
+    # `approval` / `action gate` / `human-in-the-loop` / `confirmation` /
+    # `deletion` are all 0/37 -- the corpus does not support them.
     # The chosen predicate is the measured one: an outcome word (rogue / runaway /
-    # destructive) THAT IS ALSO followed by a destructive verb. Measured 1/37 over
-    # the corpus and that row IS this signal -> 0 mis-maps. A bare incident NOUN
-    # (post-mortem / outage / breach) was measured 0/37 -- unsupported, so it is
-    # deliberately NOT written into the predicate; such a row stays an honest
-    # lexicon gap. Checked AFTER the lexicon, exactly like the cost and status
-    # predicates: a capability sentence that merely mentions a deletion still
-    # reaches the lexicon first.
+    # destructive) THAT IS ALSO followed by a destructive verb. Measured 1/37 and
+    # that row IS this signal -> 0 mis-maps and 0 rows the lexicon already maps
+    # are swallowed. A bare incident NOUN (post-mortem / outage / breach) was
+    # measured 0/37 -- unsupported, so it is deliberately NOT written into the
+    # predicate; a future such row stays an honest lexicon gap.
+    # Checked AFTER the lexicon, exactly like the cost and status predicates: a
+    # capability sentence that merely mentions a deletion still reaches the
+    # lexicon first (pinned by the ordering test).
     _INCIDENT = re.compile(
         r"\b(?:rogue|runaway|destructive)\b[^.]{0,60}"
         r"\b(?:deleted|deletes|wiped|destroy\w*|sabotag\w*)\b",
@@ -703,11 +1007,23 @@ def experiment_competitor_gap():
     #    "Translate English text to German",  model: "openai/gpt-6-luna",});
     #    const result = await supervisorAgent."
     # That is a DOCS CODE SAMPLE -- a constructor call with prose inside string
-    # literals -- so the lexicon having no token for it is CORRECT. Requiring the
-    # BRACE after the call paren is what makes it a snippet rather than prose
-    # that merely names a constructor. Measured 1/27 and that row IS this signal
-    # -> 0 mis-maps onto capability rows. Checked AFTER the lexicon, exactly like
-    # the cost/status/incident predicates.
+    # literals -- so the lexicon having no token for it is CORRECT. It is not a
+    # headline (echo 0.00 against its own question, so the discriminator above
+    # leaves it alone), not a cost datapoint (no currency amounts), not a status
+    # log (no dated phases) and not an incident (no destructive outcome).
+    # Measured over the 27 competitor rows this function reads (scoring `a` only,
+    # which is all `signal` ever is): the constructor-call predicate trips 1/27
+    # and that row IS this signal -> 0 mis-maps onto capability rows. Broader
+    # candidates rejected, all measured: bare code keywords
+    # (const/let/var/function/return/await/async/class) 1/27 but it is the same
+    # row via `await`, i.e. no extra reach and a much wider mis-map surface once
+    # prose says "return" or "class"; `import_stmt` 0/27, `any_arrow_fn` 0/27,
+    # `js_assign_new` 0/27 (the row assigns `Agent` directly, without const/let).
+    # Requiring the BRACE after the call paren is what makes it a snippet rather
+    # than prose that merely names a constructor.
+    # Checked AFTER the lexicon, exactly like the cost/status/incident
+    # predicates: a capability sentence that also shows a call still reaches the
+    # lexicon first (pinned by the ordering test).
     _CODE = re.compile(r"\bnew\s+[A-Z]\w*\s*\(\s*\{")
     is_code_snippet = bool(_CODE.search(signal))
     # --- the latest row may be a PAGE-TITLE / NAV SCRAPE, not a capability ---
@@ -720,18 +1036,23 @@ def experiment_competitor_gap():
     # repeated verbatim by the scrape. So the lexicon having no token for it is
     # CORRECT. It is not a headline by the measured discriminator: echo 0.57 at
     # 300 chars, where the headline test needs echo >= 0.6 AND len(a) < 160, and
-    # the 300-char truncation is exactly what pushes it out.
+    # the 300-char truncation is exactly what pushes it out. Not a cost datapoint
+    # (no currency amounts), not a status log (no dated phases), not an incident
+    # (no destructive outcome), not a code snippet (no constructor call).
     # Measured over the 26 competitor rows this function reads (scoring `a` only,
     # which is all `signal` ever is): a verbatim-repeated dash/semicolon-separated
-    # segment of >= 2 words trips 1/26 and that row IS this signal -> 0 mis-maps.
-    # Rejected, all measured over the same 26: a repeated 2-GRAM trips 3/26 (also
-    # the cost-table row and the OpenCode row, both of which DO carry a capability
-    # sentence -> mis-maps); a nav-prefix test (^(Home|Docs|Blog|...)) trips 1/26
-    # but depends on the scrape starting with the nav word, so "OpenCode | The
-    # open source coding agent ..." escapes it; a site-name-repeat test trips 2/26
-    # (the ANUS/Manus row, a real capability sentence). The verbatim repeated
-    # SEGMENT is what separates a breadcrumb from prose that merely repeats a
-    # product name. Checked AFTER the lexicon, like every other class predicate.
+    # segment of >= 2 words trips 1/26 and that row IS this signal -> 0 mis-maps
+    # onto capability rows. Rejected, all measured over the same 26: a repeated
+    # 2-GRAM trips 3/26 (also the cost-table row and the OpenCode row, both of
+    # which DO carry a capability sentence -> mis-maps); a nav-prefix test
+    # (^(Home|Docs|Blog|...) 1/26 but it depends on the scrape starting with the
+    # nav word, so "OpenCode | The open source coding agent ..." escapes it; a
+    # site-name-repeat test trips 2/26 (the ANUS/Manus row, a real capability
+    # sentence). The verbatim repeated SEGMENT is what separates a breadcrumb
+    # from prose that merely repeats a product name.
+    # Checked AFTER the lexicon, exactly like the cost/status/incident/code
+    # predicates: a capability sentence that also shows a breadcrumb still
+    # reaches the lexicon first (pinned by the ordering test).
     _NAV_SEP = re.compile(r"\s+[-\u2013\u2014|;]\s+")
     _nav_segs = [re.sub(r"[^a-z0-9 ]", "", s.lower()).strip()
                  for s in _NAV_SEP.split(signal)]
@@ -803,14 +1124,15 @@ def experiment_competitor_gap():
                   f"lexicon gap")
     elif is_incident_report:
         gap = (f"no mappable capability in latest signal ({measured}) — "
-               f"signal is an incident report (a rogue/destructive agent OUTCOME "
-               f"with a destructive verb), not a product capability description")
+               f"signal is an incident report (a rogue/destructive agent outcome), "
+               f"not a product capability description")
         fix = ("carry a capability sentence alongside the incident in the "
-               "competitor pipeline; an incident outcome is not a lexicon gap and "
+               "competitor pipeline; an incident report is not a lexicon gap and "
                "no token should be invented to map it onto one")
-        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — incident "
-                  f"report (rogue/destructive agent outcome), no capability "
-                  f"sentence to map; extraction-side gap, not a lexicon gap")
+        result = (f"signal NOT mappable: '{signal[:60]}' | {measured} — "
+                  f"incident report (agent outcome, no feature named), no "
+                  f"capability sentence to map; extraction-side gap, not a "
+                  f"lexicon gap")
     elif is_incident_consequence:
         gap = (f"no mappable capability in latest signal ({measured}) — "
                f"signal is incident consequence (FOLLOW-ON) commentary -- "
@@ -886,18 +1208,25 @@ def experiment_meta_insight():
 
     Fixed 23.09.26: this experiment used to READ meta_state, emit the string
     "increased exploration on the underused strategy" and write nothing. The
-    claim had no consumer — meta_learn.choose_strategy() had no exploration
-    parameter at all — so the cycle ran for weeks reporting an action it never
+    claim had no consumer - meta_learn.choose_strategy() had no exploration
+    parameter at all - so the cycle ran for weeks reporting an action it never
     took. It now writes exploration_bias=1.0 into meta_state.json, which
     choose_strategy() reads on its next call (and resets, so the boost is
     one-shot), and reports the use counts it actually acted on.
+
+    Ported into THIS copy 2026-10-10: the fix had landed in the repo and
+    openamer-agent trees but not in the installed one, so the running cycle was
+    still the log-only version while the repo's own tests asserted the fixed
+    behaviour. `tests/scripts/test_kta_meta_exploration.py` caught it - a test
+    the canonical gate did not run until the same day.
     """
     meta_state = os.path.join(T, "meta_state.json")
     if not os.path.exists(meta_state):
         return {"action": "meta-RL application", "result": "meta_state missing",
                 "measurable": False}
     try:
-        s = json.loads(Path(meta_state).read_text(encoding="utf-8"))
+        with open(meta_state, encoding="utf-8") as fh:
+            s = json.load(fh)
     except (json.JSONDecodeError, ValueError) as e:
         return {"action": "meta-RL application",
                 "result": f"meta_state unreadable: {str(e)[:80]}", "measurable": False}
@@ -906,13 +1235,14 @@ def experiment_meta_insight():
     fresh_uses = strategies.get("fresh", {}).get("uses", 0)
 
     # STALL GUARD (09.12.2026): strategy_stats.uses is written only by
-    # meta_learn.record_strategy_result, which had zero callers - so the counts
-    # were frozen, the condition below was permanently true, and this branch
-    # re-wrote the identical "wrote exploration_bias" lesson every cycle (62 of
-    # 71 rows in meta_lessons.jsonl were that one string). The bias was consumed
-    # and cleared by choose_strategy() while the forced strategy was never
-    # recorded, so the loop could not converge: a heartbeat reported as learning.
-    # Refuse to repeat a claim already made and name the cause instead.
+    # meta_learn.record_strategy_result, which had zero callers — so the counts
+    # were frozen at replay=3/fresh=1, the condition below was permanently
+    # true, and this branch re-wrote the identical "wrote exploration_bias"
+    # lesson on every cycle (62 of the 71 rows in meta_lessons.jsonl were that
+    # one string). The bias was consumed and cleared by choose_strategy() and
+    # the forced strategy was never recorded, so the loop could not converge:
+    # a heartbeat reported as learning. Refuse to repeat a claim that has
+    # already been made and name the root cause instead.
     _sig = f"replay={replay_uses} vs fresh={fresh_uses} uses"
     _seen = 0
     try:
@@ -923,10 +1253,10 @@ def experiment_meta_insight():
     except OSError:
         pass
     if _seen >= 3:
-        return {"action": "meta-RL: stalled - no bias written",
+        return {"action": "meta-RL: stalled — no bias written",
                 "result": (f"STALLED: '{_sig}' unchanged across {_seen} identical "
                            f"lessons; strategy_stats has no live writer, so forcing "
-                           f"the underused strategy can never add uses - root cause "
+                           f"the underused strategy can never add uses — root cause "
                            f"sits in meta_learn.record_strategy_result, not a new "
                            f"insight"),
                 "measurable": False}
@@ -939,8 +1269,16 @@ def experiment_meta_insight():
             json.dump(s, fh, indent=1)
         os.replace(_tmp, meta_state)
         lesson = (f"Meta-RL: replay={replay_uses} vs fresh={fresh_uses} uses; "
-                  f"wrote exploration_bias=1.0 — next meta_learn cycle forces '{underused}'")
-        log({"type": "meta_lesson", "lesson": lesson})
+                  f"wrote exploration_bias=1.0 -> next meta_learn cycle forces '{underused}'")
+        # Live fix 30.11.2026: this used to append to KTA_LOG, so 776 of the
+        # 3491 "cycles" in the cycle log were really meta-lesson rows with no
+        # ts, no question and no action — and self_model counted them as
+        # knowledge-to-action cycles. Lessons go to their own ledger.
+        _lesson_path = os.path.join(T, "meta_lessons.jsonl")
+        with open(_lesson_path, "a", encoding="utf-8") as _lf:
+            _lf.write(json.dumps({"ts": datetime.datetime.now().isoformat(),
+                                  "lesson": lesson},
+                                 ensure_ascii=False) + chr(10))
         return {"action": f"meta-RL: wrote exploration_bias=1.0 for '{underused}'",
                 "result": lesson, "measurable": True}
     return {"action": "meta-RL application",
@@ -1091,6 +1429,52 @@ EXPERIMENTS = [
     (["group", "group-state", "symmetry", "rotor", "lattice"], experiment_group_state),
 ]
 
+# Our OWN output is not an insight (class 7 "self-echo"). The buffer tail is
+# written by the chat-side lesson writer too, so a bare task order or a previous
+# experiment's verdict becomes the newest row and the cycle runs "on" it.
+# Measured 18.12.26 over the live 300-row buffer: '[kta]' 1/300,
+# '[self-improve]' 1/300, 'aufgabe, keine analyse' 2/300 -- every hit IS an echo
+# row (the same two orders), 0 capability rows. 'run without a user present',
+# 'openamer_tools', 'our tool surface', 'capability gap audit' measured 0/300 and
+# are kept as forward protection only.
+_SELF_OUTPUT_MARKERS = (
+    "[kta]", "[self-improve]", "aufgabe, keine analyse",
+    "run without a user present", "openamer_tools",
+    "our tool surface", "capability gap audit",
+)
+
+
+def _is_self_echo(question, answer):
+    blob = f"{question} {answer}".lower()
+    return any(m in blob for m in _SELF_OUTPUT_MARKERS)
+
+
+def _acted_questions():
+    """Questions that already have a record in kta_log.jsonl.
+
+    Measured 2026-12-26: the loop fed itself the NEWEST buffer row on every
+    cycle, so it re-asked one already-answered question 60+ times in a row
+    while 8 fresh internet insights sat in the same buffer and were never
+    acted on. The log is the memory of what has been consumed -- reading it
+    is what turns the buffer into a queue instead of a single stuck pointer.
+    """
+    acted = set()
+    path = KTA_LOG
+    try:
+        with open(path, encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    acted.add(str(json.loads(line).get("insight_question", ""))[:100])
+                except (json.JSONDecodeError, ValueError):
+                    continue
+    except OSError:
+        pass
+    return acted
+
+
 def find_latest_insight():
     """Find the most recent useful insight from the buffer.
 
@@ -1102,7 +1486,11 @@ def find_latest_insight():
     one damaged row must not stop the loop.
     """
     latest = None
+    fresh = None             # newest acceptable row not yet acted on (see return)
+    acted = _acted_questions()
+    fallback = None
     skipped = 0
+    echoed = 0
     path = os.path.join(T, "online_buffer.jsonl")
     with open(path, encoding="utf-8") as fh:
         for line in fh:
@@ -1116,10 +1504,152 @@ def find_latest_insight():
             u, a = d.get("u", ""), d.get("a", "")
             # skip template junk and short answers
             if len(a) > 50 and "sentence" not in a and "thinking process" not in a:
-                latest = {"question": u, "answer": a}
+                cand = {"question": u, "answer": a}
+                fallback = cand          # newest ACCEPTABLE row, echo or not
+                if _is_self_echo(u, a):
+                    echoed += 1
+                    continue
+                latest = cand
+                if str(u)[:100] not in acted:
+                    fresh = cand
     if skipped:
         print(f"[kta] skipped {skipped} unparsable buffer rows", flush=True)
-    return latest
+    if echoed:
+        print(f"[kta] skipped {echoed} self-echo rows (our own output, not insight)",
+              flush=True)
+    # Never return None when the buffer holds only echoes: an echo is a bad
+    # insight, no insight at all is a dead loop. An unacted question wins over
+    # the newest row: the buffer is a queue of knowledge, not a single quote.
+    if fresh is not None and fresh is not latest:
+        print("[kta] newest insight already acted on -- consuming newest unacted "
+              "insight instead", flush=True)
+    return fresh or latest or fallback
+
+STALL_FILE = os.path.join(T, ".kta_stall.json")
+STALL_LIMIT = 3   # identical outcome this many times in a row = stalled
+STALL_COOLDOWN_S = 6 * 3600  # ...then retried once, not retired for ever
+NOOP_LIMIT = 12              # identical forced probes in a row before the loop goes quiet
+NOOP_RECHECK_S = 6 * 3600    # ...then it looks again this often for a changed world
+
+
+def _experiment_is_live(rec: dict, now: float) -> bool:
+    """May this experiment run? A stall expires after STALL_COOLDOWN_S.
+
+    Skipping stalled experiments is what stops the log from filling with the
+    same row. Skipping them FOR EVER would be worse: a loop where every
+    experiment is stalled would never measure again, so nothing could ever
+    un-stall it -- a permanent, silent death that looks like a quiet healthy
+    system. The cooldown is the retry: quiet for hours, then one honest attempt.
+    """
+    at = rec.get("stalled_at")
+    return not at or (now - float(at)) > STALL_COOLDOWN_S
+
+
+def _cycle_sig(result):
+    """Identity of a cycle OUTCOME (not of its timestamp).
+
+    Digits are collapsed so an age counter inside `result` cannot make a
+    frozen experiment look fresh.
+    """
+    import hashlib
+    import re as _re
+    # A measurement that carries its own identity (artifact digest + run time)
+    # is compared by THAT, not by its prose. Without this, a genuine re-measure
+    # was invisible: lora_rank wrote 62 identical rows off a 10-day-old artifact,
+    # and when the probe finally re-ran and every loss value changed, the digits
+    # collapse below made the new numbers "not news" -- the experiment stayed
+    # stalled and the fresh measurement was never recorded as progress.
+    mid = result.get("measurement_id")
+    if mid:
+        # Keep the age-driven flags in the signature: when an artifact crosses
+        # the staleness line, "re-run me" IS a new finding even though the
+        # numbers have not moved yet.
+        payload_mid = {k: result.get(k) for k in
+                       ("measurement_id", "measurable", "stale", "needs_rerun")}
+        return hashlib.sha1(json.dumps(payload_mid, sort_keys=True).encode()).hexdigest()[:16]
+    payload = {k: result.get(k) for k in
+               ("measurable", "identified_gap", "proposed_fix",
+                "lesson", "stale", "needs_rerun")}
+    # digits carry counters, ages and caps; they are not part of an outcome
+    payload["action"] = _re.sub(r"[0-9]+", "#", str(result.get("action", ""))[:200])
+    payload["result"] = _re.sub(r"[0-9]+", "#", str(result.get("result", ""))[:200])
+    return hashlib.sha1(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def _load_stall():
+    try:
+        return json.load(open(STALL_FILE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _save_stall(state):
+    tmp = STALL_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=1, sort_keys=True)
+    os.replace(tmp, STALL_FILE)
+
+
+# --- cross-process lock -----------------------------------------------------
+# The operator layer runs this cycle from cron every 30 min, and a manual run
+# can land in the same second. Measured 2026-12-13 04:03: a forced run and the
+# cron run wrote two rows 9 s apart and then both did an unguarded
+# read-modify-write of .kta_stall.json — the second writer overwrote the first
+# writer's repeat counters, i.e. exactly the evidence that decides whether an
+# arm is stalled. Rotation (.kta_rotation) has the same shape. A lost update
+# here silently un-stalls an arm, so the log floods again.
+# O_EXCL lockfile: portable on Windows and Linux, no fcntl/msvcrt fork.
+LOCK_FILE = os.path.join(T, ".kta.lock")
+LOCK_STALE_S = 120.0     # a crashed holder must not wedge the loop for ever
+LOCK_WAIT_S = 10.0
+
+
+class _StallLock:
+    def __init__(self):
+        self.fd = None
+
+    def __enter__(self):
+        deadline = time.time() + LOCK_WAIT_S
+        while True:
+            try:
+                self.fd = os.open(LOCK_FILE, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.write(self.fd, str(os.getpid()).encode())
+                return self
+            except FileExistsError:
+                try:
+                    if time.time() - os.path.getmtime(LOCK_FILE) > LOCK_STALE_S:
+                        os.unlink(LOCK_FILE)   # holder died; break the lock
+                        continue
+                except OSError:
+                    continue
+                if time.time() > deadline:
+                    # Proceed unlocked rather than starve the loop, but say so:
+                    # an unrecorded lock miss would look like a clean cycle.
+                    print("[kta] WARNING: stall lock busy >10s, proceeding unlocked",
+                          flush=True)
+                    return self
+                time.sleep(0.05)
+
+    def __exit__(self, *exc):
+        if self.fd is not None:
+            try:
+                os.close(self.fd)
+            except OSError:
+                pass
+            try:
+                os.unlink(LOCK_FILE)
+            except OSError:
+                pass
+        return False
+
+
+def _run_arm_once(experiment):
+    """Run one arm, turning a crash into an ordinary non-measuring result."""
+    try:
+        return experiment()
+    except Exception as e:
+        return {"action": experiment.__name__, "result": f"error: {str(e)[:100]}"}
+
 
 def kta_cycle():
     """One knowledge-to-action cycle."""
@@ -1133,25 +1663,118 @@ def kta_cycle():
     # find matching experiment
     # ROTATION: run a different experiment each time (round-robin)
     rot_file = os.path.join(T, ".kta_rotation")
-    n = 0
-    if os.path.exists(rot_file):
-        with open(rot_file, encoding="utf-8") as _fh2:
-            n = int(_fh2.read().strip() or 0)
-    with open(rot_file, "w", encoding="utf-8") as f:
-        f.write(str(n + 1))
-    # topic hit on the QUESTION wins; the round-robin still
-    # guarantees every arm gets reached (fixed 23.09.26)
-    q = insight["question"].lower()
-    experiment = next((fn for keys, fn in EXPERIMENTS
-                       if any(re.search(r"\b" + re.escape(k) + r"\b", q)
-                              for k in keys)), None)
-    if experiment is None:
-        experiment = EXPERIMENTS[n % len(EXPERIMENTS)][1]
+    # Selection is locked; the experiment itself is NOT (a LoRA probe can run
+    # for minutes and must not block the next cron tick).
+    with _StallLock():
+        n = 0
+        if os.path.exists(rot_file):
+            n = int(open(rot_file, encoding="utf-8").read().strip() or 0)
+        with open(rot_file, "w", encoding="utf-8") as f:
+            f.write(str(n + 1))
+        stall = _load_stall()
+        now = time.time()
+        live = [e for _, e in EXPERIMENTS if _experiment_is_live(stall.get(e.__name__, {}), now)]
+        forced = False
+        if not live:
+            # NO-OP GATE (measured 2026-12-26): since 2026-12-15 every cycle was a
+            # forced probe and each arm answered with the signature it had given
+            # before: about 20 identical rows a day and no new measurement in 13
+            # days. A forced probe that reproduces the arm's own signature is a
+            # heartbeat, not an experiment, so they are counted; after NOOP_LIMIT
+            # in a row the loop looks only every NOOP_RECHECK_S. A stalled arm can
+            # still be un-stalled by the world moving underneath it -- it just does
+            # not need 48 looks a day to notice.
+            _streak = int(stall.get("@noop_streak", 0) or 0)
+            _noop_at = float(stall.get("@noop_at", 0) or 0)
+            if _streak >= NOOP_LIMIT and (now - _noop_at) < NOOP_RECHECK_S:
+                print(f"[kta] all {len(EXPERIMENTS)} arms stalled; last {_streak} forced "
+                      f"probes repeated their signature -- next recheck in "
+                      f"{(NOOP_RECHECK_S - (now - _noop_at)) / 3600:.1f}h", flush=True)
+                return
+            # DEADLOCK (measured 2026-12-13): every arm had stalled, so `live`
+            # was empty and this function returned before running anything —
+            # six arms in cooldown means the whole learning loop writes nothing
+            # for up to STALL_COOLDOWN_S. That is a silent death that looks
+            # like a quiet healthy system, and the log said only "no cycle
+            # recorded" so no operator could see why. The cooldown exists to
+            # stop identical rows repeating, not to stop MEASURING: a stalled
+            # arm may still have been un-stalled by the world moving underneath
+            # it (predict_world stalled on "not enough observed facts" when the
+            # store held none; it now holds 54 prediction-free facts and would
+            # measure fine).
+            # So: force exactly ONE attempt per cycle, on the arm quiet longest.
+            # One row per cycle cannot flood the log, and re-arming its cooldown
+            # below rotates the pick, so no arm is retried hourly.
+            # Ordering must not depend on the wall clock. time.time() can step
+            # backwards (NTP correction on a loaded machine), and then the arm
+            # just re-armed still sorts oldest, so the SAME arm is forced twice
+            # in a row -- exactly what test_the_forced_pick_rotates_across_arms
+            # forbids (measured red in the full gate, green in isolation: the
+            # only variable left is the clock). Remember which arm was probed
+            # last and prefer any other stalled arm; with a single stalled arm
+            # there is nothing to prefer and it is picked again, as intended.
+            last = stall.get("@last_forced")
+            cands = [p for p in EXPERIMENTS if p[1].__name__ != last] or EXPERIMENTS
+            oldest = min(
+                cands,
+                key=lambda pair: float(stall.get(pair[1].__name__, {}).get("stalled_at") or 0.0),
+            )
+            live = [oldest[1]]
+            forced = True
+            print(f"[kta] all arms stalled — forcing one honest attempt: {oldest[1].__name__}",
+                  flush=True)
+    experiment = live[n % len(live)]
+    attempts = [(experiment, _run_arm_once(experiment))]
 
-    try:
-        result = experiment()
-    except Exception as e:
-        result = {"action": experiment.__name__, "result": f"error: {str(e)[:100]}"}
+    # A starved arm must not burn the whole cycle (measured 2026-12-13): the
+    # round-robin landed on predict_world while every admitted fact already
+    # had a projection, so the cycle recorded `measurable: false` and nothing
+    # was learned -- although five other arms were live. One bounded fallback
+    # keeps a cycle both honest and useful: the starved arm's refusal is still
+    # recorded and still accrues its own stall, and the fallback is the arm
+    # whose measurement this entry reports.
+    probe_name = None
+    if attempts[0][1].get("measurable") is False and not forced:
+        idx = live.index(experiment)
+        fb = live[idx + 1:] + live[:idx]
+        if not fb:
+            # DRY-ARM FALLBACK (measured 19.12.26): the chosen arm had no new
+            # material AND was the only live arm, because the other five were in
+            # stall cooldown (group_state 87, meta_insight 28, predict_world 20,
+            # lora_rank 6, tune_buffer 5 identical repeats). The bounded fallback
+            # therefore had nothing to try, the cycle logged "no new competitor
+            # signal" and NO experiment ran -- a learning loop that is alive on
+            # paper, dead in fact, for as long as the cooldown lasts (6h). The
+            # cooldown exists to stop identical rows repeating, not to stop
+            # measuring: a stalled arm may have been un-stalled by the world
+            # moving underneath it. Mirror the all-stalled branch: probe exactly
+            # ONE stalled arm, oldest-stalled first, skipping the arm @last_forced
+            # already probed in that mode, so consecutive dry cycles rotate.
+            last = stall.get("@last_forced")
+            cands = [p for p in EXPERIMENTS
+                     if p[1].__name__ != last
+                     and not _experiment_is_live(stall.get(p[1].__name__, {}), now)]
+            if cands:
+                probe = min(
+                    cands,
+                    key=lambda pair: float(
+                        stall.get(pair[1].__name__, {}).get("stalled_at") or 0.0),
+                )
+                attempts.append((probe[1], _run_arm_once(probe[1])))
+                # Remember the probe so the NEXT dry cycle does not pick the
+                # same stalled arm again (the all-stalled branch above made
+                # exactly that mistake with the wall clock and was fixed the
+                # same way). Written under the stall lock further down.
+                probe_name = probe[1].__name__
+                print(f"[kta] live arm had no material -- probing stalled arm: "
+                      f"{probe[1].__name__}", flush=True)
+        else:
+            attempts.append((fb[0], _run_arm_once(fb[0])))  # bounded: one per cycle
+
+    experiment, result = next(
+        ((f, r) for f, r in reversed(attempts) if r.get("measurable") is True),
+        attempts[0],
+    )
 
     entry = {
         "ts": datetime.datetime.now().isoformat(),
@@ -1160,6 +1783,76 @@ def kta_cycle():
         "experiment": experiment.__name__,
         **result,
     }
+    if len(attempts) > 1:
+        entry["skipped"] = [
+            {"experiment": f.__name__,
+             "measurable": r.get("measurable"),
+             "result": str(r.get("result") or r.get("action") or "")[:160]}
+            for f, r in attempts if f is not experiment
+        ]
+    # Re-read under the lock: the experiment may have run for minutes, and the
+    # cron tick may have written its own record meanwhile. Updating the stale
+    # in-memory copy would silently discard that write (measured 2026-12-13:
+    # two processes 9 s apart, second clobbered the first's counters).
+    with _StallLock():
+        stall = _load_stall()
+        recs = {}
+        # Every attempted arm gets its own record, not just the reported one:
+        # a starved arm that is skipped by the fallback must still accrue the
+        # repeats that eventually cool it down, otherwise it is retried on
+        # every rotation slot it wins and burns a cycle each time.
+        _forced_repeat = False
+        for _fn, _res in attempts:
+            _sig = _cycle_sig(_res)
+            rec = stall.get(_fn.__name__, {})
+            if rec.get("sig") == _sig:
+                rec["repeats"] = int(rec.get("repeats", 0)) + 1
+                if forced and _fn is experiment:
+                    _forced_repeat = True
+            else:
+                # A new outcome revives the experiment. Without this the first stall was
+                # permanent: the rotation skipped it forever, so it could never produce
+                # the evidence that would clear it. (Found by test_kta_stall_guard.py.)
+                rec["repeats"] = 0
+                rec.pop("stalled_at", None)
+            rec["sig"] = _sig
+            if rec["repeats"] >= STALL_LIMIT:
+                # Re-arm the cooldown on EVERY confirmation, not just the first one.
+                # setdefault() kept the original timestamp, so once it was older than
+                # STALL_COOLDOWN_S the experiment was "live" on every single rotation
+                # slot: group_state was retried hourly and wrote 383 identical 1.000
+                # rows. The intent is one honest attempt per window, then silence.
+                rec["stalled_at"] = time.time()
+            stall[_fn.__name__] = rec
+            recs[_fn.__name__] = rec
+        if forced:
+            # Remembers the forced pick so the NEXT fully-stalled cycle prefers
+            # another arm. Clock-independent on purpose (see above).
+            stall["@last_forced"] = experiment.__name__
+            # A forced probe that repeats the arm's own signature is a heartbeat,
+            # not an experiment: count it so the loop stops burning slot after
+            # slot on a question the world has already answered.
+            stall["@noop_streak"] = (int(stall.get("@noop_streak", 0) or 0) + 1
+                                     if _forced_repeat else 0)
+            stall["@noop_at"] = time.time()
+        elif probe_name:
+            # A dry-arm probe is a forced pick too: without this the same
+            # oldest-stalled arm would be probed on every dry cycle.
+            stall["@last_forced"] = probe_name
+        _save_stall(stall)
+    rec = recs[experiment.__name__]
+    # Always present, so a reader never has to wonder whether the key means
+    # "alive" or "the writer forgot it".
+    entry["repeats"] = rec["repeats"]
+    entry["stalled"] = bool(rec.get("stalled_at"))
+    # Always present so a reader never has to guess whether an absent key means
+    # "no" or "the writer forgot it", and a scheduled slot and a forced probe
+    # never look alike in the record. Measured 2026-12-13: a normal slot omitted
+    # the key and the stall-guard regression test died on KeyError: 'forced'.
+    entry["forced"] = bool(forced)
+    # True when a forced probe reproduced the arm's previous signature: the row
+    # exists, but it carries no new information (see the NO-OP GATE above).
+    entry["no_new_information"] = bool(forced and _forced_repeat)
     log(entry)
     summary = entry.get("result") or entry.get("identified_gap") or entry.get("lesson") or entry.get("action", "")
     print(f"[kta] {entry['experiment']}: {str(summary)[:160]}", flush=True)
