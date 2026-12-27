@@ -326,7 +326,8 @@ export const mt = defineLocale({
         mono: 'Skala griża nadifa — minimali u ffokata',
         openamer: "Ħġieġ newtrali b'aċċenti blu OpenAmer",
         'openamer-2026': 'Griżijiet newtrali, azzjonijiet kważi suwed, kompożitur pillola — l-istandard tal-2026',
-        slate: 'Blu slate frisk — tema ffukata għall-iżviluppaturi'
+        slate: 'Blu slate frisk — tema ffukata għall-iżviluppaturi',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Fittex it-temi tiegħek jew fil-VS Code Marketplace…',
       themeMarketplaceTag: 'Mill-VS Code Marketplace'
@@ -2191,7 +2192,7 @@ export const mt = defineLocale({
           title: 'Spjega dan il-kodiċi'
         },
         'write-tests': {
-          body: 'Ikteb it-tests li jikunu nieqess għal din il-bidla, inkluż wieħed li jifشل qabel it-tislieħ. Eżekutahom u turi r-riżultat.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Ikteb it-tests nieqess'
         },
         'find-bug': {

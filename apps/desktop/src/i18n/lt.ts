@@ -3432,7 +3432,7 @@ Palikite tuščią, kad išliktų ${mode} numatytasis.`,
     resumeFailed: 'Atnaujinimas nepavyko',
     resumeStrandedTitle: 'Nepavyko įkrauti šios sesijos',
     resumeStrandedBody:
-      'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
+      'Sambūdis šioje sesijoje nutiko ir automatiniai bandymai baigėsi. Patikrink, ar vartotojo prėgla veikia, tada bandykite iš naujo.',
     resumeRetry: 'Bandyti dar kartą',
     nothingToBranch: 'Nėra ko šakoti',
     branchNeedsChat: 'Prieš šakodami pradėkite arba tęskite pokalbį.',
