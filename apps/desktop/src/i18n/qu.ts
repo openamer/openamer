@@ -216,7 +216,8 @@ export const qu = defineLocale({
         mono: "Llump'iq q'illqa — pisi, ch'iqchasqa",
         openamer: "Q'illqa neutrals, OpenAmer yuraq achkaqniyuq",
         'openamer-2026': "Q'illu q'umuy, ch'imi q'ara akllay, pilla q'illaynin — 2026 llaqt'a standard",
-        slate: "Q'illu slate q'illu — developerpa focusqaq themes"
+        slate: "Q'illu slate q'illu — developerpa focusqaq themes",
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Themes nispaqta utaq VS Code Marketplacepi maskay…',
       themeMarketplaceTag: 'VS Code Marketplacepi'
