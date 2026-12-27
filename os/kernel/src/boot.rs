@@ -264,6 +264,14 @@ pub extern "C" fn kmain(
     scheduler::init();
     crate::klog!("scheduler: initialised");
 
+    // The micro inference core: one rank-1 binary layer on the bare CPU,
+    // known-answer test (see kernel/src/micro.rs).
+    let micro_ok = crate::micro::self_test();
+    crate::klog!(
+        "micro: rank-1 binary matvec self-test {}",
+        if micro_ok { "ok" } else { "FAILED" }
+    );
+
     // From here the machine belongs to the kernel.
     crate::vga::Console::set_color(Color::LightGreen);
     crate::klog!("");

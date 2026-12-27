@@ -38,6 +38,7 @@ pub mod framebuffer;
 pub mod gdt;
 pub mod interrupts;
 pub mod memory;
+pub mod micro;
 pub mod panic;
 pub mod ports;
 pub mod scheduler;
