@@ -18,6 +18,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 
 import i18n_language_guard as guard  # noqa: E402
+import i18n_policy as policy  # noqa: E402
 
 
 # ------------------------------------------------------------------ detector
@@ -84,14 +85,28 @@ def test_avedstan_catalog_has_no_azerbaijani_sentences():
         assert marker not in text, f"Azerbaijani string survived in ae.ts: {marker}"
 
 
-def test_ae_keeps_its_avestan_values():
-    """Repair must not blank the locale — the Avestan content has to survive."""
+def test_ae_is_the_english_fallback_not_invented_avestan():
+    """Avestan is extinct: the catalog holds the English source, nothing invented.
+
+    This test used to assert the opposite ("repair must not blank the locale --
+    the Avestan content has to survive"). That content was never Avestan:
+    measured 2026-12-27, `ae.ts` held 878 values in random Avestan-script
+    codepoints (55 distinct glyphs, one glyph 46% of them; "Apply" was the same
+    glyph four times), 11 values of only the word-separator rune U+2E31, and
+    632 runs of one letter three times in a row. The loop reported 100%
+    translated. Keeping that content was the bug; English is the honest state.
+    """
     ae = REPO / "apps" / "desktop" / "src" / "i18n" / "ae.ts"
+    en_path = REPO / "apps" / "desktop" / "src" / "i18n" / "en.ts"
     if not ae.exists():
         pytest.skip("desktop i18n tree not present")
+    assert policy.is_fallback_only("ae")
     vals = guard.values_by_path(ae)
     native = [v for v in vals.values() if guard.AVESTAN.search(v)]
-    assert len(native) > 200, f"only {len(native)} Avestan values left"
+    assert native == [], f"{len(native)} invented Avestan-script values came back"
+    en = guard.values_by_path(en_path)
+    for key in ("common.save", "settings.plugins.title", "menu.file"):
+        assert vals[key] == en[key], f"{key} is not the English source any more"
 
 
 # ------------------------------------------------------------------ reencode

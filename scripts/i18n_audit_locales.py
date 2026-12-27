@@ -23,6 +23,10 @@ REPO = Path(__file__).resolve().parent.parent
 I18N = REPO / "apps" / "desktop" / "src" / "i18n"
 TMP = REPO / "tmp"
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import i18n_policy as policy  # noqa: E402
+
 SKIP = {
     "catalog.ts", "types.ts", "index.ts", "define-locale.ts", "plugin-i18n.ts",
     "runtime.ts", "languages.ts",
@@ -179,8 +183,17 @@ def main() -> int:
                 if p not in hand and is_real_gap(p, en_text[p])]
         if loc == "en":
             gaps = []
+        # English IS the deliverable for a fallback-only locale (i18n_policy.py).
+        # Counting its English text as a gap made the converge loop pick it as
+        # the "worst locale" on every slot -- 2,390 gap strings for one extinct
+        # language, forever.
+        fallback = policy.is_fallback_only(loc)
+        if fallback:
+            gaps = []
         total_gaps += len(gaps)
         status = "OK"
+        if fallback:
+            status = "FALLBACK"
         if missing:
             status = f"MISSING {len(missing)}"
             bad.append(loc)
