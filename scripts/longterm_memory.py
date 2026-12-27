@@ -171,17 +171,70 @@ def _save(episodes):
             except OSError:
                 pass
 
-_LOAD_CACHE = {"key": None, "episodes": None}
+_LOAD_CACHE = {"key": None, "episodes": None, "size": 0, "tail": b""}
+
+
+_TAIL_BYTES = 256
+
+
+def _read_tail(size: int) -> bytes:
+    """The bytes just before `size`; proves the parsed prefix is still the same."""
+    if size <= 0:
+        return b""
+    start = max(0, size - _TAIL_BYTES)
+    try:
+        with open(STORE, "rb") as fh:
+            fh.seek(start)
+            return fh.read(size - start)
+    except OSError:
+        return b""
+
+
+def _load_tail(offset: int):
+    """Parse the bytes appended since `offset`.
+
+    Returns (records, consumed) or None when the tail cannot be trusted.
+    `consumed` ends at the last newline, so a line still being written is left
+    for the next call instead of being parsed half-way.
+    """
+    try:
+        with open(STORE, "rb") as fh:
+            fh.seek(offset)
+            blob = fh.read()
+    except OSError:
+        return None
+    if not blob:
+        return [], 0
+    cut = blob.rfind(b"\n")
+    if cut < 0:
+        return [], 0
+    blob = blob[: cut + 1]
+    records = []
+    for raw in blob.splitlines():
+        if not raw.strip():
+            continue
+        try:
+            record = json.loads(raw.decode("utf-8", "replace"))
+        except json.JSONDecodeError:
+            return None
+        if isinstance(record, dict) and "text" in record:
+            records.append(record)
+    return records, len(blob)
 
 
 def _load_cached():
     """`_load()` with an mtime-keyed cache, returning a shallow copy.
 
-    Parsing 8326 JSONL lines that carry 384-float vectors costs ~1.8 s, and that
-    cost was paid on every single query. The copy is deliberate: callers may
-    append to the list they get (`add_episode`), and mutating the cache would be
-    a data leak between calls. Any write to the store changes mtime, so a memory
-    written a moment ago is never served from a stale cache.
+    Parsing ~7300 JSONL lines that carry 768-float vectors costs ~1.3 s, and
+    that cost was paid after *every* store write: an append changes mtime, so
+    the whole file was parsed again. The cache therefore remembers where the
+    parsed bytes ended (`size`) and a fingerprint of the bytes just before that
+    point (`tail`). Growth with an unchanged fingerprint is an append: only the
+    new tail is parsed (measured 2026-12-27: 1.33 s -> 0.01 s per append). A
+    rewrite, or any mismatch, falls back to the full `_load()`.
+
+    The copy is deliberate: callers may append to the list they get, and
+    mutating the cache would be a data leak between calls.
     """
     try:
         stat = os.stat(STORE)
@@ -190,8 +243,33 @@ def _load_cached():
     key = (stat.st_mtime_ns, stat.st_size)
     if _LOAD_CACHE["key"] == key and _LOAD_CACHE["episodes"] is not None:
         return list(_LOAD_CACHE["episodes"])
+    episodes = _LOAD_CACHE["episodes"]
+    offset = int(_LOAD_CACHE.get("size") or 0)
+    cached_tail = _LOAD_CACHE.get("tail") or b""
+    if (
+        episodes is not None
+        and offset > 0
+        and offset <= stat.st_size
+        and cached_tail
+        and _read_tail(offset) == cached_tail
+    ):
+        tail = _load_tail(offset)
+        if tail is not None:
+            added, consumed = tail
+            if consumed:
+                episodes = episodes + list(added)
+                new_size = offset + consumed
+                _LOAD_CACHE.update(
+                    key=(stat.st_mtime_ns, new_size),
+                    episodes=episodes,
+                    size=new_size,
+                    tail=_read_tail(new_size),
+                )
+                return list(episodes)
     episodes = _load()
-    _LOAD_CACHE.update(key=key, episodes=episodes)
+    _LOAD_CACHE.update(
+        key=key, episodes=episodes, size=stat.st_size, tail=_read_tail(stat.st_size)
+    )
     return list(episodes)
 
 

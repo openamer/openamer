@@ -138,3 +138,40 @@ def test_an_unparseable_line_is_preserved(store):
 
     assert "{not json at all" in target.read_text(encoding="utf-8")
     assert len(_read(target)) == 1
+
+
+# -- reload after an append: parse the tail, not the whole store -----------
+
+def _append(path: Path, lines: list[str]) -> None:
+    with path.open("a", encoding="utf-8") as fh:
+        for line in lines:
+            fh.write(line)
+
+
+def test_an_append_parses_only_the_new_tail(store, monkeypatch):
+    mod, target = store
+    _write(target, [{"text": "one"}, {"text": "two"}])
+    assert len(mod._load_cached()) == 2
+    monkeypatch.setattr(
+        mod, "_load", lambda: (_ for _ in ()).throw(AssertionError("full reload was used"))
+    )
+    _append(target, [json.dumps({"text": "three"}) + "\n"])
+    assert [r["text"] for r in mod._load_cached()] == ["one", "two", "three"]
+
+
+def test_a_rewrite_falls_back_to_a_full_reload(store):
+    mod, target = store
+    _write(target, [{"text": "a"}, {"text": "b"}])
+    assert len(mod._load_cached()) == 2
+    _write(target, [{"text": "c"}, {"text": "d"}])  # same size, different bytes
+    assert [r["text"] for r in mod._load_cached()] == ["c", "d"]
+
+
+def test_a_half_written_line_is_skipped_until_it_is_complete(store):
+    mod, target = store
+    _write(target, [{"text": "one"}])
+    assert len(mod._load_cached()) == 1
+    _append(target, ['{"text": "tw'])
+    assert [r["text"] for r in mod._load_cached()] == ["one"]
+    _append(target, ['o"}\n'])
+    assert [r["text"] for r in mod._load_cached()] == ["one", "two"]
