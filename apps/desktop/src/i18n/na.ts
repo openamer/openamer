@@ -548,7 +548,8 @@ export const na = defineLocale({
         mono: 'Grayscale kāin — minimal me focus',
         openamer: 'Glass neutral me aksen blue OpenAmer',
         'openamer-2026': 'Neutraal grey, akina-kina mal, pill composer — 2026 ka standard',
-        slate: 'Cool slate blue — developer ka focused theme'
+        slate: 'Cool slate blue — developer ka focused theme',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Rakata nga theme ko VS Code Marketplace…',
       themeMarketplaceTag: 'Ea go VS Code Marketplace'
