@@ -531,7 +531,8 @@ export const wo = defineLocale({
         mono: 'Grayscale bu set — minimal te xóot',
         openamer: 'Neutres verre ak accents bleu OpenAmer',
         'openamer-2026': 'Gris neutral, aksyon near-black, konpozitè pil — estanda 2026',
-        slate: 'Bleu ardoise frèt — thèm devlopèr konsantre'
+        slate: 'Bleu ardoise frèt — thèm devlopèr konsantre',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Recherchi toz thèm ou oswa VS Code Marketplace…',
       themeMarketplaceTag: 'Ji VS Code Marketplace'
