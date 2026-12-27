@@ -1207,7 +1207,8 @@ export const tk = defineLocale({
         mono: 'Arassa çal tonlar — minimal we jemlenen',
         openamer: 'Aýna newtrallary OpenAmer gök aksentleri bilen',
         'openamer-2026': 'Newtrall çal reňkler, gara ýakyn hereketler, pil görnüşli düzüji — 2026 standarty',
-        slate: 'Salkyn şifer gök — işläp düzüjiler üçin ýöriteleşdirilen tema'
+        slate: 'Salkyn şifer gök — işläp düzüjiler üçin ýöriteleşdirilen tema',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Temalaryňyzy ýa-da VS Code Marketplace gözläň…',
       themeMarketplaceTag: 'VS Code Marketplace-den'
