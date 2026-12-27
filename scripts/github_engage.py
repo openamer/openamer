@@ -27,10 +27,30 @@ import urllib.request
 from pathlib import Path
 
 
+def _gh_cli_token() -> str:
+    """Fallback: ask the `gh` CLI for its stored token.
+
+    `~/.git-credentials` is not always present (GH_PAT logins, fresh profiles,
+    credential helpers that keep the secret in the OS keyring), and when it is
+    missing this script used to send an EMPTY Authorization header -> HTTP 401.
+    `gh auth token` is the same identity the operator already authenticated.
+    """
+    try:
+        import subprocess
+        out = subprocess.run(["gh", "auth", "token"], capture_output=True,
+                             text=True, timeout=15)
+    except Exception:
+        return ""
+    tok = (out.stdout or "").strip()
+    if tok.startswith(("ghp_", "github_pat_", "gho_", "ghu_", "ghs_")):
+        return tok
+    return ""
+
+
 def _token() -> str:
     fpath = Path.home() / ".git-credentials"
     if not fpath.exists():
-        return ""
+        return _gh_cli_token()
     for raw_line in fpath.read_text(encoding="utf-8").strip().splitlines():
         line = raw_line.strip()
         if ":" in line and "@" in line:
@@ -41,7 +61,7 @@ def _token() -> str:
             # an empty Authorization header (HTTP 401) for OAuth setups.
             if token.startswith(("ghp_", "github_pat_", "gho_", "ghu_", "ghs_")):
                 return token
-    return ""
+    return _gh_cli_token()
 
 
 def _api(method: str, url: str, body: dict | None = None) -> dict:
