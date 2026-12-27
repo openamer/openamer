@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-26 from the repository. RTL = right-to-left script.
+Generated 2026-12-27 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `an` | Aragonés | Aragonese | 91% | 92% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 100% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 80% | LTR |
-| `av` | Авар | Avaric | 94% | 96% | LTR |
+| `av` | Авар | Avaric | 94% | 97% | LTR |
 | `ae` | Avesta | Avestan | 94% | 85% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 92% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 100% | LTR |
@@ -83,7 +83,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `bg` | Български | Bulgarian | 94% | 99% | LTR |
 | `my` | မြန်မာ | Burmese | 95% | 100% | LTR |
 | `ca` | Català | Catalan | 91% | 77% | LTR |
-| `ch` | Chamoru | Chamorro | 93% | 92% | LTR |
+| `ch` | Chamoru | Chamorro | 93% | 91% | LTR |
 | `ce` | Нохчийн | Chechen | 94% | 99% | LTR |
 | `ny` | Chichewa | Chichewa | 95% | 89% | LTR |
 | `cu` | Словѣньскъ | Church Slavic | 94% | 100% | LTR |
@@ -168,7 +168,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `mn` | Монгол | Mongolian | 95% | 100% | LTR |
 | `na` | Dorerin Naoero | Nauru | 93% | 84% | LTR |
 | `nv` | Diné bizaad | Navajo | 96% | 91% | LTR |
-| `ng` | Ndonga | Ndonga | 94% | 84% | LTR |
+| `ng` | Ndonga | Ndonga | 94% | 77% | LTR |
 | `ne` | नेपाली | Nepali | 94% | 100% | LTR |
 | `nd` | isiNdebele | North Ndebele | 96% | 100% | LTR |
 | `se` | Davvisámegiella | Northern Sami | 94% | 99% | LTR |
@@ -176,7 +176,7 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `nb` | Norwegian Bokmal | Norwegian Bokmal | 94% | 99% | LTR |
 | `nn` | Norwegian Nynorsk | Norwegian Nynorsk | 93% | 99% | LTR |
 | `oc` | Occitan | Occitan | 94% | 90% | LTR |
-| `oj` | Anishinaabemowin | Ojibwa | 91% | 90% | LTR |
+| `oj` | Anishinaabemowin | Ojibwa | 91% | 88% | LTR |
 | `or` | ଓଡ଼ିଆ | Oriya | 94% | 97% | LTR |
 | `om` | Afaan Oromoo | Oromo | 94% | 88% | LTR |
 | `os` | Ирон | Ossetian | 95% | 99% | LTR |
@@ -213,13 +213,13 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `sv` | Svenska | Swedish | 94% | 99% | LTR |
 | `tl` | Tagalog | Tagalog | 91% | 91% | LTR |
 | `ty` | Reo Tahiti | Tahitian | 96% | 93% | LTR |
-| `tg` | Тоҷикӣ | Tajik | 94% | 100% | LTR |
+| `tg` | Тоҷикӣ | Tajik | 94% | 85% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 100% | LTR |
 | `tt` | Татарча | Tatar | 95% | 100% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 100% | LTR |
 | `th` | ไทย | Thai | 95% | 100% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 100% | LTR |
-| `ti` | ትግርኛ | Tigrinya | 95% | 99% | LTR |
+| `ti` | ትግርኛ | Tigrinya | 95% | 100% | LTR |
 | `to` | Lea faka-Tonga | Tonga | 94% | 92% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 88% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 100% | LTR |
@@ -228,14 +228,14 @@ Generated 2026-12-26 from the repository. RTL = right-to-left script.
 | `tr` | Türkçe | Turkish | 93% | 77% | LTR |
 | `tk` | Türkmençe | Turkmen | 94% | 99% | LTR |
 | `tw` | Twi | Twi | 96% | 83% | LTR |
-| `uk` | Українська | Ukrainian | 95% | 88% | LTR |
+| `uk` | Українська | Ukrainian | 95% | 89% | LTR |
 | `ur` | اردو | Urdu | 94% | 100% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 100% | RTL |
 | `uz` | Oʻzbekcha | Uzbek | 95% | 86% | LTR |
 | `ve` | Tshivenḓa | Venda | 96% | 89% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 100% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 99% | LTR |
-| `wa` | Walon | Walloon | 96% | 89% | LTR |
+| `wa` | Walon | Walloon | 96% | 91% | LTR |
 | `cy` | Cymraeg | Welsh | 93% | 89% | LTR |
 | `fy` | Frysk | Western Frisian | 93% | 82% | LTR |
 | `wo` | Wolof | Wolof | 96% | 85% | LTR |

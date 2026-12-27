@@ -530,7 +530,8 @@ export const ne = defineLocale({
         mono: 'सफा ग्रेस्केल — न्यूनतम र केन्द्रित',
         openamer: 'OpenAmer निलो एक्सेन्टसहितका ग्लास न्यूट्रलहरू',
         'openamer-2026': 'निष्पक्ष ग्रे, लगभग कालो कार्यहरू, पिल कम्पोजर — २०२६ को मानक',
-        slate: 'चिल्ड स्लेट ब्लु — केन्द्रित विकासक थिम'
+        slate: 'चिल्ड स्लेट ब्लु — केन्द्रित विकासक थिम',
+        'openamer-2027': 'स्तरित कागज क्यानभास, अब्सिडियन गाढा, एउटा निलो सङ्केत — २०२७ को मापदण्ड'
       },
       themeSearchPlaceholder: 'आफ्ना थिम वा VS Code Marketplace खोज्नुहोस्…',
       themeMarketplaceTag: 'VS Code Marketplace बाट'
@@ -1814,9 +1815,9 @@ export const ne = defineLocale({
     },
     deliveryLabels: {
       local: 'यो डेस्कटप',
-      telegram: 'टेलिग्राम',
-      discord: 'डिस्कर्ड',
-      slack: 'स्ल्याक',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'इमेल'
     },
     scheduleLabels: {

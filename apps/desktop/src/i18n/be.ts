@@ -534,7 +534,9 @@ export const be = defineLocale({
         mono: 'Чыстая шэрая шкала — мінімалістычна і засяроджана',
         openamer: 'Шкляныя нейтральныя тоны з сінімі акцэнтамі OpenAmer',
         'openamer-2026': 'Нейтральныя шэрыя, амаль чорныя дзеянні, кампазітар-пілюля — стандарт 2026',
-        slate: 'Халодны сланцава-блакітны — тэма, сфокусаваная на распрацоўніку'
+        slate: 'Халодны сланцава-блакітны — тэма, сфокусаваная на распрацоўніку',
+        'openamer-2027':
+          'Шматпластовае папяровае палатно, абсідыяна-чорны колер, адзін сіні сігнал — стандарт 2027 года'
       },
       themeSearchPlaceholder: 'Пошук вашых тэм або ў VS Code Marketplace…',
       themeMarketplaceTag: 'З VS Code Marketplace'
@@ -881,7 +883,7 @@ export const be = defineLocale({
       moaDesc:
         'Наладзьце іменаваныя прэсеты, якія адлюстроўваюцца як мадэлі ў пастаўшчыку Mixture of Agents. Агрэгатар — гэта выканаўчая мадэль: ён выконвае кожны крок цыкла інструментаў, і большасць выдаткаў выканання налічваецца на яго пастаўшчыка.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} дапаможная задача ${count === 1 ? '' : 's'} (${names}) усё яшчэ выконваецца на ${provider}, а не на вашай асноўнай мадэлі.`,
       otherProviders: 'іншыя пастаўшчыкі',
       setDefault: 'Зрабіць змаўчаннем',
       addPreset: 'Дадаць прэсет',
@@ -1827,7 +1829,7 @@ export const be = defineLocale({
       local: 'Гэты працоўны стол',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Слэк',
+      slack: 'Slack',
       email: 'Пошта'
     },
     scheduleLabels: {

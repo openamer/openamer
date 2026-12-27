@@ -504,7 +504,8 @@ export const ti = defineLocale({
         mono: 'ንጹህ ግራያ — ዝቅና ተኮማ',
         openamer: 'የመስተዋት ጥላታዎች ከOpenAmer ሰማያዊ ማስታወቂያዎች ጋር',
         'openamer-2026': 'ገለልተኛ ርማዳት፣ ጥማት-ጸሊም ተግባራት፣ ፒል ኮምፖዘር — ናይ 2026 ስታንዳርድ',
-        slate: 'በረድ ስሌት ሰማያዊ — ትኩረት ዝገበረ ናይ ደቨሎፐር ธีም'
+        slate: 'በረድ ስሌት ሰማያዊ — ትኩረት ዝገበረ ናይ ደቨሎፐር ธีም',
+        'openamer-2027': 'ንብርብራዊ ወረቐት ሸራ፣ ጸሊም ኦብሲዲያን፣ ሓደ ሰማያዊ ምልክት — ናይ 2027 መስፈርቲ'
       },
       themeSearchPlaceholder: 'ธีምታትካ ወይ VS Code Marketplace ድለይ…',
       themeMarketplaceTag: 'ካብ VS Code Marketplace'
@@ -3488,7 +3489,7 @@ export const ti = defineLocale({
       },
       hype: {
         headlines: [
-          "LET'S GOOOO! READY TO SHIP!",
+          'ንኺድስ! ንምስዳድ ድሉው!',
           'OPENAMER ኦንላይን። LFG.',
           'ሓድሽ ክፍለ-ስርሐት፣ ዘይተዛመለ ዓወት',
           'ብምሉእነት ዝተዳለወ',

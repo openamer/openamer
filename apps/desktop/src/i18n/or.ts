@@ -623,7 +623,8 @@ export const or = defineLocale({
         mono: 'ସ୍ୱଚ୍ଛ ଗ୍ରେସ୍କେଲ — ସରଳ ଓ କେନ୍ଦ୍ରିତ',
         openamer: 'OpenAmer ନୀଳ ଆକ୍ସେଣ୍ଟ ସହ ଗ୍ଲାସ୍ ନ୍ୟୁଟ୍ରାଲ୍',
         'openamer-2026': 'ନ୍ୟୁଟ୍ରାଲ ଧୂସର, ପ୍ରାୟ-କଳା କ୍ରିୟା, ପିଲ୍ କମ୍ପୋଜର — 2026 ମାନକ',
-        slate: 'ଥଣ୍ଡା ସ୍ଲେଟ୍ ନୀଳ — ଫୋକସ୍ ଡେଭଲପର ଥିମ୍'
+        slate: 'ଥଣ୍ଡା ସ୍ଲେଟ୍ ନୀଳ — ଫୋକସ୍ ଡେଭଲପର ଥିମ୍',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'ଆପଣଙ୍କ ଥିମ୍ କିମ୍ବା ଭିଏସ୍ କୋଡ୍ ମାର୍କେଟପ୍ଲେସ୍ ଖୋଜନ୍ତୁ…',
       themeMarketplaceTag: 'ଭିଏସ୍ କୋଡ୍ ମାର୍କେଟପ୍ଲେସରୁ'

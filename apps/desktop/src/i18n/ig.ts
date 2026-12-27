@@ -531,7 +531,8 @@ export const ig = defineLocale({
         mono: 'Grayscale dị họrọ — nke nta na nke mere',
         openamer: "Nchara ọtụrụ n'ime igwe na ncha blue OpenAmer",
         'openamer-2026': 'Isi awọ na-anọpụ iche, omume fọrọ nso oji, ihe nchịkọta pill — ọkọlọtọ 2026',
-        slate: 'Slate blue dị jụụ — isiokwu onye mmepe lekwasịrị anya'
+        slate: 'Slate blue dị jụụ — isiokwu onye mmepe lekwasịrị anya',
+        'openamer-2027': 'Nkita ụda ụda, obi-oji obi-oji, one ncheta alu - standard 2027'
       },
       themeSearchPlaceholder: 'Chọọ isiokwu gị ma ọ bụ VS Code Marketplace…',
       themeMarketplaceTag: 'Site na VS Code Marketplace'

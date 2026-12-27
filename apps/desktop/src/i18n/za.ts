@@ -479,7 +479,9 @@ export const za = defineLocale({
         mono: 'Grah gvangj — gveiz ndei cingz',
         openamer: 'Boz gvangj vunz OpenAmer dok',
         'openamer-2026': 'Griz gvng, gvng gvng-daez, pill composer — 2026 standard',
-        slate: 'Blue slate cool — theme developer focus'
+        slate: 'Blue slate cool — theme developer focus',
+        'openamer-2027':
+          'Lam lam kuen kuen zing zing, ngiang ngiang guai guai, duhng duhng ngiang 2027 biang biang biang'
       },
       themeSearchPlaceholder: 'Search theme hveiz hveiz VS Code Marketplace…',
       themeMarketplaceTag: 'Gvng VS Code Marketplace'

@@ -532,7 +532,8 @@ export const ko = defineLocale({
         mono: '깨끗한 그레이스케일 — 최소화 및 집중',
         openamer: '유리 같은 중성 색상에 OpenAmer 파랑 악센트',
         'openamer-2026': '중성 회색, 거의 검은 액션, 필 컴포저 — 2026 표준',
-        slate: '시원한 슬레이트 블루 — 집중된 개발자 테마'
+        slate: '시원한 슬레이트 블루 — 집중된 개발자 테마',
+        'openamer-2027': '겹겹이 쌓인 종이 캔버스, 흑요석처럼 어두운 톤, 하나의 푸른 신호 — 2027 표준'
       },
       themeSearchPlaceholder: '테마 또는 VS Code Marketplace 검색…',
       themeMarketplaceTag: 'VS Code Marketplace에서'

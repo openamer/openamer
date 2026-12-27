@@ -558,7 +558,8 @@ export const kr = defineLocale({
         mono: 'Tsakanin launuka masu tsabta — minimal da mai maida hankali',
         openamer: 'Kayan gilashi masu tsaka-tsaki tare da launin shuɗi na OpenAmer',
         'openamer-2026': 'Kulali grey, akɗin black, pill composer — 2026 nkura',
-        slate: 'Maji slate blue — theme mai maida hankali na developer'
+        slate: 'Maji slate blue — theme mai maida hankali na developer',
+        'openamer-2027': 'Kanuri da abubuwa da aka gaba, obsidian dark, one blue signal — 2027 standard'
       },
       themeSearchPlaceholder: 'Tabe themes nɗa ko VS Code Marketplace…',
       themeMarketplaceTag: 'Daga VS Code Marketplace'

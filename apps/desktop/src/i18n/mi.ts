@@ -534,7 +534,8 @@ export const mi = defineLocale({
         mono: 'Hina mā — iti, arotahi',
         openamer: 'Ngā tae kōata māota me ngā whakarei puru OpenAmer',
         'openamer-2026': 'Kōwhai makariri, mahi pōuri, kaiwhakawhana pill — te paerewa 2026',
-        slate: 'Kikorangi pōhatu cool — te kauputu hurihuri a te kaiwhakawhana'
+        slate: 'Kikorangi pōhatu cool — te kauputu hurihuri a te kaiwhakawhana',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Rapu i ā koutou kauputu hurihuri, i te VS Code Marketplace rānei…',
       themeMarketplaceTag: 'Nō te VS Code Marketplace'

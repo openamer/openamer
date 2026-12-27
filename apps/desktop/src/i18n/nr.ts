@@ -519,7 +519,8 @@ export const nr = defineLocale({
         mono: 'I-grayscale ehlanzekile — minimal futhi igxile',
         openamer: 'Akwotshwa okumaphutha ngamaphuzu aluhlaza we-OpenAmer',
         'openamer-2026': 'Iya-grey ezindleni, izenzo ezisedu kufinye, umhleli wepill — isilinganiso sika-2026',
-        slate: 'I-blue eluhlaza okweslathe — ithema yomhleli ohloniphayo'
+        slate: 'I-blue eluhlaza okweslathe — ithema yomhleli ohloniphayo',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Sesha ithema yakho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka e-VS Code Marketplace'

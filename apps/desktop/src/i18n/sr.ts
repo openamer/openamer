@@ -674,7 +674,8 @@ Ostavi prazno da zadržiš podrazumevano za ${mode}.`,
         mono: 'Чисти сиви тонови — минимално и фокусирано',
         openamer: 'Стаклени неутрални тонови са OpenAmer плавим акцентима',
         'openamer-2026': 'Неутралне сиве, скоро црне акције, пилуласти унос — стандард 2026.',
-        slate: 'Cool sivo-plava — fokusirana tema za razvoj'
+        slate: 'Cool sivo-plava — fokusirana tema za razvoj',
+        'openamer-2027': 'Višeslojno papirno platno, tamno kao opsidijan, jedan plavi signal — standard za 2027.'
       },
       themeSearchPlaceholder: 'Pretražite svoje teme ili VS Code Marketplace…',
       themeMarketplaceTag: 'Sa VS Code Marketplace-a'
@@ -1475,9 +1476,9 @@ Ostavi prazno da zadržiš podrazumevano za ${mode}.`,
     deliveryLabels: {
       local: 'Ovaj desktop',
       email: 'E-pošta',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Dnevno',

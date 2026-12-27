@@ -534,7 +534,8 @@ export const vi = defineLocale({
         mono: 'Thang xám sạch — tối giản và tập trung',
         openamer: 'Tông trung tính thủy tinh với điểm nhấn xanh OpenAmer',
         'openamer-2026': 'Xám trung tính, nút hành động gần đen, ô soạn dạng viên — chuẩn 2026',
-        slate: 'Xanh đá lạnh — chủ đề lập trình viên tập trung'
+        slate: 'Xanh đá lạnh — chủ đề lập trình viên tập trung',
+        'openamer-2027': 'Nền giấy nhiều lớp, tối obsidian, một tín hiệu xanh dương — chuẩn 2027'
       },
       themeSearchPlaceholder: 'Tìm chủ đề của bạn hoặc VS Code Marketplace…',
       themeMarketplaceTag: 'Từ VS Code Marketplace'
@@ -2619,7 +2620,7 @@ export const vi = defineLocale({
     availableBodyNoChangelog: 'Có phiên bản mới hơn đã sẵn sàng. Không có ghi chú phát hành cho kiểu cài đặt này.',
     updateNow: 'Cập nhật ngay',
     maybeLater: 'Để sau',
-    moreChanges: count => `+ gồm ${count} thay đổi.`,
+    moreChanges: count => `+ gồm ${count} thay đổi ${count === 1 ? 'Thay đổi' : 'Thay đổi'}.`,
     manualTitle: 'Cập nhật từ terminal',
     manualBody: 'Bạn đã cài OpenAmer từ dòng lệnh, nên bản cập nhật cũng chạy ở đó. Dán lệnh này vào terminal:',
     manualPickedUp: 'OpenAmer sẽ nhận phiên bản mới vào lần khởi chạy tiếp theo.',

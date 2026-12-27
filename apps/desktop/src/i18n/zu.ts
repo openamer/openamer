@@ -482,7 +482,8 @@ export const zu = defineLocale({
         openamer: 'Izingilazi ezingathathi hlangothi nemibala eluhlaza okwesibhakabhaka ye-OpenAmer',
         'openamer-2026':
           'Areyi ezithile ngokwezinyathelo, izenzo ezimnyama kakhulu, umhleli weziphuthu — isilinganiso sika-2026',
-        slate: 'Iblue elihlaza elimfushane — ithema yomphakathi ohlonipheka'
+        slate: 'Iblue elihlaza elimfushane — ithema yomphakathi ohlonipheka',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Sesha izithema zakho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka ku-VS Code Marketplace'
@@ -1389,7 +1390,7 @@ export const zu = defineLocale({
     promptRequired: 'Isicelo siyadingeka.',
     promptScheduleRequired: 'Isicelo nesikhathi ziyadingeka.',
     scheduleRequired: 'Isikhathi siyadingeka.',
-    scriptOnlyEditHint: 'Umsebenzi wom脚本 kuphela (akukho isicelo se-AI). ID yomsebenzi:',
+    scriptOnlyEditHint: 'Script-only job (no AI prompt). Job id:',
     saveChanges: 'Gcina izinguquko',
     createAction: 'Dala i-cron',
     tabs: {

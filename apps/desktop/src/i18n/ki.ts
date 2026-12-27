@@ -537,7 +537,8 @@ export const ki = defineLocale({
         mono: 'Grayscale ĩtheru — mũnini na ĩhaarĩtie',
         openamer: 'Neutrals cia glass na accents cia bulu cia OpenAmer',
         'openamer-2026': 'Rangi za kijivu, hatua za karibu nyeusi, mwandishi wa kapsula — kiwango cha 2026',
-        slate: 'Bluu ya slate baridi — mandhari ya msanidi iliyolenga'
+        slate: 'Bluu ya slate baridi — mandhari ya msanidi iliyolenga',
+        'openamer-2027': 'Kikuyu kĩrĩrĩ, obsidian gwa kĩrĩrĩ, moja ya sinia — mwega wa 2027'
       },
       themeSearchPlaceholder: 'Tafuta mandhari zako au Soko la VS Code…',
       themeMarketplaceTag: 'Kutoka Soko la VS Code'

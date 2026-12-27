@@ -93,7 +93,8 @@ export const st = defineLocale({
         mono: 'Grayscale e hantile — e fokotse le e shebile',
         openamer: "Mebala e ts'oantseng ea khalasi e ntle ka mebala e putsoa ea OpenAmer",
         'openamer-2026': 'Mafu a neutral, hetsi ha haholo holo, komposara ya pilula — tekiso ea 2026',
-        slate: 'Slate blue e pholile — theme e shebile ho bopalami'
+        slate: 'Slate blue e pholile — theme e shebile ho bopalami',
+        'openamer-2027': 'Lapa la papadi lefapanng, obsidian dark, motsoeneng efe — standard ya 2027'
       },
       themeSearchPlaceholder: 'Batlha li-theme tsa hau kapa VS Code Marketplace…',
       themeMarketplaceTag: 'Ho VS Code Marketplace'

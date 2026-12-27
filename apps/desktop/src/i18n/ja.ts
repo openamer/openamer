@@ -535,7 +535,8 @@ export const ja = defineLocale({
         mono: 'クリーンなグレースケール — ミニマルで集中',
         openamer: 'ガラスのニュートラルにOpenAmerブルーのアクセント',
         'openamer-2026': 'ニュートラルグレー、ニアブラックの操作、ピル型コンポーザー — 2026年の標準',
-        slate: 'クールなスレートブルー — 開発者に集中したテーマ'
+        slate: 'クールなスレートブルー — 開発者に集中したテーマ',
+        'openamer-2027': '紙を重ねたキャンバス、黒曜石のような暗さ、ひとつの青いシグナル — 2027年の標準'
       },
       themeSearchPlaceholder: 'テーマまたはVS Codeマーケットプレイスを検索…',
       themeMarketplaceTag: 'VS Codeマーケットプレイスから'

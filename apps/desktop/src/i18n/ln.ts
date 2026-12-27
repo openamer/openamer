@@ -444,7 +444,8 @@ export const ln = defineLocale({
         mono: 'Gris ya pɛto — ya moke mpe ya kokangama',
         openamer: 'Neutres ya verre na accents ya bulu ya OpenAmer',
         'openamer-2026': 'Ba gris ya neutre, bikela pene na noir, compositeur ya pilule — standard ya 2026',
-        slate: 'Bleu slate ya malili — thème ya développeur ya concentration'
+        slate: 'Bleu slate ya malili — thème ya développeur ya concentration',
+        'openamer-2027': 'Papier ya mboka ya mbongo, obsidian ya mwe, motema ya bulu ya mwe — standard ya 2027'
       },
       themeSearchPlaceholder: 'Luka ba thèmes na yo to VS Code Marketplace…',
       themeMarketplaceTag: 'Longwa na VS Code Marketplace'

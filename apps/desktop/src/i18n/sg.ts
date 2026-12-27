@@ -168,7 +168,8 @@ export const sg = defineLocale({
         mono: 'Grayscale — minimal na focus',
         openamer: 'Glass neutrals na accent bleu ti OpenAmer',
         'openamer-2026': 'Nzapö ngre, nkä ndé, kompozitör pilö — standard 2026',
-        slate: 'Bleü ardoise frë — nzapö developër aï kondza'
+        slate: 'Bleü ardoise frë — nzapö developër aï kondza',
+        'openamer-2027': 'Kanva tî papye na ndâ, vundü tî obsidienne, sinyäli mokpä tî blö — standa tî 2027'
       },
       themeSearchPlaceholder: 'Tambüsa nzapö sö na nde VS Code Marketplace…',
       themeMarketplaceTag: 'Aka na nde VS Code Marketplace'

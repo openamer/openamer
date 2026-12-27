@@ -719,7 +719,8 @@ export const ku = defineLocale({
         mono: 'Rengên gewr ên paqij — sade û fokusdar',
         openamer: 'Bêalîyên camê bi devokên şîn ên OpenAmer',
         'openamer-2026': 'Gewrên bêalî, çalakiyên nêzî reş, berhevkara pill — standarda 2026',
-        slate: 'Şîna şêlî ya sar — temaya pêşdebir a baldar'
+        slate: 'Şîna şêlî ya sar — temaya pêşdebir a baldar',
+        'openamer-2027': 'Kanvasa kaxezê ya qatqat, tarîtiya obsîdyanê, yek sînyala şîn — standarda 2027'
       },
       themeSearchPlaceholder: 'Li temayên xwe an VS Code Marketplace bigere…',
       themeMarketplaceTag: 'Ji VS Code Marketplace'

@@ -528,7 +528,8 @@ export const bm = defineLocale({
         mono: 'Grayscale clean — minimal ni focus',
         openamer: 'Glass neutre ni OpenAmer blue accent',
         'openamer-2026': 'Gris neɲi, aksɔn ɲɛn kɛnɛ, kompozɛr pil — ɲin ye 2026 ye jɔgɛn',
-        slate: 'Ble slate frɛn — tema devlopɛr ka kɛnɛ yɔrɔ'
+        slate: 'Ble slate frɛn — tema devlopɛr ka kɛnɛ yɔrɔ',
+        'openamer-2027': 'Kɔ̃fɔlɔ́ ka kɔ́gɔ́lɔ́, obsidian du, un signali blou — standardi 2027'
       },
       themeSearchPlaceholder: 'Ɲɛrɛn tema ɲin walima VS Code Marketplace…',
       themeMarketplaceTag: 'Ji VS Code Marketplace'

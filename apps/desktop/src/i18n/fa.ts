@@ -533,7 +533,8 @@ export const fa = defineLocale({
         mono: 'خاکستری تمیز — مینیمال و متمرکز',
         openamer: 'خنثی‌های شیشه‌ای با تأکیدهای آبی OpenAmer',
         'openamer-2026': 'خاکستری‌های خنثی، اکشن‌های تقریباً مشکی، کامپوزر قرصی — استاندارد ۲۰۲۶',
-        slate: 'آبی سنگی سرد — تم متمرکز توسعه‌دهنده'
+        slate: 'آبی سنگی سرد — تم متمرکز توسعه‌دهنده',
+        'openamer-2027': 'بوم کاغذی لایه‌لایه، تیرهٔ ابسیدین، یک سیگنال آبی — استاندارد ۲۰۲۷'
       },
       themeSearchPlaceholder: 'تم‌های خود یا VS Code Marketplace را جستجو کنید…',
       themeMarketplaceTag: 'از VS Code Marketplace'

@@ -1129,7 +1129,8 @@ export const nd = defineLocale({
         openamer: 'Ama-neutral e-glass anemibala eluhlaza okwesibhakabhaka yakwa-OpenAmer',
         'openamer-2026':
           'Imibala empunga engakhethi, izenzo eziseduze nokumnyama, i-composer yepilisi — umgangatho ka-2026',
-        slate: 'Luhlaza olupholile olufana ne-slate — itimu yomthuthukisi egxile'
+        slate: 'Luhlaza olupholile olufana ne-slate — itimu yomthuthukisi egxile',
+        'openamer-2027': 'Ibhola elihle eliphezulu elinye isigaba esibhekisayo esibomvu — isikayiso se-2027'
       },
       themeSearchPlaceholder: 'Sesha amathimu akho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka ku-VS Code Marketplace'

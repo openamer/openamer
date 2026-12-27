@@ -520,7 +520,8 @@ export const sa = defineLocale({
         mono: 'साफ़ ग्रेस्केल — न्यूनतम और केंद्रित',
         openamer: 'काँच जैसे न्यूट्रल रंग, OpenAmer नीले स्पर्शों के साथ',
         'openamer-2026': 'उदासीन धूसर रंग, लगभग कालील क्रियाएँ, गोलाकार संयोजक — 2026 का मानक',
-        slate: 'शीतल स्लेट नीला — विकासक के लिए उपयोगी थीम'
+        slate: 'शीतल स्लेट नीला — विकासक के लिए उपयोगी थीम',
+        'openamer-2027': 'स्तरितपत्रकैनवासः, अञ्जनकृष्णः, एकः नीलसङ्केतः — 2027 मानकम्'
       },
       themeSearchPlaceholder: 'अपनी थीम या VS Code मार्केटप्लेस खोजें…',
       themeMarketplaceTag: 'VS Code मार्केटप्लेस से'
@@ -729,7 +730,7 @@ export const sa = defineLocale({
         'OpenAmer दूरस्थ होस्ट पर स्थापित नहीं है। इसे वहाँ स्थापित करें (`curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh`) अथवा OpenAmer का पथ निर्धारित करें।',
       sshErrPlatform:
         'असमर्थित दूरस्थ प्लेटफ़ॉर्म। OpenAmer Desktop SSH मोड Linux, macOS और Windows दूरस्थ होस्टों का समर्थन करता है।',
-      sshErrTimeout: 'SSH connection timed out. The host may be unreachable or asleep.',
+      sshErrTimeout: 'SSH संयोजनम् समयातीतम् अभवत्। होस्ट् अप्राप्यः वा सुप्तः वा स्यात्।',
       sshErrUpdateRequired: 'Desktop SSH से संपर्क करने से पहले दूरस्थ होस्ट पर OpenAmer अद्यतन करें।',
       sshErrUnknown: 'SSH संपर्क विफल रहा।',
       profileConnection: profile =>

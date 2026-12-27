@@ -532,7 +532,8 @@ export const nv = defineLocale({
         mono: "Tʼį́ yá'átʼéh'į́ grayscale — tʼáá ałhání dóó nitsáhákees",
         openamer: "Tʼį́ yá'átʼéh'į́ glass dóó OpenAmer blue yá'átʼéh'į́",
         'openamer-2026': "Tʼį́ yá'átʼéh'į́ grey, tʼį́ yee' nitsáhákees actions, pill composer — 2026 díí bee ííshjání",
-        slate: 'Tʼááʼááshíʼ blue — biniiyé tʼááłáʼí'
+        slate: 'Tʼááʼááshíʼ blue — biniiyé tʼááłáʼí',
+        'openamer-2027': 'Navajo: Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Hózhóóh bee hólǫ́',
       themeMarketplaceTag: 'VS Code Marketplace łeh'

@@ -531,7 +531,8 @@ export const si = defineLocale({
         mono: 'පිරිසිදු අසලු-අළු පැහැය — අවම සහ අවධානය කළ',
         openamer: 'වීදුරු අනිත්තර පැහැය සමඟ OpenAmer නිල් උපලෙස්',
         'openamer-2026': 'මධ්‍යම අළු අනුර්ණ, කළුපැත්ත ක්‍රියා, pill composer — 2026 ප්‍රමිතිය',
-        slate: 'සීතල තල නිල් — අවධානය යොමු කරන ඩිවලෝපර් තේමාව'
+        slate: 'සීතල තල නිල් — අවධානය යොමු කරන ඩිවලෝපර් තේමාව',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'ඔබගේ තේමා හෝ VS Code Marketplace සොයන්න…',
       themeMarketplaceTag: 'VS Code Marketplace එකින්'
@@ -2226,7 +2227,7 @@ ${mode} පෙරනිමිය තබා ගැනීමට හිස්ව �
           title: 'AI හා මැනුල් විශ්ලේෂණය සසඳන්න'
         },
         'compare-options': {
-          body: ' [Option A] හා [Option B] සඳහා [project] සඳහා එකම මাপকදර්ශකයන්ට වඩා වාසි හා අවාසි ලැයිස්තුගත කර, පසුව එකක් නිර්දේශ කරන්න.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'විකල්ප A හා B වගකීම් මැනව'
         },
         'compare-history': {

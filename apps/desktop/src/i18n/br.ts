@@ -532,7 +532,8 @@ export const br = defineLocale({
         mono: 'Skalaer gris klan — minimal ha pouez',
         openamer: 'Neutraalioù stiv gant touchou bleu OpenAmer',
         'openamer-2026': 'Grisioù neptu, oberoù tost du, kompozer pilhenn — ar standard 2026',
-        slate: 'Glas ardoazh yen — tem darbarerien kreizet'
+        slate: 'Glas ardoazh yen — tem darbarerien kreizet',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Klaskit ho temoù pe VS Code Marketplace…',
       themeMarketplaceTag: 'Eus VS Code Marketplace'
@@ -2518,7 +2519,7 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
           title: 'Steuñv adlakaat'
         },
         'debug-repro': {
-          body: "This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.",
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Kreuñit ur reproduk시ounn'
         },
         'read-stacktrace': {

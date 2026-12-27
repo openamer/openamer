@@ -514,7 +514,8 @@ export const ch = defineLocale({
         mono: 'Eskala gris limpio — minimal yan enfokådo',
         openamer: 'Neutral kristal yan aksent asul OpenAmer',
         'openamer-2026': 'Gris neutru, areas casi negru, compositor pill — el estandár de 2026',
-        slate: "Blau slate friu — tema enfoká pa' developer"
+        slate: "Blau slate friu — tema enfoká pa' developer",
+        'openamer-2027': "Låmpapier kanväs, obsidian dark, unu blue signal — lina' 2027 standard"
       },
       themeSearchPlaceholder: 'Buska tus temas o el VS Code Marketplace…',
       themeMarketplaceTag: 'Dini el VS Code Marketplace'

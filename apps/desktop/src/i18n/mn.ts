@@ -300,7 +300,8 @@ export const mn = defineLocale({
         mono: 'Цэвэр саарал өнгө — энгийн бөгөөд төвлөрсөн',
         openamer: 'OpenAmer-ийн хөх өнгө аястай шилэн саармаг өнгө',
         'openamer-2026': 'Дунд савхан өнгө, бараг хар үйлдлүүд, таблет хэлбэрийн зохицуулагч — 2026 оны стандарт',
-        slate: 'Сэлгэмэл хөх өнгө — хөгжүүлэгчидэд төвлөрсөн загвар'
+        slate: 'Сэлгэмэл хөх өнгө — хөгжүүлэгчидэд төвлөрсөн загвар',
+        'openamer-2027': 'Давхарласан цаасан канвас, обсидиан хар, нэг цэнхэр дохио — 2027 оны стандарт'
       },
       themeSearchPlaceholder: 'Өөрийн загварууд эсвэл VS Code Marketplace-ийг хайна…',
       themeMarketplaceTag: 'VS Code Marketplace-ээс'
@@ -770,7 +771,7 @@ export const mn = defineLocale({
       moaDesc:
         'Mixture of Agents провайдерийн доор загвар гэж харагдах нэртэй пресетүүдийг тохируулна. Агрегатор нь үйлчилж буй мод бөгөөд tool loop-ийн бүх алхамыг гүйцэтгэдэг, ажиллалтын ихэнх зардал нь түүний провайдерт тооцогдоно.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} туслах даалгавар ${count === 1 ? '' : 's'} (${names}) таны үндсэн загвар дээр биш, ${provider} дээр ажилласаар байна.`,
       otherProviders: 'бусад провайдерууд',
       setDefault: 'Анхны болгох',
       addPreset: 'Пресет нэмэх',
@@ -1692,9 +1693,9 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     deliveryLabels: {
       local: 'Энэ десктоп',
       email: 'Имэйл',
-      telegram: 'Телеграм',
-      discord: 'Дискорд',
-      slack: 'Слак'
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Өдөр бүр',
