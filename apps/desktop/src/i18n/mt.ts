@@ -327,7 +327,7 @@ export const mt = defineLocale({
         openamer: "Ħġieġ newtrali b'aċċenti blu OpenAmer",
         'openamer-2026': 'Griżijiet newtrali, azzjonijiet kważi suwed, kompożitur pillola — l-istandard tal-2026',
         slate: 'Blu slate frisk — tema ffukata għall-iżviluppaturi',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas tat-tipkett tat-tfal, obsidian scuro, un segnal blu — lo standard 2027'
       },
       themeSearchPlaceholder: 'Fittex it-temi tiegħek jew fil-VS Code Marketplace…',
       themeMarketplaceTag: 'Mill-VS Code Marketplace'

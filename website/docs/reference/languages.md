@@ -222,7 +222,7 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `to` | Lea faka-Tonga | Tonga | 94% | 89% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 76% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 99% | LTR |
-| `ts` | Xitsonga | Tsonga | 93% | 76% | LTR |
+| `ts` | Xitsonga | Tsonga | 93% | 78% | LTR |
 | `tn` | Setswana | Tswana | 92% | 97% | LTR |
 | `tr` | Türkçe | Turkish | 93% | 76% | LTR |
 | `tk` | Türkmençe | Turkmen | 94% | 76% | LTR |
