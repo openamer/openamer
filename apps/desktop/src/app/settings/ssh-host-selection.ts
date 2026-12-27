@@ -41,11 +41,7 @@ function selectSshHost<T extends SshConnectionDraft>(state: T, host: string): T 
 // host that is no longer active. Anything the user typed wins over the resolved
 // default, and a resolved port of 22 collapses back to null to match the draft's
 // "unset" convention.
-function enrichSelectedSshHost<T extends SshConnectionDraft>(
-  state: T,
-  host: string,
-  resolved: SshConfigDefaults
-): T {
+function enrichSelectedSshHost<T extends SshConnectionDraft>(state: T, host: string, resolved: SshConfigDefaults): T {
   if (state.sshHost !== host) {
     return state
   }

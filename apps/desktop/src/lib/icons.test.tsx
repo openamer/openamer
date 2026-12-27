@@ -16,9 +16,7 @@ import * as icons from '@/lib/icons'
 
 type IconComponent = ComponentType<Record<string, unknown>>
 
-const ICONS = Object.entries(icons).filter(([, value]) => typeof value === 'function') as Array<
-  [string, IconComponent]
->
+const ICONS = Object.entries(icons).filter(([, value]) => typeof value === 'function') as Array<[string, IconComponent]>
 
 function render(Icon: IconComponent, props: Record<string, unknown> = {}): string {
   return renderToStaticMarkup(createElement(Icon, props))
@@ -35,7 +33,9 @@ describe('icons module', () => {
     for (const [name, Icon] of ICONS) {
       const markup = render(Icon)
 
-      if (!markup.includes('<svg')) {continue}
+      if (!markup.includes('<svg')) {
+        continue
+      }
 
       // The wrapper's signature: corner circles at (4,4)/(20,4) and the faint frame.
       if (/<circle[^>]*cx="4"[^>]*cy="4"/.test(markup) || /<circle[^>]*cy="4"[^>]*cx="4"/.test(markup)) {
@@ -52,9 +52,13 @@ describe('icons module', () => {
     for (const [name, Icon] of ICONS) {
       const markup = render(Icon)
 
-      if (!markup.includes('<svg')) {continue}
+      if (!markup.includes('<svg')) {
+        continue
+      }
 
-      if (markup.includes('<line') && markup.includes('opacity="0.3"')) {offenders.push(name)}
+      if (markup.includes('<line') && markup.includes('opacity="0.3"')) {
+        offenders.push(name)
+      }
     }
 
     expect(offenders).toEqual([])
@@ -66,7 +70,9 @@ describe('icons module', () => {
     for (const [name, Icon] of ICONS) {
       const markup = render(Icon, { size: 12 })
 
-      if (!markup.includes('width="12"') || !markup.includes('height="12"')) {offenders.push(name)}
+      if (!markup.includes('width="12"') || !markup.includes('height="12"')) {
+        offenders.push(name)
+      }
     }
 
     expect(offenders).toEqual([])

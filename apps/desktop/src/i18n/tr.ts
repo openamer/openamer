@@ -1163,8 +1163,7 @@ export const tr = defineLocale({
       landingHint:
         'Resmi dizin, GitHub ve topluluk kaynaklarından yüklenebilir becerilere göz atmak için merkezde arayın.',
       noResults: 'Merkezde eşleşen beceri bulunamadı.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'sonuç' : 'sonuçlar'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'sonuç' : 'sonuçlar'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Zaman aşımı: ${sources}`,
       installed: 'Kurulu',
       install: 'Kur',
