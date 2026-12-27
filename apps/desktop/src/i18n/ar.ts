@@ -526,7 +526,8 @@ export const ar = defineLocale({
         mono: 'رمادي نقي — بسيط ومركّز',
         openamer: 'ألوان محايدة زجاجية مع لمسات زرقاء من OpenAmer',
         'openamer-2026': 'رماديات محايدة، إجراءات قريبة من الأسود، محرّر على شكل حبّة — معيار 2026',
-        slate: 'أزرق أردوازي بارد — سمة مطوّرين مركّزة'
+        slate: 'أزرق أردوازي بارد — سمة مطوّرين مركّزة',
+        'openamer-2027': 'لوحة ورقية متعددة الطبقات، بسواد السبج، وإشارة زرقاء واحدة — معيار 2027'
       },
       themeSearchPlaceholder: 'ابحث في سماتك أو في VS Code Marketplace…',
       themeMarketplaceTag: 'من VS Code Marketplace'

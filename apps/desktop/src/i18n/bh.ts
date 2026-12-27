@@ -45,7 +45,7 @@ export const bh = defineLocale({
     update: 'अपडेट करीं',
     on: 'चालू',
     off: 'बंद',
-    tryHint: term => `“${term}” 시도`
+    tryHint: term => `Try “${term}”`
   },
   fileMenu: {
     revealFinder: 'Finder में देखाईं',
@@ -506,8 +506,8 @@ export const bh = defineLocale({
         noMatch: query => `कोई भी पेट "${query}" से मेल नहीं खाता।`,
         countCapped: (cap, total) => `${cap} देखावल बा ${total} में — खोजबे खातिर टाइप करीं।`,
         count: n => `${n} पालतू${n === 1 ? '' : 's'}।`,
-        uninstall: name => `${name} 제거`,
-        delete: name => `${name} 삭제`,
+        uninstall: name => `Uninstall ${name}`,
+        delete: name => `Delete ${name}`,
         deleteTitle: name => `${name} हटाएँ?`,
         rename: name => `${name} का नाम बदलें`,
         exportPet: name => `${name} एक्सपोर्ट करीं`,
@@ -529,7 +529,8 @@ export const bh = defineLocale({
         mono: 'साफ ग्रेस्केल — न्यूनतम आ केंद्रित',
         openamer: 'ग्लास न्यूट्रल्स आ OpenAmer नीला एक्सेंट के साथ',
         'openamer-2026': 'उदासीन ग्रे, निकट-काले क्रियाएँ, पिल कंपोज़र — 2026 का मानक',
-        slate: 'शीतल स्लेट नीला — विकासक के लिए केंद्रित थीम'
+        slate: 'शीतल स्लेट नीला — विकासक के लिए केंद्रित थीम',
+        'openamer-2027': 'परतदार कागज कैनवास, अब्सीडियन काला, एक नीला संकेत — 2027 के मानक'
       },
       themeSearchPlaceholder: 'अपनी थीम या VS Code Marketplace खोजें…',
       themeMarketplaceTag: 'VS Code Marketplace से'
@@ -724,7 +725,7 @@ export const bh = defineLocale({
         `कनेक्शन का उपयोग केवल तब किया जाता है जब “${profile}” सक्रिय प्रोफाइल हो। इसके ओवरराइड को हटाने के लिए 'डिफ़ॉल्ट गेटवे का उपयोग करें' चुनें।`,
       cloudTitle: 'OpenAmer क्लाउड',
       cloudSignInTitle: 'OpenAmer क्लाउड',
-      cloudOrgRole: role => `역할: ${role}`,
+      cloudOrgRole: role => `Role: ${role}`,
       cloudRefresh: 'रीफ्रेश',
       cloudConnect: 'कनेक्ट',
       cloudConnectedTitle: 'कनेक्टेड',
@@ -1004,7 +1005,7 @@ export const bh = defineLocale({
       postSetupErrorMessage: step => `${step} लॉग चेक करें।`,
       postSetupFailed: step => `${step} सेटअप चलाने में विफल`,
       webSearchActive: backend => `खोज: ${backend}`,
-      webExtractActive: backend => `추출: ${backend}`,
+      webExtractActive: backend => `Extract: ${backend}`,
       webCapabilitySelectedMessage: (provider, capability) => `${provider} अब वेब ${capability} संभालत बा।`,
       failedSelectCapability: provider => `${provider} सेट करे में विफल भइल`,
       modelCount: count => `${count} मॉडल${count === 1 ? '' : 's'}`,
@@ -1833,9 +1834,9 @@ export const bh = defineLocale({
     },
     deliveryLabels: {
       local: 'ई डेस्कटॉप',
-      telegram: 'टेलीग्राम',
-      discord: 'डिस्कॉर्ड',
-      slack: 'स्लैक',
+      telegram: 'Telegram',
+      discord: 'Discord',
+      slack: 'Slack',
       email: 'ईमेल'
     },
     topOfHour: 'हर घंटा के शुरुआत में',
