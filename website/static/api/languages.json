@@ -25,7 +25,7 @@
     "cli_keys": 330,
     "cli_at_least_90pct": 185,
     "cli_at_least_50pct": 185,
-    "desktop_at_least_50pct": 186,
+    "desktop_at_least_50pct": 185,
     "fully_english_locales": []
   },
   "languages": [
@@ -229,8 +229,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3077,
-        "translated_share": 0.8482
+        "strings": 1592,
+        "translated_share": 0.0879
       }
     },
     {

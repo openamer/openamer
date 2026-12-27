@@ -21,7 +21,7 @@ numbers below are measurements, not marketing.
 | Right-to-left locales | `ar`, `dv`, `fa`, `he`, `ku`, `ps`, `sd`, `ug`, `ur`, `yi` |
 | CLI catalogs at ≥90% translated | 185 of 187 |
 | CLI catalogs at ≥50% translated | 185 of 187 |
-| Desktop catalogs at ≥50% translated | 186 of 187 |
+| Desktop catalogs at ≥50% translated | 185 of 187 |
 
 Translation share means: the fraction of values that differ from the English
 catalog. A catalog that exists but was never translated counts as 0% here —
@@ -68,7 +68,7 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `hy` | Հայերեն | Armenian | 95% | 100% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 80% | LTR |
 | `av` | Авар | Avaric | 94% | 97% | LTR |
-| `ae` | Avesta | Avestan | 94% | 85% | LTR |
+| `ae` | Avesta | Avestan | 94% | 9% | LTR |
 | `ay` | Aymar aru | Aymara | 93% | 92% | LTR |
 | `az` | Azərbaycan | Azerbaijani | 93% | 100% | LTR |
 | `bm` | Bamanankan | Bambara | 95% | 83% | LTR |
