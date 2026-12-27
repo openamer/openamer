@@ -488,7 +488,8 @@ export const jv = defineLocale({
         mono: 'Skala abu-abu resik — minimal lan fokus',
         openamer: 'Netral kaca karo aksen biru OpenAmer',
         'openamer-2026': 'Werna abu-abu netral, aksi meh ireng, komposer pil — standar 2026',
-        slate: 'Biru slate adhem — tema pangembang fokus'
+        slate: 'Biru slate adhem — tema pangembang fokus',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Golek tema sampeyan utawa VS Code Marketplace…',
       themeMarketplaceTag: 'Saka VS Code Marketplace'

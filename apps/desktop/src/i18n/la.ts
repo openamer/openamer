@@ -529,7 +529,8 @@ export const la = defineLocale({
         mono: 'Scala canorum munda — minima et intenta',
         openamer: 'Neutra vitrea cum accentibus caeruleis OpenAmer',
         'openamer-2026': 'Gry neutra, actiones fere nigrae, compositor pillularum — norma anni 2026',
-        slate: 'Slateus caeruleus frigidus — thema developeris intentum'
+        slate: 'Slateus caeruleus frigidus — thema developeris intentum',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Quaere thema tua aut VS Code Marketplace…',
       themeMarketplaceTag: 'Ex VS Code Marketplace'
