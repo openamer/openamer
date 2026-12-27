@@ -713,7 +713,8 @@ export const tl = defineLocale({
         mono: 'Malinis na grayscale — payak at nakatuon',
         openamer: 'Glass neutral na may asul na accent ng OpenAmer',
         'openamer-2026': 'Neutral na grey, halos-black na mga aksyon, pill composer — ang pamantayan ng 2026',
-        slate: 'Cool na slate blue — tema para sa nakatuon na developer'
+        slate: 'Cool na slate blue — tema para sa nakatuon na developer',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Maghanap ng iyong mga tema o sa VS Code Marketplace…',
       themeMarketplaceTag: 'Mula sa VS Code Marketplace'
