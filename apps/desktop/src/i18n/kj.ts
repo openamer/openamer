@@ -478,7 +478,8 @@ export const kj = defineLocale({
         mono: 'Grayscaleu pure — minimali, focusi',
         openamer: 'Glassu neutrali, OpenAmer bluei accenti',
         'openamer-2026': 'Grisa neutra, akci negri, pila kompozitor — la norma de 2026',
-        slate: 'Blua ardiya freska — tema fokusata de developera'
+        slate: 'Blua ardiya freska — tema fokusata de developera',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Serka en tus temas o en la Merketa de VS Code…',
       themeMarketplaceTag: 'De la Merketa de VS Code'
