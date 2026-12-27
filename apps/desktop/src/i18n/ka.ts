@@ -433,7 +433,7 @@ export const ka = defineLocale({
         openamer: 'მინისფერი ნეიტრალური ტონები OpenAmer-ის ლურჯი აქცენტებით',
         'openamer-2026': 'ნეიტრალური გრეები, თითქმის შავი ქმედებები, პილის კომპოზიტორი — 2026 წლის სტანდარტი',
         slate: 'გამორჩეული შისტისფერი — ფოკუსირებული დეველოპერის თემა',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ლეჩი კანვასი, ობსidian შავი, ერთი მწვანე სიგნალი — 2027-ის სტანდარტი'
       },
       themeSearchPlaceholder: 'მოძებნეთ თქვენი თემები ან VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace-დან'
