@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import ctypes
+import math
 import json
 import os
 import re
@@ -475,6 +476,167 @@ def _expand_query(query: str) -> str:
     return expansion
 
 
+# --- rerank tier ------------------------------------------------------------
+# scripts/bench/memory_eval.py measured this scorer (backend "rerank") at 16/50
+# recall@5 against 12/50 for the embedding alone on the 50 labelled questions.
+# The arithmetic here is the same, on the same tokenizer, so the numbers carry
+# over; what is new is that it runs on the in-turn path and caches its frames
+# per store state:
+#   * cosine    (1.5) raw nomic cosine over the pool
+#   * coverage  (1.3) IDF-weighted share of the question's content terms
+#   * numbers   (0.5) share of the question's multi-digit numbers present
+#   * rare      (0.2) question terms with df <= 2 present, capped at 4
+_RR_TOKEN = re.compile(
+    r"[a-z\u00e0-\u00ff\u0161\u0111\u010d\u0107\u017e_]"
+    r"[a-z\u00e0-\u00ff\u0161\u0111\u010d\u0107\u017e0-9_.\-]{3,}"
+)
+_RR_CACHE = {"key": None, "frame": None}
+
+
+def _rr_tokens(text: str) -> set:
+    return set(_RR_TOKEN.findall(text.lower()))
+
+
+def _rr_idf(document_frequency: int, total: int) -> float:
+    return math.log((total + 1.0) / (document_frequency + 1.0)) + 1.0
+
+
+def _rr_question_features(question: str, df: dict, total: int):
+    sequence = _RR_TOKEN.findall(question.lower())
+    ceiling = max(40, int(total * 0.05))
+    content = [term for term in sequence if len(term) >= 4 and df.get(term, 0) <= ceiling]
+    numbers = re.findall(r"\d{2,}", question)
+    mass = sum(_rr_idf(df.get(term, 0), total) for term in set(content)) or 1.0
+    return content, numbers, mass
+
+
+def _rr_frame():
+    """Per-store-state frames: {digest: (eval tokens, lm tokens, lower text)},
+    the eval tokenizer's df and total. Cached by store mtime+size."""
+    try:
+        stat = EPISODES.stat()
+    except OSError:
+        return None
+    key = (stat.st_mtime_ns, stat.st_size)
+    if _RR_CACHE["key"] == key and _RR_CACHE["frame"] is not None:
+        return _RR_CACHE["frame"]
+    try:
+        import longterm_memory as lm
+    except Exception:
+        return None
+    try:
+        eps = lm._load_cached()
+    except Exception:
+        return None
+    if not eps:
+        return None
+    docs = {}
+    df = {}
+    for record in eps:
+        text = record.get("text") or ""
+        digest = lm._text_digest(text)
+        if not text.strip() or digest in docs:
+            continue
+        toks = _rr_tokens(text)
+        docs[digest] = (toks, lm._tokens(text), text.lower(), record)
+        for term in toks:
+            df[term] = df.get(term, 0) + 1
+    frame = {"docs": docs, "df": df, "total": len(docs)}
+    _RR_CACHE.update({"key": key, "frame": frame})
+    return frame
+
+
+def _rerank_rank(query: str, k: int = 5, pool=None):
+    """Wide nomic pool + lexical pool, then the memory_eval evidence rerank."""
+    import numpy as np
+    if pool is None:
+        try:
+            pool = int(os.environ.get("OPENAMER_RECALL_RERANK_POOL", "50"))
+        except ValueError:
+            pool = 50
+    import longterm_memory as lm
+
+    frame = _rr_frame()
+    if frame is None:
+        return None
+    index = lm._nomic_index()
+    matrix = index.get("matrix")
+    hashes = index.get("hashes")
+    if matrix is None or not hashes:
+        return None
+    query_vector = lm._nomic_embed(query)
+    if query_vector is None:
+        return None
+    sims = matrix @ query_vector
+    order = np.argsort(-sims)[: max(pool * 4, 200)]
+    semantic_scores = {str(hashes[i]): float(sims[i]) for i in order[:pool]}
+
+    eps = lm._load_cached()
+    df_lm, total_lm = lm._document_frequencies(eps)
+    qt = lm._tokens(query)
+    weights = {
+        token: math.log((total_lm + 1) / (df_lm.get(token, 0) + 1)) + 0.05 for token in qt
+    }
+    weight_total = sum(weights.values()) or 1.0
+    lexical = []
+    for digest, entry in frame["docs"].items():
+        hit = sum(w for token, w in weights.items() if token in entry[1])
+        if hit > 0:
+            lexical.append((hit / weight_total, digest))
+    lexical.sort(key=lambda pair: -pair[0])
+
+    candidates = list(
+        dict.fromkeys(
+            [str(hashes[i]) for i in order[:pool]] + [digest for _s, digest in lexical[:pool]]
+        )
+    )
+    df = frame["df"]
+    total = frame["total"]
+    content, numbers, mass = _rr_question_features(query, df, total)
+    unique_content = set(content)
+    scored = []
+    for digest in candidates:
+        entry = frame["docs"].get(digest)
+        if entry is None:
+            continue
+        toks, _lm_tokens, lowered, _record = entry
+        coverage = sum(
+            _rr_idf(df.get(term, 0), total) for term in unique_content if term in toks
+        ) / mass
+        rare = sum(1 for term in unique_content if df.get(term, 0) <= 2 and term in toks)
+        numeric = (
+            sum(1 for n in numbers if n in lowered) / len(numbers) if numbers else 0.0
+        )
+        cosine = semantic_scores.get(digest, 0.0)
+        scored.append(
+            (1.5 * cosine + 1.3 * coverage + 0.5 * numeric + 0.2 * min(rare, 4), digest)
+        )
+    if not scored:
+        return None
+    scored.sort(key=lambda pair: (-pair[0], pair[1]))
+
+    qt_recall = tokens(query)
+    out = []
+    best = scored[0][0] or 1.0
+    for value, digest in scored[:k]:
+        entry = frame["docs"].get(digest)
+        if entry is None:
+            continue
+        record = entry[3]
+        text = record.get("text") or ""
+        out.append({
+            "score": round(float(value), 4),
+            "sim": round(float(value / best), 4),
+            "overlap": len(qt_recall & tokens(text)),
+            "ts": record.get("ts", ""),
+            "kind": record.get("kind", ""),
+            "text": text[:400],
+            "topic": sorted(qt_recall & tokens(text))[:6],
+            "tier": "rerank",
+        })
+    return out or None
+
+
 def _nomic_rank(query: str, k: int = 5):
     """Semantic tier over the 768-dim local embedding index, or None.
 
@@ -496,6 +658,13 @@ def _nomic_rank(query: str, k: int = 5):
     expansion = _expand_query(query)
     if expansion:
         text = query + "\n" + expansion
+    if os.environ.get("OPENAMER_RECALL_RERANK", "1") != "0":
+        try:
+            reranked = _rerank_rank(text, k)
+        except Exception:
+            reranked = None
+        if reranked:
+            return reranked
     try:
         pairs = _lm.query(text, k=k)
     except Exception:
