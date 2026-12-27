@@ -2161,7 +2161,7 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
           title: 'Ni iki bigaragara'
         },
         'decision-record': {
-          body: "This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.",
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: "Andika inyandiko y'ihitamo"
         },
         'second-opinion': {
