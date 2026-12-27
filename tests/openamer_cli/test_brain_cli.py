@@ -320,3 +320,56 @@ def test_build_brain_parser_print_help_on_no_subcommand(capsys):
     assert "status" in out
     assert "graph" in out
     assert "insights" in out
+
+
+# -- torch hand-off: the agent venv has no torch, the install venv does -------
+
+def test_reexec_forwards_the_childs_output_and_exit_code(monkeypatch, capsys):
+    import subprocess as _sp
+
+    monkeypatch.delenv("OPENAMER_BRAIN_REEXEC", raising=False)
+    monkeypatch.setattr(brain_cli, "_find_torch_python", lambda: "C:/fake/python.exe")
+    seen = {}
+
+    class _P:
+        returncode = 0
+        stdout = "Local CPU brain\n"
+        stderr = ""
+
+    def fake_run(cmd, **kw):
+        seen["cmd"] = list(cmd)
+        seen["kw"] = kw
+        return _P()
+
+    monkeypatch.setattr(_sp, "run", fake_run)
+    assert brain_cli._reexec_with_torch() == 0
+    assert seen["cmd"][1:] == ["-m", "openamer_cli.main"] or seen["cmd"][1] == "-m"
+    assert "Local CPU brain" in capsys.readouterr().out
+    assert seen["kw"].get("env", {}).get("OPENAMER_BRAIN_REEXEC") == "1"
+
+
+def test_reexec_does_not_loop_when_already_reexecuted(monkeypatch):
+    monkeypatch.setenv("OPENAMER_BRAIN_REEXEC", "1")
+    called = []
+    monkeypatch.setattr(brain_cli, "_find_torch_python", lambda: called.append(1) or "C:/fake/python.exe")
+    assert brain_cli._reexec_with_torch() is None
+    assert called == []
+
+
+def test_missing_torch_hands_off_and_exits_with_the_childs_code(monkeypatch):
+    import sys as _sys
+
+    monkeypatch.setitem(_sys.modules, "torch", None)  # makes "import torch" raise ImportError
+    monkeypatch.setattr(brain_cli, "_reexec_with_torch", lambda: 7)
+    with pytest.raises(SystemExit) as exc:
+        brain_cli._load_brain_module("openamer_unified")
+    assert exc.value.code == 7
+
+
+def test_no_torch_interpreter_still_prints_the_honest_hint(monkeypatch, capsys):
+    import sys as _sys
+
+    monkeypatch.setitem(_sys.modules, "torch", None)
+    monkeypatch.setattr(brain_cli, "_reexec_with_torch", lambda: None)
+    assert brain_cli._load_brain_module("openamer_unified") is None
+    assert "torch is not installed" in capsys.readouterr().out

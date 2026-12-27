@@ -401,11 +401,85 @@ _TORCH_HINT = (
 )
 
 
+_TORCH_PY = {"checked": False, "path": None}
+
+
+def _find_torch_python():
+    """An interpreter that can import torch, or None (cached per process).
+
+    The CLI runs in the agent venv, which deliberately carries no torch; the
+    local brain has always been run with the install venv (<home>/venv).
+    Measured 2026-12-27: `openamer brain model` in the agent venv printed
+    "torch is not installed" while <home>/venv/Scripts/python.exe imports
+    torch 2.14.0+cpu and the brain modules fine.
+    """
+    import subprocess
+
+    if _TORCH_PY["checked"]:
+        return _TORCH_PY["path"]
+    _TORCH_PY["checked"] = True
+    candidates = []
+    env = os.environ.get("OPENAMER_TORCH_PYTHON")
+    if env:
+        candidates.append(env)
+    home = os.environ.get("OPENAMER_HOME") or os.path.join(
+        os.path.expanduser("~"), "AppData", "Local", "openamer-laptop"
+    )
+    candidates.append(os.path.join(home, "venv", "Scripts", "python.exe"))
+    candidates.append(os.path.join(os.path.expanduser("~"), "venv2", "Scripts", "python.exe"))
+    for cand in candidates:
+        if not cand or not os.path.isfile(cand):
+            continue
+        try:
+            if os.path.normcase(os.path.abspath(cand)) == os.path.normcase(
+                os.path.abspath(sys.executable)
+            ):
+                continue
+            probe = subprocess.run(
+                [cand, "-c", "import torch"], capture_output=True, timeout=90
+            )
+        except Exception:
+            continue
+        if probe.returncode == 0:
+            _TORCH_PY["path"] = cand
+            return cand
+    return None
+
+
+def _reexec_with_torch():
+    """Run the same command under an interpreter that has torch; rc or None."""
+    import subprocess
+
+    if os.environ.get("OPENAMER_BRAIN_REEXEC") == "1":
+        return None
+    candidate = _find_torch_python()
+    if candidate is None:
+        return None
+    root = str(Path(__file__).resolve().parent.parent)
+    env = dict(os.environ, OPENAMER_BRAIN_REEXEC="1")
+    try:
+        proc = subprocess.run(
+            [candidate, "-m", "openamer_cli.main", *sys.argv[1:]],
+            cwd=root, env=env, capture_output=True, text=True,
+            encoding="utf-8", errors="replace",
+        )
+    except Exception:  # noqa: BLE001 -- a failed handoff must not mask the hint
+        return None
+    if proc.stdout:
+        sys.stdout.write(proc.stdout)
+    if proc.stderr:
+        sys.stderr.write(proc.stderr)
+    return proc.returncode
+
+
 def _load_brain_module(name: str):
     """Import ``openamer_brain.<name>``, or print an honest hint and return None."""
     try:
         import torch  # noqa: F401
     except ImportError:
+        rc = _reexec_with_torch()
+        if rc is not None:
+            raise SystemExit(rc)
         print("✗ CPU brain unavailable.")
         print(_TORCH_HINT)
         return None
