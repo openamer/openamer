@@ -531,7 +531,8 @@ export const tt = defineLocale({
         mono: 'Чиста соры гамма — минималь һәм тупланган',
         openamer: 'Пыяла нейтраль төсләр, OpenAmer зәңгәр акцентлары белән',
         'openamer-2026': 'Үртач төскәр төсләр, җигмән кара төсле амаллар, төш рәвешле төзү — 2026 стандарты',
-        slate: 'Салкын таш көк — уңайлаштырылган үзелүче тема'
+        slate: 'Салкын таш көк — уңайлаштырылган үзелүче тема',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Үз темаларыңызны яки VS Code Marketplace-ны эзләгез…',
       themeMarketplaceTag: 'VS Code Marketplace-тан'

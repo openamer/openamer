@@ -288,7 +288,7 @@ export const ts = defineLocale({
         openamer: 'Neutrals ya glass ni blue ya OpenAmer',
         'openamer-2026': 'Mampgrey e a ndlopha, swikundla e phepha, composer ya pilha — 2026 standard',
         slate: "Blue e phepha ya slate — theme ya n'wini ya vukondzisi",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Layi papapier kanvases, obisidi daka, nwe blue signal — yi 2027 standard'
       },
       themeSearchPlaceholder: 'Tindzisa ematimu yotana eka VS Code Marketplace…',
       themeMarketplaceTag: 'Eka VS Code Marketplace'
