@@ -581,7 +581,8 @@ export const fo = defineLocale({
         mono: 'Rein grátónar — minimalt og fokuserað',
         openamer: 'Glasneutralar við OpenAmer bláum áherslum',
         'openamer-2026': 'Neutralir gráir, nær-svørt tøk, pillusamsetari — 2026 standardurin',
-        slate: 'Kølin skiferblá — fokuserað mennaratema'
+        slate: 'Kølin skiferblá — fokuserað mennaratema',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Leita í temum tínum ella á VS Code Marketplace…',
       themeMarketplaceTag: 'Frá VS Code Marketplace'

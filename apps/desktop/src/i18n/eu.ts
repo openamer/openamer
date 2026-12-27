@@ -534,7 +534,7 @@ export const eu = defineLocale({
         openamer: 'Beira neutroak OpenAmer urdinaren azentuekin',
         'openamer-2026': 'Gris neutralak, ekintzak ia beltzak, pilula konposatzailea — 2026ko estandarra',
         slate: 'Urdin arbel lasterratsua — garatzaileentzat fokuzatutako gaia',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Papela zerrenda zerrendik, obsidian gora, zuri zirkulua bat — estandar 2027ekoa'
       },
       themeSearchPlaceholder: 'Bilatu zure gaiak edo VS Code Marketplace…',
       themeMarketplaceTag: 'VS Code Marketplace-etik'
