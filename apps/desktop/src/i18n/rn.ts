@@ -298,7 +298,8 @@ export const rn = defineLocale({
         mono: 'Umuhondo — gusa kandi bifit umugenge',
         openamer: "Ibareera n'ibintu by'ubururu bw'OpenAmer",
         'openamer-2026': "Ibarafu z'umuhondo uhukwanye, ibintu birabukeye, umuhandisi w'ibuye — ibisanzwe bya 2026",
-        slate: "Ibarafu y'umuhondo w'ubururu buke — isura y'abahinduzi ifitakaye"
+        slate: "Ibarafu y'umuhondo w'ubururu buke — isura y'abahinduzi ifitakaye",
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Shakisha imirongo yawe cyangwa indangururamajwi ya VS Code…',
       themeMarketplaceTag: 'Kuri indangururamajwi ya VS Code'
@@ -2160,7 +2161,7 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
           title: 'Ni iki bigaragara'
         },
         'decision-record': {
-          body: "Andika inyandiko y'ihitamo igufi ku [decision]: umusanzwe, ibitangwa byas考察, icyo twahisemo, ibisubizo, n'iki byatuma ihitamo rinyuranye.",
+          body: "This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.",
           title: "Andika inyandiko y'ihitamo"
         },
         'second-opinion': {
