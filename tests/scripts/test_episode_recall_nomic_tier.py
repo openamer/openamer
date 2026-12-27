@@ -61,3 +61,28 @@ def test_env_switch_disables_nomic_tier(monkeypatch):
     monkeypatch.setattr(er, "load_episodes", lambda: [])
     monkeypatch.setattr(er, "rank", lambda q, rows, k: [])
     assert er.rank_query("irgendwas", 5, archive=False) == []
+
+
+def test_archive_is_skipped_when_the_nomic_tier_is_full(monkeypatch):
+    """A semantic hit shares no words; the old overlap clause fired on every query.
+
+    Measured 2026-12-27: the archive lookup (0.4-0.6 s over 53k summaries) ran on
+    nearly every turn because nomic hits carry overlap 0, turning 0.09 s into
+    0.69 s per recall.
+    """
+    hits = [{"text": f"treffer {i}", "overlap": 0, "sim": 0.9, "ts": "", "kind": "", "topic": []}
+            for i in range(5)]
+    monkeypatch.setattr(er, "_nomic_rank", lambda q, k=5: hits)
+
+    def boom(*a, **k):
+        raise AssertionError("archive must not be consulted when the nomic tier returned k hits")
+
+    monkeypatch.setattr(er, "rank_archive", boom)
+    assert er.rank_query("semantische frage", 5) == hits
+
+
+def test_archive_is_still_consulted_when_the_nomic_tier_is_short(monkeypatch):
+    monkeypatch.setattr(er, "_nomic_rank", lambda q, k=5: [{"text": "einer", "overlap": 0, "sim": 0.5}])
+    monkeypatch.setattr(er, "rank_archive", lambda q, k: [{"text": "alt", "source": "archive", "overlap": 1}])
+    hits = er.rank_query("frage", 5)
+    assert [h["text"] for h in hits] == ["einer", "alt"]
