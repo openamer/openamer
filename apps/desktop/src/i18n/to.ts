@@ -404,7 +404,8 @@ export const to = defineLocale({
         mono: 'Grayscale hoholo — fakaʻaʻi ʻo hoko',
         openamer: 'Neutrals ʻo e glasī — ʻo e ʻula ʻo e OpenAmer',
         'openamer-2026': 'Ngā ʻotā mālō, ngā tau pō tata, kau fakatatau — e standard 2026',
-        slate: 'Pō blu lolo — e theme fokotuʻa ʻo e ʻatakite'
+        slate: 'Pō blu lolo — e theme fokotuʻa ʻo e ʻatakite',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Rapu ʻo e themes ʻo koe pe ko e VS Code Marketplace…',
       themeMarketplaceTag: 'Mei e VS Code Marketplace'
