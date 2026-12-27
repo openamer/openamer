@@ -19,11 +19,5 @@ interface SanitizedInputProps extends Omit<React.ComponentProps<typeof Input>, '
  * caller's copy.
  */
 export function SanitizedInput({ value, onValueChange, sanitize, ...props }: SanitizedInputProps) {
-  return (
-    <Input
-      {...props}
-      onChange={event => onValueChange(sanitize(event.target.value))}
-      value={value}
-    />
-  )
+  return <Input {...props} onChange={event => onValueChange(sanitize(event.target.value))} value={value} />
 }

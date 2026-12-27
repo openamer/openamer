@@ -1173,8 +1173,7 @@ export const ga = defineLocale({
       landingHint:
         'Cuardaigh an mol chun scileanna in-suiteála a fhiosrú ón innéacs oifigiúil, GitHub agus ó fhoinsí pobail.',
       noResults: 'Níor aimsíodh aon scileanna meaitseála sa mhol.',
-      resultCount: (count, ms) =>
-        `${count} ${count === 1 ? 'toradh' : 'torthaí'}${ms !== null ? ` in ${ms}ms` : ''}`,
+      resultCount: (count, ms) => `${count} ${count === 1 ? 'toradh' : 'torthaí'}${ms !== null ? ` in ${ms}ms` : ''}`,
       timedOut: sources => `Teorainn ama sáraithe: ${sources}`,
       installed: 'Suiteáilte',
       install: 'Suiteáil',

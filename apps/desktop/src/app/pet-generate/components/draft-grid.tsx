@@ -112,12 +112,7 @@ function DraftCell({ draft, generating, onRemix, onSelect, remixLabel, seat, sel
       >
         {draft != null ? (
           // Hatches into place as each draft streams back.
-          <img
-            alt=""
-            className="pet-reveal size-full object-contain p-1.5"
-            draggable={false}
-            src={draft.dataUri}
-          />
+          <img alt="" className="pet-reveal size-full object-contain p-1.5" draggable={false} src={draft.dataUri} />
         ) : (
           // Incubating: a creme egg bouncing on its contact shadow.
           <div className="relative z-10 flex flex-col items-center">

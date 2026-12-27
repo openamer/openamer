@@ -21,7 +21,9 @@ function withSlots(fields: AutomationBlueprint['fields']): AutomationBlueprint {
 
 // One catalog slot with the boring properties defaulted, so each case below states
 // only the property it is actually about.
-function slot(spec: Partial<AutomationBlueprintField> & Pick<AutomationBlueprintField, 'name'>): AutomationBlueprintField {
+function slot(
+  spec: Partial<AutomationBlueprintField> & Pick<AutomationBlueprintField, 'name'>
+): AutomationBlueprintField {
   return {
     default: null,
     help: '',
@@ -33,7 +35,8 @@ function slot(spec: Partial<AutomationBlueprintField> & Pick<AutomationBlueprint
   }
 }
 
-const seed = (...fields: AutomationBlueprintField[]): Record<string, string> => initialBlueprintValues(withSlots(fields))
+const seed = (...fields: AutomationBlueprintField[]): Record<string, string> =>
+  initialBlueprintValues(withSlots(fields))
 
 describe('initialBlueprintValues', () => {
   it('seeds every slot from its declared default', () => {
@@ -66,7 +69,12 @@ describe('initialBlueprintValues', () => {
   })
 
   it('keeps a deliver default that already names a real target', () => {
-    const deliver = slot({ default: 'telegram', name: 'deliver', options: ['origin', 'local', 'telegram'], type: 'enum' })
+    const deliver = slot({
+      default: 'telegram',
+      name: 'deliver',
+      options: ['origin', 'local', 'telegram'],
+      type: 'enum'
+    })
 
     expect(seed(deliver)).toEqual({ deliver: 'telegram' })
   })

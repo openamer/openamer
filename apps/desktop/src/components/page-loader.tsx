@@ -24,12 +24,7 @@ export function PageLoader({
   ...props
 }: PageLoaderProps) {
   return (
-    <div
-      {...props}
-      aria-label={ariaLabel ?? label}
-      className={cn(FRAME, className)}
-      role={role}
-    >
+    <div {...props} aria-label={ariaLabel ?? label} className={cn(FRAME, className)} role={role}>
       <BrandLoader className="size-10 opacity-90" decorative />
     </div>
   )
