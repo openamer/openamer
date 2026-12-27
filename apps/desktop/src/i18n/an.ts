@@ -534,7 +534,8 @@ export const an = defineLocale({
         mono: 'Escala de grises limpia — minimalista y enfocau',
         openamer: "Neutros de vidre con accents azuls d'OpenAmer",
         'openamer-2026': "Grisos neutros, accions quasi negras, compositor de pastilla — l'estándard de 2026",
-        slate: 'Azul pizarra fredo — tema enfocau ta desembolicadors'
+        slate: 'Azul pizarra fredo — tema enfocau ta desembolicadors',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Busca os tuyos temas u o VS Code Marketplace…',
       themeMarketplaceTag: 'Dende o VS Code Marketplace'

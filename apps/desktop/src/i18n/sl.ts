@@ -533,7 +533,8 @@ export const sl = defineLocale({
         mono: 'Čista sivina — minimalistično in osredotočeno',
         openamer: 'Stekleni nevtralni toni z modrimi poudarki OpenAmer',
         'openamer-2026': 'Nevtralne sive, skoraj črne akcije, pill urejevalnik — standard leta 2026',
-        slate: 'Hladna slate modra — osredotočena razvijalska tema'
+        slate: 'Hladna slate modra — osredotočena razvijalska tema',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Poiščite svoje teme ali trgovino VS Code Marketplace…',
       themeMarketplaceTag: 'Iz trgovine VS Code Marketplace'
