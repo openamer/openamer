@@ -395,6 +395,48 @@ def _native_rank(query: str, k: int):
         return None
 
 
+def _nomic_rank(query: str, k: int = 5):
+    """Semantic tier over the 768-dim local embedding index, or None.
+
+    Measured 2026-12-27 on the 50 labelled questions: the 384-dim n-gram path
+    this module used answered recall@5 1/50 (0.02) and cost 5.0 s per call
+    (median, max 12.3 s), because 6457 of 7309 episodes carry 768-dim nomic
+    vectors and rank() skips every vector whose dim differs. The (existing)
+    nomic index answers 12/50 in 0.08 s on the same questions. This tier uses
+    it when the local embedding daemon answers and falls back to the old path
+    otherwise.
+    """
+    if os.environ.get("OPENAMER_RECALL_NOMIC", "1") == "0":
+        return None
+    try:
+        import longterm_memory as _lm
+    except Exception:
+        return None
+    try:
+        pairs = _lm.query(query, k=k)
+    except Exception:
+        return None
+    if not pairs:
+        return None
+    qt = tokens(query)
+    out = []
+    for score, record in pairs[:k]:
+        if not isinstance(record, dict):
+            continue
+        text = record.get("text") or ""
+        out.append({
+            "score": round(float(score), 4),
+            "sim": round(float(score), 4),
+            "overlap": len(qt & tokens(text)),
+            "ts": record.get("ts", ""),
+            "kind": record.get("kind", ""),
+            "text": text[:400],
+            "topic": sorted(qt & tokens(text))[:6],
+            "tier": "nomic",
+        })
+    return out or None
+
+
 def rank_query(query: str, k: int = 5, archive: bool = True) -> list[dict]:
     """Recall for one query: native index when available, else load + rank.
 
@@ -404,8 +446,10 @@ def rank_query(query: str, k: int = 5, archive: bool = True) -> list[dict]:
     question. Callers that want the archive regardless pass archive=True
     explicitly; `--no-archive` turns it off.
     """
-    native = _native_rank(query, k)
-    hits = native if native is not None else rank(query, load_episodes(), k)
+    hits = _nomic_rank(query, k)
+    if hits is None:
+        native = _native_rank(query, k)
+        hits = native if native is not None else rank(query, load_episodes(), k)
     if archive and (len(hits) < k or max((h["overlap"] for h in hits), default=0) < 2):
         hits = hits + rank_archive(query, k)
     return hits

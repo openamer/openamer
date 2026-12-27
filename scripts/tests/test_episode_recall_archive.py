@@ -93,6 +93,7 @@ def test_rank_query_skips_archive_when_active_hits_are_strong(archive, monkeypat
     strong = [{"score": 1.0, "sim": 0.5, "overlap": 3,
                "ts": "2026-11-30T00:00:00", "kind": "note",
                "text": "windows installer release provenance", "topic": ["windows"]}]
+    monkeypatch.setattr(er, "_nomic_rank", lambda q, k=5: None)  # this file pins the 384-dim tier
     monkeypatch.setattr(er, "_native_rank", lambda q, k: None)
     monkeypatch.setattr(er, "load_episodes", lambda limit=None: [])
     monkeypatch.setattr(er, "rank", lambda q, rows, k: strong)
@@ -100,6 +101,7 @@ def test_rank_query_skips_archive_when_active_hits_are_strong(archive, monkeypat
 
 
 def test_rank_query_appends_archive_when_active_is_thin(archive, monkeypatch):
+    monkeypatch.setattr(er, "_nomic_rank", lambda q, k=5: None)  # this file pins the 384-dim tier
     monkeypatch.setattr(er, "_native_rank", lambda q, k: None)
     monkeypatch.setattr(er, "load_episodes", lambda limit=None: [])
     monkeypatch.setattr(er, "rank", lambda q, rows, k: [])
@@ -115,6 +117,7 @@ def test_archive_is_marked_in_rendered_output(archive, monkeypatch):
 
 
 def test_no_archive_flag_disables_the_tier(archive, monkeypatch):
+    monkeypatch.setattr(er, "_nomic_rank", lambda q, k=5: None)  # this file pins the 384-dim tier
     monkeypatch.setattr(er, "_native_rank", lambda q, k: None)
     monkeypatch.setattr(er, "load_episodes", lambda limit=None: [])
     monkeypatch.setattr(er, "rank", lambda q, rows, k: [])
