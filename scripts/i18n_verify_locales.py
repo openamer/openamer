@@ -32,6 +32,8 @@ I18N = REPO / "apps" / "desktop" / "src" / "i18n"
 SCRIPTS = REPO / "scripts"
 
 sys.path.insert(0, str(SCRIPTS))
+
+import i18n_policy as policy  # noqa: E402
 from i18n_translate_locale import placeholders_intact  # noqa: E402
 
 SKIP = {
@@ -197,6 +199,22 @@ def wrong_script(locale: str, tgt_text: dict, en_text: dict) -> list[str]:
     return bad
 
 
+def fabricated(locale: str, values: dict, en_text: dict) -> list[str]:
+    """Paths whose value is not the English source, for a fallback-only locale.
+
+    Compared with whitespace collapsed: the generator re-wraps a ternary arrow
+    function differently from en.ts, so a byte compare reports a rewrite that
+    is the same text (measured: `assistant.thread.resumeWhenBackgroundDone`).
+    Any real translation still differs after normalisation.
+    """
+    if not policy.is_fallback_only(locale):
+        return []
+    norm = lambda t: re.sub(r"\s+", " ", t).strip()  # noqa: E731
+    return sorted(p for p, t in values.items()
+                  if isinstance(t, str) and p in en_text
+                  and norm(t) != norm(en_text[p]))
+
+
 def verify(locale: str, en: dict) -> dict:
     data = extract(locale)
     leaves = data["leaves"]
@@ -256,6 +274,11 @@ def verify(locale: str, en: dict) -> dict:
         "parse_errors": parse_errors(locale),
         "dup_stem": repeated_stem(I18N / f"{locale}.ts"),
         "wrong_script": wrong_script(locale, prose_text, en_text),
+        # A fallback-only locale (see scripts/i18n_policy.py) is supposed to
+        # hold the English source. Any value that differs was invented by a
+        # model: the gate must refuse to publish it, however native its
+        # script looks.
+        "fabricated": fabricated(locale, prose_text, en_text),
     }
 
 
@@ -299,7 +322,8 @@ def main() -> int:
             bad += 1
             continue
         ok = (not r["missing_sections"] and not r["extra"] and not r["broken_placeholders"]
-              and not r["brand"] and not r["parse_errors"] and not r["dup_stem"])
+              and not r["brand"] and not r["parse_errors"] and not r["dup_stem"]
+              and not r["fabricated"])
         if not ok:
             bad += 1
         print(f"{r['locale']:10} {r['leaves']:>7} {r['total_strings']:>8} {r['translated']:>10} "
