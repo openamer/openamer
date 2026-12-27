@@ -529,7 +529,8 @@ export const ee = defineLocale({
         mono: 'Clean grayscale — minimal kple focused',
         openamer: 'Glass neutrals kple OpenAmer blue accents',
         'openamer-2026': 'Greyvɔvɔ, dzesi si le didi me, pill composer — standard si ƒe 2026',
-        slate: 'Slate blue si vɔvɔ — theme na developer-wo'
+        slate: 'Slate blue si vɔvɔ — theme na developer-wo',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Lolo wò theme-wo alo VS Code Marketplace…',
       themeMarketplaceTag: 'Efɔ nu tso VS Code Marketplace'
