@@ -207,7 +207,11 @@ function fileName(filePath: string): string {
  * that returns true always consumes, even when the caller supplied no callback,
  * so the browser default for that chord never fires.
  */
-function documentKeymap(callbacks: RefObject<EditorCallbacks>, viewRef: RefObject<EditorView | null>, jsonEnabled: boolean) {
+function documentKeymap(
+  callbacks: RefObject<EditorCallbacks>,
+  viewRef: RefObject<EditorView | null>,
+  jsonEnabled: boolean
+) {
   const commit = () => {
     callbacks.current.save?.()
 
@@ -424,7 +428,9 @@ export function CodeEditor({
   }, [highlightFrom, highlightTo])
 
   useEffect(() => {
-    viewRef.current?.dispatch({ effects: compartmentsRef.current.editable.reconfigure(EditorState.readOnly.of(disabled)) })
+    viewRef.current?.dispatch({
+      effects: compartmentsRef.current.editable.reconfigure(EditorState.readOnly.of(disabled))
+    })
   }, [disabled])
 
   if (!framed) {

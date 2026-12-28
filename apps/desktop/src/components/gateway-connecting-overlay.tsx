@@ -261,7 +261,11 @@ function SovereignCore({ progress, reduce }: { progress: number; reduce: boolean
       // Travelling pulses along a live link.
       if (!reduce) {
         if (pulses.length < 5 && Math.random() < 0.09) {
-          pulses.push({ link: Math.floor(Math.random() * CORE.links.length), speed: 0.004 + Math.random() * 0.006, t: 0 })
+          pulses.push({
+            link: Math.floor(Math.random() * CORE.links.length),
+            speed: 0.004 + Math.random() * 0.006,
+            t: 0
+          })
         }
 
         for (let i = pulses.length - 1; i >= 0; i -= 1) {
@@ -547,7 +551,9 @@ export function GatewayConnectingOverlay() {
   }
 
   useEffect(() => {
-    if (phase !== 'live') {return}
+    if (phase !== 'live') {
+      return
+    }
 
     if (previewing) {
       const id = window.setTimeout(() => setPhase('overlay-out'), PREVIEW_CONNECT_MS)
@@ -587,11 +593,17 @@ export function GatewayConnectingOverlay() {
     return () => window.clearInterval(id)
   }, [phase, startedAt])
 
-  if (boot.error && !previewing) {return null}
+  if (boot.error && !previewing) {
+    return null
+  }
 
-  if (phase === 'gone' && !previewing) {return null}
+  if (phase === 'gone' && !previewing) {
+    return null
+  }
 
-  if (!previewing && !connecting && !shownRef.current) {return null}
+  if (!previewing && !connecting && !shownRef.current) {
+    return null
+  }
 
   const overlayHidden = phase === 'overlay-out' || phase === 'gone'
   const stage = boot.phase || 'renderer.init'
@@ -704,5 +716,3 @@ export function GatewayConnectingOverlay() {
     </div>
   )
 }
-
-
