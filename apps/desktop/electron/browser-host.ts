@@ -36,7 +36,9 @@ function writeJson(name: string, value: unknown): void {
 let registered = false
 
 export function registerBrowserHost(): void {
-  if (registered) {return}
+  if (registered) {
+    return
+  }
   registered = true
 
   const settings = (): Record<string, unknown> => ({
@@ -60,14 +62,14 @@ export function registerBrowserHost(): void {
   })
   ipcMain.handle('update-bookmark', (_e, id: string, updates: Record<string, unknown>) => {
     const list = readJson('bookmarks.json', []) as Array<Record<string, unknown>>
-    const next = list.map((b) => (b.id === id ? { ...b, ...updates } : b))
+    const next = list.map(b => (b.id === id ? { ...b, ...updates } : b))
     writeJson('bookmarks.json', next)
 
     return next
   })
   ipcMain.handle('delete-bookmark', (_e, id: string) => {
     const list = readJson('bookmarks.json', []) as Array<Record<string, unknown>>
-    const next = list.filter((b) => b.id !== id)
+    const next = list.filter(b => b.id !== id)
     writeJson('bookmarks.json', next)
 
     return next
@@ -80,7 +82,9 @@ export function registerBrowserHost(): void {
     const list = readJson('history.json', []) as Array<Record<string, unknown>>
     list.push({ url, title, at: new Date().toISOString() })
 
-    if (list.length > 5000) {list.splice(0, list.length - 5000)}
+    if (list.length > 5000) {
+      list.splice(0, list.length - 5000)
+    }
     writeJson('history.json', list)
 
     return true
@@ -101,7 +105,9 @@ export function registerBrowserHost(): void {
   ipcMain.handle('select-download-location', async () => {
     const result = await dialog.showOpenDialog({ properties: ['openDirectory'] })
 
-    if (result.canceled || !result.filePaths[0]) {return null}
+    if (result.canceled || !result.filePaths[0]) {
+      return null
+    }
 
     return result.filePaths[0]
   })

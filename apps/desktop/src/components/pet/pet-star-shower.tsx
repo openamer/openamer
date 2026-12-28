@@ -244,8 +244,7 @@ export function PetStarShower() {
     ro.observe(parent)
 
     // Gold dominates; the rest splits evenly between the UI accent and plain white.
-    const pickColor: ColorPicker = () =>
-      Math.random() < GOLD_MIX ? GOLD : Math.random() < 0.5 ? accent : '#ffffff'
+    const pickColor: ColorPicker = () => (Math.random() < GOLD_MIX ? GOLD : Math.random() < 0.5 ? accent : '#ffffff')
 
     const stars: Star[] = []
 
