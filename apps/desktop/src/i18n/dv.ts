@@ -2553,7 +2553,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
           title: 'Tame a flaky test'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          body: 'އެ [އެއްޗެއް] މަސައްކަތްކުރާ މާހައުލާއި ނުކުރާ މާހައުލު އަޅާކިޔާ: ވަރޝަންތައް، ޕާތްތައް، އެންވް ވެރިއަބްލްތައް، ޕަރމިޝަންތައް.',
           title: 'ތިމާވެށިތައް އަޅާކިޔާ'
         },
         'recover-state': {
