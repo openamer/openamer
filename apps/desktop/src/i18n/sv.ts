@@ -533,7 +533,8 @@ export const sv = defineLocale({
         mono: 'Ren gråskala — minimal och fokuserad',
         openamer: 'Glasneutraler med OpenAmer-blå accenter',
         'openamer-2026': 'Neutrala gråer, nästan svarta åtgärder, pill-kompositör — 2026-standarden',
-        slate: 'Kall slåtben — fokuserat utvecklartema'
+        slate: 'Kall slåtben — fokuserat utvecklartema',
+        'openamer-2027': 'Flerskiktad papperscanvas, obsidiansvart, en blå signal — 2027 års standard'
       },
       themeSearchPlaceholder: 'Sök bland dina teman eller på VS Code Marketplace…',
       themeMarketplaceTag: 'Från VS Code Marketplace'
@@ -2726,7 +2727,7 @@ Lämna tomt för att behålla ${mode} som standard.`,
     error: 'Fel',
     hideOutput: 'Dölj installationsutdata',
     showOutput: 'Visa installationsutdata',
-    lines: count => `${count} ${count === 1 ? 'rad' : 'rader'}`,
+    lines: count => `${count} rad${count === 1 ? 'rad' : 'rader'}`,
     noOutput: 'Ingen utdata ännu.',
     cancelling: 'Avbryter...',
     cancelInstall: 'Avbryt installation',

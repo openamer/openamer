@@ -537,7 +537,8 @@ export const co = defineLocale({
         mono: 'Scala di grisgiu pulita — minimale è cuncentrata',
         openamer: 'Neutri in vetru cù accenti blu OpenAmer',
         'openamer-2026': 'Grigi neutri, azioni quasi nere, compositore à pillule — u standard 2026',
-        slate: 'Blu ardesia frescu — tema di sviluppu focalizatu'
+        slate: 'Blu ardesia frescu — tema di sviluppu focalizatu',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Cerca i tuoi temi o u VS Code Marketplace…',
       themeMarketplaceTag: 'Da u VS Code Marketplace'

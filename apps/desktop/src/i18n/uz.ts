@@ -658,7 +658,8 @@ export const uz = defineLocale({
         mono: 'Toza kulrang — sodda va fokuslangan',
         openamer: 'Shishasimon neytral ranglar, OpenAmer ko‘k aksentlari bilan',
         'openamer-2026': 'Neytral kulranglar, deyarli qora amallar, pill-kompozer — 2026 standarti',
-        slate: 'Salqin shifer ko‘k — dasturchilar uchun fokuslangan mavzu'
+        slate: 'Salqin shifer ko‘k — dasturchilar uchun fokuslangan mavzu',
+        'openamer-2027': 'Qatlamli qog‘oz kanvas, obsidian qorong‘u, bitta ko‘k signal — 2027 standarti'
       },
       themeSearchPlaceholder: 'Mavzularingizni yoki VS Code Marketplace’dan qidiring…',
       themeMarketplaceTag: 'VS Code Marketplace’dan'
@@ -1764,7 +1765,7 @@ ${mode} standartini saqlash uchun bo'sh qoldiring.`,
     copy: 'Nusxalash',
     defaultModel: 'Standart model',
     freeTier: 'Bepul tarif',
-    pro: 'Pro',
+    pro: 'Kasbiy',
     free: 'Bepul',
     price: (input, output) => `Mtok uchun ${input} kirish / ${output} chiqish`,
     change: 'O‘zgartirish',
@@ -1951,7 +1952,7 @@ ${mode} standartini saqlash uchun bo'sh qoldiring.`,
     noModels: 'Model topilmadi.',
     addProvider: "Provayder qo'shish",
     title: 'Modelni almashtirish',
-    pro: 'Pro'
+    pro: 'Kasbiy'
   },
   modelVisibility: {
     title: 'Modellar',

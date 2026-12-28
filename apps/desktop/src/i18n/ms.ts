@@ -410,7 +410,8 @@ export const ms = defineLocale({
         mono: 'Skala kelabu bersih — minimalis dan fokus',
         openamer: 'Neutral kaca dengan aksen biru OpenAmer',
         'openamer-2026': 'Kelabu neutral, tindakan hampir hitam, komposer pil — piawaian 2026',
-        slate: 'Biru batu tulis sejuk — tema pembangun berfokus'
+        slate: 'Biru batu tulis sejuk — tema pembangun berfokus',
+        'openamer-2027': 'Kanvas kertas berlapis, gelap obsidian, satu isyarat biru — piawaian 2027'
       },
       themeSearchPlaceholder: 'Cari tema anda atau VS Code Marketplace…',
       themeMarketplaceTag: 'Daripada VS Code Marketplace'

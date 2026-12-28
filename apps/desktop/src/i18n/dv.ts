@@ -540,7 +540,8 @@ export const dv = defineLocale({
         mono: 'ސާފް ގްރޭސްކޭލް — މިނިމަލް އަދި ފޯކަސްކޮށްފައި',
         openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
-        slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
+        slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'ތިޔަބޭނުންކުރާ ތީމްތަކުން ނުވަތަ VS Code Marketplace އިން ހޯދާ...',
       themeMarketplaceTag: 'VS Code Marketplace އިން'
@@ -2552,7 +2553,7 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
           title: 'Tame a flaky test'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
+          body: 'އެ [އެއްޗެއް] މަސައްކަތްކުރާ މާހައުލާއި ނުކުރާ މާހައުލު އަޅާކިޔާ: ވަރޝަންތައް، ޕާތްތައް، އެންވް ވެރިއަބްލްތައް، ޕަރމިޝަންތައް.',
           title: 'ތިމާވެށިތައް އަޅާކިޔާ'
         },
         'recover-state': {

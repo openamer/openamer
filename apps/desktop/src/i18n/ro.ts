@@ -534,7 +534,8 @@ export const ro = defineLocale({
         mono: 'Grayscale curat — minimal și concentrat',
         openamer: 'Neutrale sticlă cu accente albastre OpenAmer',
         'openamer-2026': 'Gri-uri neutre, acțiuni aproape negre, compozitor tip pastilă — standardul 2026',
-        slate: 'Slate albastru rece — temă de dezvoltator concentrată'
+        slate: 'Slate albastru rece — temă de dezvoltator concentrată',
+        'openamer-2027': 'Pânză de hârtie stratificată, negru obsidian, un singur semnal albastru — standardul 2027'
       },
       themeSearchPlaceholder: 'Caută temele tale sau în VS Code Marketplace…',
       themeMarketplaceTag: 'Din VS Code Marketplace'
@@ -2107,7 +2108,7 @@ Lasă gol pentru a păstra valoarea implicită ${mode}.`,
       renameTitle: 'Redenumește sesiunea',
       renameDesc: 'Dă acestui chat un titlu memorabil. Lasă gol pentru a șterge titlul.',
       untitledPlaceholder: 'Sesiune fără titlu',
-      untitledChat: id => `Chat ${id}`,
+      untitledChat: id => `Conversație ${id}`,
       ageNow: 'acum',
       ageDay: 'z',
       ageHour: 'h',

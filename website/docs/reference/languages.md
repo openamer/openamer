@@ -53,7 +53,7 @@ A new language is done when its catalog differs from English, the desktop
 
 ## The full list
 
-Generated 2026-12-27 from the repository. RTL = right-to-left script.
+Generated 2026-12-28 from the repository. RTL = right-to-left script.
 
 | Code | Language | English | CLI | Desktop | Dir |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `sq` | Shqip | Albanian | 93% | 94% | LTR |
 | `am` | አማርኛ | Amharic | 94% | 100% | LTR |
 | `ar` | العربية | Arabic | 96% | 100% | RTL |
-| `an` | Aragonés | Aragonese | 91% | 92% | LTR |
+| `an` | Aragonés | Aragonese | 91% | 87% | LTR |
 | `hy` | Հայերեն | Armenian | 95% | 100% | LTR |
 | `as` | অসমীয়া | Assamese | 95% | 80% | LTR |
 | `av` | Авар | Avaric | 94% | 97% | LTR |
@@ -213,7 +213,7 @@ Generated 2026-12-27 from the repository. RTL = right-to-left script.
 | `sv` | Svenska | Swedish | 94% | 99% | LTR |
 | `tl` | Tagalog | Tagalog | 91% | 91% | LTR |
 | `ty` | Reo Tahiti | Tahitian | 96% | 93% | LTR |
-| `tg` | Тоҷикӣ | Tajik | 94% | 85% | LTR |
+| `tg` | Тоҷикӣ | Tajik | 94% | 100% | LTR |
 | `ta` | தமிழ் | Tamil | 94% | 100% | LTR |
 | `tt` | Татарча | Tatar | 95% | 100% | LTR |
 | `te` | తెలుగు | Telugu | 95% | 100% | LTR |

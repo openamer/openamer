@@ -373,7 +373,8 @@ export const ie = defineLocale({
         mono: 'Grisa clar — minimal e focusat',
         openamer: 'Neutros vitrei con accentos bluos de OpenAmer',
         'openamer-2026': 'Grisos neutros, actiones quasi-niger, compositor pilula — le standard de 2026',
-        slate: 'Blu ardesia fresc — tema de developator focusat'
+        slate: 'Blu ardesia fresc — tema de developator focusat',
+        'openamer-2027': 'Stratificat canva de paper, obsidian obscur, un signal blu — li standard 2027'
       },
       themeSearchPlaceholder: 'Serca tu temas o le Marketplace de VS Code…',
       themeMarketplaceTag: 'Ex le Marketplace de VS Code'

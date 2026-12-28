@@ -534,7 +534,8 @@ export const sk = defineLocale({
         mono: 'Čistá sivá škála — minimalistické a sústredené',
         openamer: 'Sklenené neutrálne tóny s modrými akcentmi OpenAmer',
         'openamer-2026': 'Neutrálne sivé, takmer čierne akcie, pill composer — štandard roku 2026',
-        slate: 'Chladná bridlicová modrá — sústredený vývojársky motív'
+        slate: 'Chladná bridlicová modrá — sústredený vývojársky motív',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Hľadajte svoje motívy alebo na VS Code Marketplace…',
       themeMarketplaceTag: 'Z VS Code Marketplace'

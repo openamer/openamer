@@ -407,7 +407,8 @@ export const ia = defineLocale({
         mono: 'Grisescale pur — minimal e concentrate',
         openamer: 'Neutros vitrei con accentos bleu de OpenAmer',
         'openamer-2026': 'Grises neutre, actiones quasi nigre, compositor in pilula — le standard 2026',
-        slate: 'Bleu ardesia fresche — tema concentrate de developpator'
+        slate: 'Bleu ardesia fresche — tema concentrate de developpator',
+        'openamer-2027': 'Tela de papiro stratificate, obscur de obsidiana, un signal blau — le standard de 2027'
       },
       themeSearchPlaceholder: 'Cercara tu temas o le VS Code Marketplace…',
       themeMarketplaceTag: 'Ex le VS Code Marketplace'
@@ -1966,7 +1967,7 @@ Lassa vacu pro conservar le default de ${mode}.`,
     activeCount: count => `${count} active`,
     failedCount: count => `${count} fallite`,
     toolsCount: count => `${count} instrumentos`,
-    filesCount: count => `${count} files`,
+    filesCount: count => `${count} documentos`,
     updatedAgo: age => `actualisate ${age}`,
     ageNow: 'ora',
     ageSeconds: seconds => `${seconds} s retro`,

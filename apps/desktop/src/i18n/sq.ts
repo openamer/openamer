@@ -534,7 +534,8 @@ export const sq = defineLocale({
         mono: 'Grayscale i pastër — minimal dhe i përqendruar',
         openamer: 'Neutralë qelqore me theksa blu të OpenAmer',
         'openamer-2026': 'Gri neutrale, veprime gati të zeza, kompozitor pilulë — standardi i vitit 2026',
-        slate: 'Blu slat i ftohtë — temë e fokusuar për zhvilluesit'
+        slate: 'Blu slat i ftohtë — temë e fokusuar për zhvilluesit',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Kërkoni temat tuaja ose në VS Code Marketplace…',
       themeMarketplaceTag: 'Nga VS Code Marketplace'

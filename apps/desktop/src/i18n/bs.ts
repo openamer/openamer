@@ -534,7 +534,8 @@ export const bs = defineLocale({
         mono: 'Čista sivo-scala — minimalno i usredotočeno',
         openamer: 'Staklene neutralne boje s plavim OpenAmer akcentima',
         'openamer-2026': 'Neutralne sive, gotovo crne akcije, pill composer — standard za 2026.',
-        slate: 'Hladna slate plava — usredotočena developerska tema'
+        slate: 'Hladna slate plava — usredotočena developerska tema',
+        'openamer-2027': 'Višeslojno papirno platno, tamno kao obsidijan, jedan plavi signal — standard 2027.'
       },
       themeSearchPlaceholder: 'Pretražite svoje teme ili VS Code Marketplace…',
       themeMarketplaceTag: 'Sa VS Code Marketplacea'
@@ -877,7 +878,7 @@ export const bs = defineLocale({
       moaDesc:
         'Konfiguriraj imenovane presete koji se pojavljuju kao modeli pod providerom Mixture of Agents. Agregator je aktivni model — pokreće svaki korak petlje alata, a većina troška izvršavanja naplaćuje se njegovom provideru.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'task' : 'zadaci'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pomoćni ${count === 1 ? 'task' : 'zadaci'} (${names}) i dalje se izvršava na ${provider}, a ne na vašem glavnom modelu.`,
       otherProviders: 'drugi providere',
       setDefault: 'Postavi kao zadano',
       addPreset: 'Dodaj preset',
@@ -3245,7 +3246,7 @@ Ostavite prazno za zadržavanje ${mode} podrazumijevanog.`,
       },
       prefixes: {
         browser: 'Preglednik',
-        web: 'Web'
+        web: 'Veb'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,

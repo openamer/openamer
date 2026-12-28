@@ -537,7 +537,8 @@ export const nl = defineLocale({
         mono: 'Strakke grijstinten — minimaal en gefocust',
         openamer: 'Glasneutrale tinten met OpenAmer-blauwe accenten',
         'openamer-2026': 'Neutrale grijstinten, bijna-zwarte acties, pilvormige invoerbalk — de standaard van 2026',
-        slate: 'Koel leiblauw — gefocust ontwikkelaarsthema'
+        slate: 'Koel leiblauw — gefocust ontwikkelaarsthema',
+        'openamer-2027': 'Gelaagd papieren canvas, obsidiaanzwart, één blauw signaal — de standaard van 2027'
       },
       themeSearchPlaceholder: "Doorzoek je thema's of de VS Code Marketplace…",
       themeMarketplaceTag: 'Van de VS Code Marketplace'
@@ -1148,7 +1149,7 @@ export const nl = defineLocale({
     provenance: {
       agent: 'Geleerd',
       bundled: 'Ingebouwd',
-      hub: 'Hub'
+      hub: 'Centrum'
     },
     emptyNoneFound: noun => `Geen ${noun} gevonden`,
     emptyNothingMatches: query => `Niets komt overeen met “${query}”.`,

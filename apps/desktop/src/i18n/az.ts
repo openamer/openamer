@@ -530,7 +530,8 @@ export const az = defineLocale({
         mono: 'Təmiz boz tonlar — minimal və fokuslu',
         openamer: 'Şüşəvari neytral tonlar, OpenAmer mavi vurğuları ilə',
         'openamer-2026': 'Neytral bozlar, demək olar ki, qara əməliyyatlar, həbvari kompozitor — 2026 standartı',
-        slate: 'Sərin şifer mavisi — fokuslanmış tərtibatçı teması'
+        slate: 'Sərin şifer mavisi — fokuslanmış tərtibatçı teması',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Temalarınızda və ya VS Code Marketplace-də axtarın…',
       themeMarketplaceTag: 'VS Code Marketplace-dən'

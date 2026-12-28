@@ -534,7 +534,8 @@ export const et = defineLocale({
         mono: 'Puhas hallkaala — minimaalne ja keskendatud',
         openamer: 'Klaasneutraalsed toonid OpenAmeri siniste aktsentidega',
         'openamer-2026': 'Neutraalsed hallid, peaaegu mustad tegevused, pillkoostaja — 2026. aasta standard',
-        slate: 'Jahe kivimisinine — keskendatud arendajateema'
+        slate: 'Jahe kivimisinine — keskendatud arendajateema',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: "Otsi oma teemasid või VS Code Marketplace'ist…",
       themeMarketplaceTag: "VS Code Marketplace'ist"

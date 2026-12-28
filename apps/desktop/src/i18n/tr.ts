@@ -534,7 +534,8 @@ export const tr = defineLocale({
         mono: 'Temiz gri tonlama — sade ve odaklı',
         openamer: 'Cam nötr tonlar, OpenAmer mavi vurgularıyla',
         'openamer-2026': 'Nötr griler, neredeyse siyah aksiyonlar, hap biçiminde composer — 2026 standardı',
-        slate: 'Soğuk kayrak mavisi — odaklı geliştirici teması'
+        slate: 'Soğuk kayrak mavisi — odaklı geliştirici teması',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: "Temalarınızı veya VS Code Marketplace'i arayın…",
       themeMarketplaceTag: "VS Code Marketplace'ten"
@@ -2200,7 +2201,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
     queuedPaused: count => `${count} Sırada — duraklatıldı`,
     attachmentOnly: 'Sadece ek içeren tur',
     emptyTurn: 'Boş tur',
-    attachments: count => `${count} ${count === 1 ? 'ek' : 'ekler'}`,
+    attachments: count => `${count} ek${count === 1 ? 'ek' : 'ekler'}`,
     editingInComposer: "Composer'da düzenleniyor",
     editingQueuedInComposer: "Sıradaki tur Composer'da düzenleniyor",
     queueEdit: 'Düzenle',
@@ -2631,7 +2632,7 @@ ${mode} varsayılanını korumak için boş bırakın.`,
     availableBodyNoChangelog: 'Daha yeni bir sürüm hazır. Bu yükleme türü için sürüm notları mevcut değil.',
     updateNow: 'Şimdi güncelle',
     maybeLater: 'Belki daha sonra',
-    moreChanges: count => `+ ${count} daha fazla değişiklik${count === 1 ? '' : 'ler'} dahil.`,
+    moreChanges: count => `+ ${count} daha fazla ${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil.`,
     manualTitle: 'Terminalinizden güncelleyin',
     manualBody:
       "OpenAmer'ı komut satırından yüklediniz, bu yüzden güncellemeler de orada çalışır. Bunu terminalinize yapıştırın:",

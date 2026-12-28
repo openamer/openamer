@@ -522,7 +522,8 @@ export const gl = defineLocale({
         mono: 'Escala de grises limpa — minimalista e centrada',
         openamer: 'Neutros cristal con acentos azuis de OpenAmer',
         'openamer-2026': 'Grises neutros, accións case negras, compositor tipo pílula — o estándar de 2026',
-        slate: 'Azul lousa frío — tema de desenvolvedor enfocado'
+        slate: 'Azul lousa frío — tema de desenvolvedor enfocado',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Busca os teus temas ou o VS Code Marketplace…',
       themeMarketplaceTag: 'Do VS Code Marketplace'

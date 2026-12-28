@@ -639,7 +639,8 @@ export const om = defineLocale({
         mono: 'Gurraacha-adii qulqulluu — xiqqaa fi xiyyeeffataa',
         openamer: 'Neutraalii fullee kan faaya sammuu OpenAmer qabu',
         'openamer-2026': "Grii neutral, hojii qara qaqqaabsii, komposera pill — ka'ee 2026",
-        slate: "Bluu slate qoola — temaa hundaa'uuf qabsiyee"
+        slate: "Bluu slate qoola — temaa hundaa'uuf qabsiyee",
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Barreeffama yookaan yookaan VS Code Marketplace… nagaan barbaadi',
       themeMarketplaceTag: 'VS Code Marketplace irraa'

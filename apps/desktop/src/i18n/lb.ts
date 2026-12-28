@@ -537,7 +537,8 @@ export const lb = defineLocale({
         mono: 'Rein Graustufen — minimal a fokussiert',
         openamer: 'Glas-Neutraltöne mat OpenAmer-blaue Akzente',
         'openamer-2026': 'Neutral grai, Aktioune nächst Schwarz, Pill-Composer — de Standard vun 2026',
-        slate: 'Kühle Schieferblau — fokussiert Entwiklertheme'
+        slate: 'Kühle Schieferblau — fokussiert Entwiklertheme',
+        'openamer-2027': 'Pabeier-Leinwand a Schichten, obsidianschwaarz, en bloen Signal — den 2027-Standard'
       },
       themeSearchPlaceholder: 'Sichert Är Themen oder de VS Code Marketplace…',
       themeMarketplaceTag: 'Aus dem VS Code Marketplace'

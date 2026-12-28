@@ -190,7 +190,8 @@ export const sn = defineLocale({
         mono: 'Grayscale yakachena — minimalist uye inotarisa',
         openamer: 'Neutrals yeglasi ine zvinowedzeredza zve OpenAmer blue',
         'openamer-2026': 'Grey dzisina ruvara, zviito zvakada kusviba, composer yepiritsi — mwero wa2026',
-        slate: 'Bhuruu yeslate inotonhorera — theme yemugadziri akatarisisa'
+        slate: 'Bhuruu yeslate inotonhorera — theme yemugadziri akatarisisa',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Tsvaga ma theme ako kana VS Code Marketplace…',
       themeMarketplaceTag: 'Kubva kuVS Code Marketplace'

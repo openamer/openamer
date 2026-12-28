@@ -536,7 +536,8 @@ export const sw = defineLocale({
         mono: 'Kijivu safi — rahisi na yenye umakini',
         openamer: 'Rangi za kioo zisizo na rangi zenye msisitizo wa bluu wa OpenAmer',
         'openamer-2026': 'Grei zuri, hatua karibu nyeusi, mtayarishaji wa kiji — kiwango cha 2026',
-        slate: 'Blu ya slate baridi — mandhari ya msanidi inayolenga'
+        slate: 'Blu ya slate baridi — mandhari ya msanidi inayolenga',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Tafuta mandhari zako au VS Code Marketplace…',
       themeMarketplaceTag: 'Kutoka VS Code Marketplace'

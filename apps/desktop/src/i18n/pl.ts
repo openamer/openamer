@@ -534,7 +534,8 @@ export const pl = defineLocale({
         mono: 'Czysta skala szarości — minimalistycznie i skupione',
         openamer: 'Szklane neutralne barwy z akcentami OpenAmer',
         'openamer-2026': 'Neutralne szarości, prawie czarne akcje, kapsułkowy composer — standard 2026 roku',
-        slate: 'Chłodny błękitno-szary — skupiony motyw deweloperski'
+        slate: 'Chłodny błękitno-szary — skupiony motyw deweloperski',
+        'openamer-2027': 'Warstwowe płótno papierowe, obsydianowa czerń, jeden niebieski sygnał — standard 2027'
       },
       themeSearchPlaceholder: 'Szukaj motywów lub w VS Code Marketplace…',
       themeMarketplaceTag: 'Z VS Code Marketplace'

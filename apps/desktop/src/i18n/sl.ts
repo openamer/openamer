@@ -533,7 +533,8 @@ export const sl = defineLocale({
         mono: 'Čista sivina — minimalistično in osredotočeno',
         openamer: 'Stekleni nevtralni toni z modrimi poudarki OpenAmer',
         'openamer-2026': 'Nevtralne sive, skoraj črne akcije, pill urejevalnik — standard leta 2026',
-        slate: 'Hladna slate modra — osredotočena razvijalska tema'
+        slate: 'Hladna slate modra — osredotočena razvijalska tema',
+        'openamer-2027': 'Večplastno papirnato platno, obsidiansko temno, en moder signal — standard 2027'
       },
       themeSearchPlaceholder: 'Poiščite svoje teme ali trgovino VS Code Marketplace…',
       themeMarketplaceTag: 'Iz trgovine VS Code Marketplace'
@@ -879,7 +880,7 @@ export const sl = defineLocale({
       moaDesc:
         'Konfigurirajte imenovane prednastavitve, ki se prikažejo kot modeli pod ponudnikom Mixture of Agents. Agregator je dejavni model – izvaja vsak korak zanke orodij, večina stroška izvajanja pa se zaračuna njegovemu ponudniku.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pomožna naloga${count === 1 ? '' : 's'} (${names}) se še vedno izvaja na ${provider}, ne na vašem glavnem modelu.`,
       otherProviders: 'drugi ponudniki',
       setDefault: 'Nastavi kot privzeto',
       addPreset: 'Dodaj prednastavitev',
