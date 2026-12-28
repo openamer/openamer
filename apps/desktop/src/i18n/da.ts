@@ -533,7 +533,8 @@ export const da = defineLocale({
         mono: 'Ren gråskala — minimal og fokuseret',
         openamer: 'Glassneutrale med OpenAmer-blå accenter',
         'openamer-2026': 'Neutrale grå, næsten sorte handlinger, pill-komposer — standarden i 2026',
-        slate: 'Kølig skiferblå — fokuseret udviklertema'
+        slate: 'Kølig skiferblå — fokuseret udviklertema',
+        'openamer-2027': 'Lagdelt papirlærred, obsidiansort, ét blåt signal — 2027-standarden'
       },
       themeSearchPlaceholder: 'Søg i dine temaer eller på VS Code Marketplace…',
       themeMarketplaceTag: 'Fra VS Code Marketplace'
@@ -2255,7 +2256,7 @@ Lad stå tomt for at beholde ${mode} standarden.`,
       showMore: 'Vis mere',
       filterAll: 'Alle',
       filterCore: 'OpenAmer',
-      filterOwn: 'Mine',
+      filterOwn: 'Min',
       empty: 'Ingen prompts matcher',
       emptyHint: 'Vælg et andet emne, eller ryd søgningen.',
       newPrompt: 'Ny prompt',

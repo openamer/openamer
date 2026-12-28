@@ -534,7 +534,8 @@ export const ga = defineLocale({
         mono: 'Liath scartha — íosta agus díreach',
         openamer: 'NeUTRais ghloine le accents gorm OpenAmer',
         'openamer-2026': 'Liathais neodrúil, gníomhaí beagnach dubha, ceoltóir pill — caighdeán 2026',
-        slate: 'Gorm slate fuar — téama díríochtaíforbraíora'
+        slate: 'Gorm slate fuar — téama díríochtaíforbraíora',
+        'openamer-2027': 'Canbhás páipéir sraitheach, dorcha obsaidean, comhartha gorm amháin — caighdeán 2027'
       },
       themeSearchPlaceholder: 'Cuardaigh do théamaí nó an Marketplace VS Code…',
       themeMarketplaceTag: 'Ó Marketplace VS Code'
@@ -889,7 +890,7 @@ export const ga = defineLocale({
       moaDesc:
         'Cumraigh réamhshocraithe ainmneacha a thagann mar mhodail faoi sholáthraí Mixture of Agents. Is é an tiomsaitheoir an mhódil atá ag gníomhú - ritheann sé gach céim den lúb uirlise agus tá an chost is mó den rith á billeáiltear dá sholáthraí.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'tasg' : 'tascaí'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ${count === 1 ? 'tasg' : 'tascaí'} (${names}) fós á rith ar ${provider}, ní ar do phríomh-mhúnla.`,
       otherProviders: 'soláthraití eile',
       setDefault: 'Socraigh mar réamhshocrú',
       addPreset: 'Cuir réamhshocrú leis',

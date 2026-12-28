@@ -575,7 +575,7 @@ export const goranski = defineLocale({
         openamer: 'Staklene neutralne boje sa plavim OpenAmer akcentima',
         'openamer-2026': 'Neutralne sive, skoro crne akcije, pill composer — standard 2026',
         slate: 'Hladna škriljčasto-plava — tema usredotočena na razvoj',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Slojevito papirno platno, tamno kako obsidijan, jedan plavi signal — standard za 2027'
       },
       themeDesc: 'Samo desktop palete. Izabrani mod se primjenjuje odozgo.',
       themeSearchPlaceholder: 'Traži svoje teme ili VS Code Marketplace…',

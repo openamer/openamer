@@ -573,7 +573,8 @@ export const torbeski = defineLocale({
         mono: 'Čista siva — minimalna i usredotočena',
         openamer: 'Staklene neutralne boje so plavi akcenti OpenAmer',
         'openamer-2026': 'Neutralne sive, skoro crne akcije, pill kompozitor — standard od 2026',
-        slate: 'Hladna škriljasta plava — tema za razvojne programere'
+        slate: 'Hladna škriljasta plava — tema za razvojne programere',
+        'openamer-2027': 'Slojevito platno od hartija, opsidijanska tama, edan plav signal — standard za 2027'
       },
       themeDesc: 'Samo desktop palete. Izabrani mod se primenjuje preko toga.',
       themeSearchPlaceholder: 'Traži svoje teme ili u VS Code Marketplace…',
@@ -3418,7 +3419,7 @@ Ostavi prazno za da se zadrži standardnoto ${mode}.`,
     warningLine: message => `upozorenje: ${message}`,
     yoloArmed: 'YOLO naoružan za ovaj čat',
     yoloOff: 'YOLO isključen',
-    yoloSystem: active => `YOLO ${active ? 'uključeno' : 'isključeno'} za ovu sesiju`,
+    yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for this session`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO nije mogao da se promeni',
     profileStatus: current => `Profil: ${current}. Koristi /profile <ime> ili "Nova sesija" za chat vo drug profil.`,

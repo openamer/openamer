@@ -533,7 +533,8 @@ export const hr = defineLocale({
         mono: 'Čist sivo — minimalno i fokusirano',
         openamer: 'Stakleni neutralni s OpenAmer plavim akcentima',
         'openamer-2026': 'Neutralne sive, gotovo crne akcije, pill composer — 2026 standard',
-        slate: 'Hladno plavo-škriljka — fokusirana tema programera'
+        slate: 'Hladno plavo-škriljka — fokusirana tema programera',
+        'openamer-2027': 'Slojevito papirnato platno, tamno poput obsidijana, jedan plavi signal — standard 2027.'
       },
       themeSearchPlaceholder: 'Pretraži svoje teme ili VS Code Marketplace…',
       themeMarketplaceTag: 'Iz VS Code Marketplace'
@@ -880,7 +881,7 @@ export const hr = defineLocale({
       moaDesc:
         'Konfiguriraj imenovane predpostavke koje se pojavljuju kao modeli pod Mixture of Agents providerom. Agregator je aktivni model - radi svaki korak petlje alata i većina troškova izvođenja naplaćuje se njegovom providerom.',
       staleAux: (count, names, provider) =>
-        `${count} pomoćni ${count === 1 ? 'zadatak' : 'zadaci'} (${names}) još uvijek radi na ${provider}, a ne na vašem glavnom modelu.`,
+        `${count} pomoćni ${count === 1 ? 'zadatak' : 'zadaci'} (${names}) još se izvršava na ${provider}, ne na vašem glavnom modelu.`,
       otherProviders: 'drugi provideri',
       setDefault: 'Postavi zadano',
       addPreset: 'Dodaj predpostavku',
@@ -3400,7 +3401,7 @@ Ostavi prazno za zadano ${mode}.`,
     yoloArmed: 'YOLO je aktiviran za ovaj razgovor',
     yoloOff: 'YOLO isključen',
     yoloSystem: active => `YOLO ${active ? 'uključeno' : 'isključeno'} za ovu sesiju`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Živiš samo jednom',
     yoloToggleFailed: 'Nije moguće prebaciti YOLO',
     profileStatus: current =>
       `Profil: ${current}. Upotrijebite /profile <name> ili izbornik "Nova sesija" za početak razgovora u drugom profilu.`,

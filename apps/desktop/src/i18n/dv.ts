@@ -540,7 +540,8 @@ export const dv = defineLocale({
         mono: 'ސާފް ގްރޭސްކޭލް — މިނިމަލް އަދި ފޯކަސްކޮށްފައި',
         openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
-        slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް'
+        slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'ތިޔަބޭނުންކުރާ ތީމްތަކުން ނުވަތަ VS Code Marketplace އިން ހޯދާ...',
       themeMarketplaceTag: 'VS Code Marketplace އިން'

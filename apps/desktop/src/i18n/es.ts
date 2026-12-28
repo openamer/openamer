@@ -535,7 +535,8 @@ export const es = defineLocale({
         mono: 'Escala de grises limpia — minimalista y enfocada',
         openamer: 'Neutros de cristal con acentos azules OpenAmer',
         'openamer-2026': 'Grises neutros, acciones casi negras, compositor en píldora — el estándar de 2026',
-        slate: 'Azul pizarra frío — tema de desarrollador enfocado'
+        slate: 'Azul pizarra frío — tema de desarrollador enfocado',
+        'openamer-2027': 'Lienzo de papel en capas, negro obsidiana, una señal azul: el estándar de 2027'
       },
       themeSearchPlaceholder: 'Busca tus temas o en el Marketplace de VS Code…',
       themeMarketplaceTag: 'Del Marketplace de VS Code'
@@ -886,7 +887,7 @@ export const es = defineLocale({
       moaDesc:
         'Configura preajustes con nombre que aparecen como modelos en el proveedor Mixture of Agents. El agregador es el modelo activo: ejecuta cada paso del bucle de herramientas y la mayor parte del coste de la ejecución se factura a su proveedor.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'task' : 'tareas'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} ${count === 1 ? 'task' : 'tareas'} (${names}) todavía se ejecuta en ${provider}, no en tu modelo principal.`,
       otherProviders: 'otros proveedores',
       setDefault: 'Establecer predeterminado',
       addPreset: 'Añadir preajuste',

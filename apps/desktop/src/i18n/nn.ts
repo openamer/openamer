@@ -369,7 +369,8 @@ export const nn = defineLocale({
         mono: 'Ren gråskala — minimal og fokusert',
         openamer: 'Glassnøytrale farger med OpenAmer-blå aksenter',
         'openamer-2026': 'Nøytrale gråtoner, nesten svarte handlingar, pillekomponist — 2026-standarden',
-        slate: 'Kjøl skiferblå — fokusert utviklartema'
+        slate: 'Kjøl skiferblå — fokusert utviklartema',
+        'openamer-2027': 'Lagd papirlerret, obsidiansvart, eitt blått signal — 2027-standarden'
       },
       themeSearchPlaceholder: 'Søk i temane dine eller VS Code Marketplace…',
       themeMarketplaceTag: 'Frå VS Code Marketplace'
@@ -2797,7 +2798,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
-        actionQuoted: (action, value) => `${action} “${value}”`,
+        actionQuoted: (action, value) => `${action} «${value}»`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Køyrer ${prefix.toLowerCase()} ${action.toLowerCase()}`,

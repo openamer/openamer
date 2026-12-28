@@ -533,7 +533,8 @@ export const id = defineLocale({
         mono: 'Skala abu-abu bersih — minimal dan fokus',
         openamer: 'Netral kaca dengan aksen biru OpenAmer',
         'openamer-2026': 'Abu-abu netral, aksi nyaris hitam, komposer pil — standar 2026',
-        slate: 'Biru sabak sejuk — tema pengembang fokus'
+        slate: 'Biru sabak sejuk — tema pengembang fokus',
+        'openamer-2027': 'Kanvas kertas berlapis, gelap obsidian, satu sinyal biru — standar 2027'
       },
       themeSearchPlaceholder: 'Cari tema Anda atau VS Code Marketplace…',
       themeMarketplaceTag: 'Dari VS Code Marketplace'
@@ -1827,7 +1828,7 @@ Biarkan kosong untuk mempertahankan default ${mode}.`,
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Email'
+      email: 'Surel'
     },
     scheduleLabels: {
       daily: 'Harian',

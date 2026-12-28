@@ -92,7 +92,8 @@ export const fy = defineLocale({
         mono: 'Skoan griisskaal — minimaal en fokusearre',
         openamer: 'Glazen neutrale kleuren mei OpenAmer-blauwe aksints',
         'openamer-2026': 'Neutrale grizen, bytsels swart, pill-samesteller — de standaard fan 2026',
-        slate: 'Koe slateblauw — tema foar ûntwikkelders mei fokus'
+        slate: 'Koe slateblauw — tema foar ûntwikkelders mei fokus',
+        'openamer-2027': 'Papiercanvas yn lagen, obsidiaan donker, ien blau sinjaal — de standert fan 2027'
       },
       themeSearchPlaceholder: 'Sykje jo themes of de VS Code Marketplace…',
       themeMarketplaceTag: 'Fan de VS Code Marketplace'

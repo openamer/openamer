@@ -534,7 +534,8 @@ export const cs = defineLocale({
         mono: 'Čistá šedá — minimalistické a soustředěné',
         openamer: 'Skleněné neutrální tóny s modrými akcenty OpenAmer',
         'openamer-2026': 'Neutrální šedé, téměř černé akce, pillový composer — standard roku 2026',
-        slate: 'Chladná břidlicová modrá — soustředěný vývojářský motiv'
+        slate: 'Chladná břidlicová modrá — soustředěný vývojářský motiv',
+        'openamer-2027': 'Vrstvené papírové plátno, obsidiánová tma, jeden modrý signál — standard roku 2027'
       },
       themeSearchPlaceholder: 'Hledejte ve svých motivech nebo na VS Code Marketplace…',
       themeMarketplaceTag: 'Z VS Code Marketplace'
@@ -877,7 +878,7 @@ export const cs = defineLocale({
       moaDesc:
         'Nastavte pojmenované předvolby, které se zobrazí jako modely u poskytovatele Mixture of Agents. Agregátor je aktivní model – provádí každý krok smyčky nástrojů a většina nákladů běhu je účtována jeho poskytovateli.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary ${count === 1 ? 'úkol' : 'úkoly'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pomocný ${count === 1 ? 'úkol' : 'úkoly'} (${names}) stále běží na ${provider}, ne na vašem hlavním modelu.`,
       otherProviders: 'další poskytovatelé',
       setDefault: 'Nastavit jako výchozí',
       addPreset: 'Přidat předvolbu',

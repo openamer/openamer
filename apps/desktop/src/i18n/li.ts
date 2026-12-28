@@ -680,7 +680,8 @@ export const li = defineLocale({
         mono: 'Sjoan grijstinten — minimaal en gericht',
         openamer: 'Glasneutrale mit OpenAmer-blauw accenten',
         'openamer-2026': 'Neutraal gries, bekans zwarte acties, pilcomposer — de 2026-standaard',
-        slate: 'Koel leisteinblauw — gericht ontwikkelaarsthema'
+        slate: 'Koel leisteinblauw — gericht ontwikkelaarsthema',
+        'openamer-2027': 'Gelaogde papieren doek, obsidiaan-donker, ei blauw signaal — de 2027-sjtandaard'
       },
       themeSearchPlaceholder: "Zeuk in dien thema's of de VS Code Marketplace…",
       themeMarketplaceTag: 'Van de VS Code Marketplace'
