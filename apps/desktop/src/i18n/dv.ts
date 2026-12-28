@@ -2529,28 +2529,28 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
           title: 'Migration plan'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: '[feature] މަށް ޓިސްޓް ޕްލެއން ލިޔަރުން: މަށްނެތި ކަވާއިން، އެއް ޓިސްޓް، އަށް ފަހައި ލިޔަރުން ޓިސްޓް.',
+          title: 'ޓިސްޓް ޕްލެއން'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: '[plan] ގެން ރިސްކް ލިޔަރުން: ޗޮކެލްލިޓި، އިމްޕެކް އަށް އެންނެތި ސިންނަލް ރަނގަށް އެއް ކޮތް.',
+          title: 'ރިސްކް ރެޖިސްޓަރް'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: '[change] ގެން ރޮލްބެކް ޕްލެއން ލިޔަރުން: ފަހައި އަށް އެންނެތި ގޮތް، ބަދިން ބާރިއިން ބަސްޓާން ބާރިއިން، ރޮލްބެކް ކުރިން އެންނެތި ގޮތް.',
+          title: 'ރޮލްބެކް ޕްލެއން'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: '[bug] ގެން އެންނެތި ރާޓްޑްޓްސްޓަރް ބިލްޑުން އަށް ފަހައި ނޫންނެތި ހުރިން. ރާޓްޑްޓްސްޓަރް އެންނެތި ނުވާން ފަހައި އެއް ބަދާން.',
+          title: 'ރާޓްޑްޓްސްޓަރް ބިލްޑުން'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'ސްޓެކް ޓްރޭސް ކަލް އަށް އެންނެތި ފަހައި ނޫންނެތި ފަހައި އަށް ބަދިން ބާރިއިން ބަސްޓާން ބާރިއިން.',
+          title: 'ސްޓެކް ޓްރޭސް ކަލް'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: '[test] ފަހުން ދުވައިވާ ޓިސްޓް ތަންޓަރުން: ޗީމިން ކުރިން، ހުރިން ސްޓެކް އަދިން ނުވާން އެންނެތި ސިންނަލް ރަނގަށް އެއް ކޮތް. އަށް ރަނގަށް ކޮތް އަށް ފަހައި ބަދާން.',
+          title: 'ދުވައިވާ ޓިސްޓް ތަންޓަރުން'
         },
         'env-diff': {
           body: 'އެ [އެއްޗެއް] މަސައްކަތްކުރާ މާހައުލާއި ނުކުރާ މާހައުލު އަޅާކިޔާ: ވަރޝަންތައް، ޕާތްތައް، އެންވް ވެރިއަބްލްތައް، ޕަރމިޝަންތައް.',
