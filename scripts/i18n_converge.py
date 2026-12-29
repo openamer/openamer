@@ -297,7 +297,16 @@ def main() -> int:
     for locale in (wanted or sorted(p.stem for p in (REPO / "apps/desktop/src/i18n").glob("*.ts")
                                     if p.stem not in {"catalog", "types", "index", "languages",
                                                       "context", "runtime", "plugin-i18n",
-                                                      "define-locale", "en"}
+                                                      "define-locale", "en",
+                                                      # Orphan catalog: not in languages.ts /
+                                                      # catalog.ts, so the model has no language
+                                                      # name for it and "translates" it by
+                                                      # chopping the value (measured 2026-12-29:
+                                                      # `OpenAmer Desktop v${version}` came back as
+                                                      # `OpenAmer Deskto v` and `Desk'top v`).
+                                                      # Keep it out of the loop until it is a
+                                                      # declared locale.
+                                                      "torbeski-mk"}
                                     and not p.stem.endswith(".test"))):
         # A fallback-only locale (scripts/i18n_policy.py) must never be
         # "converged": for an extinct language the only way to reach 100% is
