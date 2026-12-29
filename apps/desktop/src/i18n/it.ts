@@ -1837,7 +1837,7 @@ Lascia vuoto per mantenere il default ${mode}.`,
       telegram: 'Telegram',
       discord: 'Discord',
       slack: 'Slack',
-      email: 'Email'
+      email: 'E-mail'
     },
     scheduleLabels: {
       daily: 'Giornaliero',
@@ -1953,7 +1953,7 @@ Lascia vuoto per mantenere il default ${mode}.`,
       emptyTitle: 'Nessun modello disponibile',
       emptyDesc: 'Nessun modello di automazione disponibile su questo backend.'
     },
-    runOk: 'OK',
+    runOk: 'Va bene',
     runFailed: 'Non riuscito'
   },
   artifacts: {

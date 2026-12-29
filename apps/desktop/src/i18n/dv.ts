@@ -541,7 +541,7 @@ export const dv = defineLocale({
         openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
         slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ލޭޔަރްޑް ޕޭޕަރް ކަންވަސް، އޮބްސިޑިއަން ދައްކަށް، އެކާ ބުލު ސިގްނަލް — 2027 ސްޓެންޑަދް'
       },
       themeSearchPlaceholder: 'ތިޔަބޭނުންކުރާ ތީމްތަކުން ނުވަތަ VS Code Marketplace އިން ހޯދާ...',
       themeMarketplaceTag: 'VS Code Marketplace އިން'
@@ -892,10 +892,10 @@ export const dv = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'ނާމެއް ޕްރިސެޓްސް ކޮންފިގަރްވަރުން އެކު މިކްސްޓަރް އޮފް އެޖެންޓްސް ޕްރޮވައިޑަރް ތަކުރުގެ މޮޑެލްސްގެ ދެއްވީ އެދެގެއްވެ. އެގްގަރެޓަރް އެކްޓިންގް މޮޑެލް އެކު — އިއް ޓޫލް ލޫޕްގެ ވަހަން އަދި ނަން އަހަރުގެއްވެ ރަން ކޮސްޓް އެގްގަރެޓަރްގެ ޕްރޮވައިޑަރްތަކު ބިލްކުލްކުރަން.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'other providers',
+      otherProviders: 'އަންނަ ޕްރޮވައިޑަރުން',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1054,10 +1054,10 @@ export const dv = defineLocale({
       apiKey: 'API ކީރު',
       useForNewChats: 'ނައި ޗަޓްތަށް ބުންދު',
       discover: 'މޮޑެލްތައް ހޯދާލާ',
-      newEndpoint: 'New endpoint'
+      newEndpoint: 'ނަވް އެންޑްޕޯއިންޓް'
     },
     computerUse: {
-      checking: 'Checking Computer Use status…',
+      checking: 'ކޮމްޕިއްޔޫޓަރް އިސްތިމާލް ސްޓޭޓަސް ޖާންވަރުން…',
       installHint: 'މި މެޝިނަށް ބޭނުންވާ cua-driver ބެކްއެންޑް ތިރީގައި އިންސްޓޯލް ކުރޭ.',
       screenRecording: 'ސްކްރީން ރެކޯޑިންގ',
       driverHealth: 'ޑްރައިވަރުގެ ހާލަތު',

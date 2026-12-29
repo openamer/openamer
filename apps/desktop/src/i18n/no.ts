@@ -1426,7 +1426,7 @@ export const no = defineLocale({
     loadingStatus: 'Laster inn status...',
     recentLogs: 'Nylige logger',
     noLogs: 'Ingen logger lastet inn ennå.',
-    days: count => `${count}d`,
+    days: count => `${count}nnonse`,
     statSessions: 'Økter',
     statApiCalls: 'API-kall',
     statTokens: 'Tokens inn/ut',
