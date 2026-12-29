@@ -453,6 +453,17 @@ def _normalize_job_record(job: Dict[str, Any]) -> Dict[str, Any]:
     state = _coerce_job_text(normalized.get("state")).strip()
     if not state:
         state = "scheduled" if normalized.get("enabled", True) else "paused"
+    elif state == "scheduled" and not normalized.get("enabled", True):
+        # `enabled` is the flag the scheduler obeys. A job that is off must not
+        # claim to be scheduled: 30 jobs were disabled by a cleanup that left
+        # state="scheduled" (measured 2026-12-29, paused_reason "decided out"),
+        # so the dashboard showed "Geplant" for jobs that could never fire.
+        state = "paused"
+    elif state == "paused" and normalized.get("enabled", True):
+        # ... and the mirror image: 4 keepalive jobs (NPU/GGUF/cognition-core)
+        # sat at state="paused" with enabled=True and kept firing every 10 min
+        # while the dashboard showed "Pausiert".
+        state = "scheduled"
     normalized["state"] = state
 
     return normalized
