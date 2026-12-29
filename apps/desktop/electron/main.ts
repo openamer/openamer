@@ -226,6 +226,7 @@ import {
   writeSandboxMarker
 } from './windows-sandbox-fallback'
 import { installWindowsSystemCaTrust } from './windows-system-ca'
+import { windowsUpdaterDownloadUrl } from './windows-updater-download'
 import { readWindowsUserEnvVar } from './windows-user-env'
 import { isPackagedInstallPath as isPackagedInstallPathUnderRoots } from './workspace-cwd'
 import { readWslWindowsClipboardImage } from './wsl-clipboard-image'
@@ -2786,6 +2787,55 @@ async function releaseBackendLock(updateRoot, tag) {
 //
 // Detection (checkUpdates / commit changelog / "N behind") stays in the UI;
 // only this apply action changed.
+
+// Fetch the setup window from this version's GitHub release and stage it where
+// resolveUpdaterBinary() reads it. A CLI-installed Windows desktop never ran
+// the Tauri installer, so openamer-setup.exe is missing and the update button
+// used to end on the "update from your terminal" card. Returns the staged path
+// or null when the download fails (the caller keeps the existing manual card).
+async function stageWindowsUpdaterFromRelease() {
+  if (!IS_WINDOWS) {
+    return null
+  }
+
+  const version = resolveOpenAmerVersion()
+  const url = windowsUpdaterDownloadUrl(version)
+
+  if (!url) {
+    return null
+  }
+
+  const dest = path.join(OPENAMER_HOME, 'openamer-setup.exe')
+  const tempPath = `${dest}.download`
+
+  emitUpdateProgress({ stage: 'prepare', message: 'Downloading the OpenAmer updater...', percent: 10 })
+
+  try {
+    await downloadFileTo(url, tempPath)
+    const bytes = fs.statSync(tempPath).size
+
+    // A 404 page or a truncated transfer must never be staged as the updater.
+    if (bytes < 1_000_000) {
+      throw new Error(`downloaded updater is too small (${bytes} bytes)`)
+    }
+
+    fs.renameSync(tempPath, dest)
+    rememberLog(`[updates] staged Windows updater from the release: ${dest} (${bytes} bytes)`)
+
+    return dest
+  } catch (err) {
+    rememberLog(`[updates] could not stage the Windows updater: ${err.message}`)
+
+    try {
+      fs.unlinkSync(tempPath)
+    } catch {
+      // nothing to clean up
+    }
+
+    return null
+  }
+}
+
 async function applyUpdates(opts = {}) {
   if (updateInFlight) {
     throw new Error('An update is already in progress.')
@@ -2795,7 +2845,14 @@ async function applyUpdates(opts = {}) {
   let workerDrainClaimed = false
 
   try {
-    const updater = resolveUpdaterBinary()
+    let updater = resolveUpdaterBinary()
+
+    // Windows CLI install: no installer ran, so there is no staged setup binary.
+    // Fetch the same setup window from the release instead of ending on the
+    // manual "update from your terminal" card.
+    if (!updater && IS_WINDOWS) {
+      updater = await stageWindowsUpdaterFromRelease()
+    }
 
     if (!updater && !IS_WINDOWS) {
       // macOS/Linux drag-install: no staged Tauri openamer-setup. Unlike Windows
