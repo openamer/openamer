@@ -176,7 +176,7 @@ export const cy = defineLocale({
   },
   remoteDisplayBanner: {
     message: reason =>
-      `Rendring meddalwedd yn weithredol — canifiswyd arddangospellter (${reason}). Mae cyflym्यानेu GPU wedi'i ddisgyblu i atal flicering.`
+      `Mae rendro meddalwedd yn weithredol — canfuwyd arddangosfa bell (${reason}). Mae cyflymu GPU wedi'i analluogi i atal fflachio.`
   },
   billingBlock: {
     titleOpenamer: 'Dim credydau OpenAmer left',
@@ -536,7 +536,8 @@ export const cy = defineLocale({
         mono: "Graddfa lwyd lân — minimol ac wedi'i ffocysu",
         openamer: 'Niwtralau gwydr ag acenion glas OpenAmer',
         'openamer-2026': 'Llwydiau niwtral, gweithredoedd bron yn ddu, cyfansoddwr pil — safon 2026',
-        slate: 'Glas llechi oer — thema datblygwr ffocysedig'
+        slate: 'Glas llechi oer — thema datblygwr ffocysedig',
+        'openamer-2027': 'Cynfas papur haenog, tywyll obsidian, un signal glas — safon 2027'
       },
       themeSearchPlaceholder: "Chwiliwch eich themâu neu'r VS Code Marketplace…",
       themeMarketplaceTag: "O'r VS Code Marketplace"
@@ -3497,7 +3498,7 @@ Gadewch yn wag i gadw'r ${mode} diofyn.`,
   },
   menu: {
     file: 'Ffail',
-    view: 'Gw ನೋಡ',
+    view: 'Gweld',
     agent: 'Asiant',
     help: 'Cymorth',
     newSession: 'Sesiwn newydd',

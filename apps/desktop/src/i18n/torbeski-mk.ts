@@ -575,7 +575,8 @@ export const torbeskiMk = defineLocale({
         mono: 'Čista siva — minimalna i fokusirana',
         openamer: 'Stakleni neutralni boi so sini akcenti na OpenAmer',
         'openamer-2026': 'Neutralni sivi, skoro crni akcii, pil sostavuvač — standard od 2026',
-        slate: 'Ladna škriljasta sina — tema za programeri'
+        slate: 'Ladna škriljasta sina — tema za programeri',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeDesc: 'Paleti samo za desktop. Izbraniot režim se primenuva vrz nea.',
       themeSearchPlaceholder: 'Baraj tvoi temi ili vo VS Code Marketplace…',
