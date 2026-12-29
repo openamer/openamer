@@ -130,6 +130,7 @@ import {
 } from './kill-openamer-processes'
 import { createLinkTitleWindow, guardLinkTitleSession, readLinkTitleWindowTitle } from './link-title-window'
 import { appImageDownloadUrl, canSelfUpdateAppImage } from './linux-appimage-update'
+import { detectLinuxPackageKind, linuxPackageDownloadUrl, linuxPackageInstallArgs } from './linux-package-update'
 import { ensureMainWindow } from './main-window-lifecycle'
 import {
   oauthGuardMayHardFail,
@@ -3290,6 +3291,91 @@ async function tryLinuxAppImageSelfUpdate() {
 }
 
 
+// .deb/.rpm installs live under /opt and belong to the package manager, so the
+// rebuild cannot reach the running GUI (guiSkew). Download the matching package
+// from the release and let pkexec reinstall it (polkit shows the auth prompt).
+function detectLinuxPackageKindHere() {
+  return detectLinuxPackageKind(process.execPath, (command, args) => {
+    try {
+      execFileSync(command, args, { stdio: 'ignore' })
+
+      return true
+    } catch {
+      return false
+    }
+  })
+}
+
+async function tryLinuxPackageSelfUpdate() {
+  if (process.platform !== 'linux') {
+    return null
+  }
+
+  const kind = detectLinuxPackageKindHere()
+
+  if (!kind) {
+    return null
+  }
+
+  const version = resolveOpenAmerVersion()
+  const url = linuxPackageDownloadUrl(version, kind)
+
+  if (!url) {
+    return null
+  }
+
+  const packagePath = path.join(app.getPath('temp'), `openamer-update-${version}.${kind}`)
+  emitUpdateProgress({ stage: 'restart', message: 'Downloading the updated desktop package...', percent: 80 })
+
+  try {
+    await downloadFileTo(url, packagePath)
+    const bytes = fs.statSync(packagePath).size
+
+    // A 404 page or a truncated transfer must never reach the package manager.
+    if (bytes < 50 * 1024 * 1024) {
+      throw new Error(`downloaded package is too small (${bytes} bytes)`)
+    }
+  } catch (err) {
+    rememberLog(`[updates] Linux package download failed: ${err.message}`)
+
+    try {
+      fs.unlinkSync(packagePath)
+    } catch {
+      // nothing to clean up
+    }
+
+    return null
+  }
+
+  emitUpdateProgress({ stage: 'restart', message: 'Installing the updated package...', percent: 90 })
+
+  try {
+    execFileSync('pkexec', linuxPackageInstallArgs(kind, packagePath), { stdio: 'ignore' })
+  } catch (err) {
+    rememberLog(`[updates] pkexec ${kind} install failed: ${err.message}`)
+
+    try {
+      fs.unlinkSync(packagePath)
+    } catch {
+      // nothing to clean up
+    }
+
+    return null
+  }
+
+  rememberLog(`[updates] reinstalled the ${kind} package (${version})`)
+  emitUpdateProgress({ stage: 'restart', message: 'Restarting OpenAmer...', percent: 100 })
+
+  isQuittingForHandoff = true
+  setTimeout(() => {
+    app.relaunch()
+    app.quit()
+  }, UPDATE_HANDOFF_DWELL_MS)
+
+  return { ok: true, handedOff: true, guiUpdated: true }
+}
+
+
 async function applyUpdatesPosixInApp(opts: any) {
   const updateRoot = resolveUpdateRoot()
   const openamer = resolveOpenAmerCliBinary(updateRoot)
@@ -3484,6 +3570,12 @@ async function applyUpdatesPosixInApp(opts: any) {
 
       if (appImageSelfUpdate) {
         return appImageSelfUpdate
+      }
+
+      const packageSelfUpdate = await tryLinuxPackageSelfUpdate()
+
+      if (packageSelfUpdate) {
+        return packageSelfUpdate
       }
 
       emitUpdateProgress({
