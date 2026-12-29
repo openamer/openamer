@@ -2163,3 +2163,64 @@ class TestJobsJsonUtf8Bom:
         loaded = load_jobs()
         assert [j["id"] for j in loaded] == ["ctrlbom01"]
         assert "newline" in loaded[0]["name"]
+
+
+# =========================================================================
+# state truth: a disabled job must not claim to be scheduled
+# =========================================================================
+
+def test_a_disabled_job_never_reports_state_scheduled():
+    """`enabled` is what the scheduler obeys; the displayed state must agree.
+
+    Measured 2026-12-29: 30 jobs sat at enabled=False with state="scheduled"
+    (paused_reason "decided out"), so the dashboard listed them as "Geplant"
+    although they could never fire again.
+    """
+    save_jobs([{
+        "id": "test-dead-scheduled",
+        "name": "dead scheduled",
+        "prompt": "x",
+        "schedule": {"kind": "cron", "expr": "0 4 * * *", "display": "0 4 * * *"},
+        "enabled": False,
+        "state": "scheduled",
+        "last_run_at": None,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "deliver": "local",
+    }])
+    job = get_job("test-dead-scheduled")
+    assert job["enabled"] is False
+    assert job["state"] == "paused"
+
+
+def test_an_enabled_job_keeps_its_scheduled_state():
+    save_jobs([{
+        "id": "test-live-scheduled",
+        "name": "live scheduled",
+        "prompt": "x",
+        "schedule": {"kind": "cron", "expr": "0 4 * * *", "display": "0 4 * * *"},
+        "enabled": True,
+        "state": "scheduled",
+        "last_run_at": None,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "deliver": "local",
+    }])
+    job = get_job("test-live-scheduled")
+    assert job["state"] == "scheduled"
+
+
+def test_an_enabled_job_that_says_paused_reports_scheduled():
+    """Mirror case: 4 keepalive jobs were state="paused" with enabled=True and fired every 10 min."""
+    save_jobs([{
+        "id": "test-paused-but-enabled",
+        "name": "paused but enabled",
+        "prompt": "x",
+        "schedule": {"kind": "cron", "expr": "*/10 * * * *", "display": "*/10 * * * *"},
+        "enabled": True,
+        "state": "paused",
+        "last_run_at": None,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "deliver": "local",
+    }])
+    job = get_job("test-paused-but-enabled")
+    assert job["enabled"] is True
+    assert job["state"] == "scheduled"
