@@ -367,5 +367,6 @@ The runtime probe status (`implemented` / `partial` / `gated`) is reported verba
 - Regelmaessiger Health-Lauf ohne Tests: reine Datei-Reads + 24 Probes (Sekundenbereich).
 - Laufzeit-Overhead pro Prompt: 1 `constitution_snapshot` (Verzeichnis-Listing, gecacht ueber Fingerprint) + 1 Render.
 - Laufzeit-Overhead pro Tool-Call: 1 JSON-Dump der Argumente + 3 String-Vergleiche; kein Netzwerk, kein Unterprozess.
-- Diff (worktree vs origin/main, ohne Commit): 14 files changed, 822 insertions(+), 41 deletions(-)
+- Diff gegen origin/main bei der Messung: 14 files changed, 822 insertions(+), 41 deletions(-)
+- Gemergt als PR #872, Commit `e7d945eae2` auf `main` (2026-12-29T13:53:59Z)
 - Geaenderte/neue Dateien: 14 geaendert, 7 neu (Code, Tests, Health-/Report-Dateien, Monitor-Skript).
