@@ -5890,6 +5890,96 @@ def _write_desktop_build_stamp(project_root: Path, *, source_mode: bool) -> None
         logger.debug("Failed to write desktop build stamp: %s", exc)
 
 
+def _staged_desktop_updater_path() -> Path:
+    """Where the desktop expects the staged Tauri updater binary."""
+    home = os.environ.get("OPENAMER_HOME") or str(Path.home() / ".openamer")
+    name = "openamer-setup.exe" if sys.platform == "win32" else "openamer-setup"
+
+    return Path(home) / name
+
+
+def _ensure_staged_desktop_updater(project_root: Path) -> None:
+    """Stage OPENAMER_HOME/openamer-setup.exe when a Windows desktop build finds it missing.
+
+    The desktop update button never patches its own install: it hands off to the
+    Tauri setup binary staged in OPENAMER_HOME (apps/desktop/electron/main.ts ->
+    resolveUpdaterBinary(), a plain fileExists(OPENAMER_HOME/openamer-setup.exe)).
+    The Tauri installer copies itself there on install -- but a desktop built
+    locally (``openamer desktop --build-only``, the loader-swap path,
+    ``openamer update``) never runs that installer, so the file is absent and
+    the button degrades to the terminal-only "update from your terminal" card
+    while ``openamer update`` in that terminal dead-ends on the venv-shim lock.
+
+    Build the setup window from apps/bootstrap-installer and stage a copy.
+    Best effort: a missing toolchain never fails an otherwise good desktop build.
+    """
+    if sys.platform != "win32":
+        return
+
+    staged = _staged_desktop_updater_path()
+    if staged.is_file():
+        return
+
+    installer_dir = project_root / "apps" / "bootstrap-installer"
+    src_tauri = installer_dir / "src-tauri"
+    if not (src_tauri / "Cargo.toml").is_file():
+        return
+
+    cargo = shutil.which("cargo") or shutil.which("cargo.exe")
+    if cargo is None:
+        print(
+            f"⚠ Desktop update button stays on the terminal dialog: {staged.name} is missing "
+            "and cargo is not on PATH to build it."
+        )
+        return
+
+    env = dict(os.environ)
+    env["PATH"] = str(Path(cargo).parent) + os.pathsep + env.get("PATH", "")
+
+    # The embedded frontend (dist/) is what tauri-build bakes into the binary;
+    # a dev-mode binary serves it from vite instead and renders a blank window.
+    if not (installer_dir / "dist" / "index.html").is_file():
+        npm = shutil.which("npm")
+        if npm is None or not (installer_dir / "node_modules").is_dir():
+            print(
+                f"⚠ Desktop update button stays on the terminal dialog: {staged.name} is missing, "
+                "apps/bootstrap-installer/dist is not built and npm/node_modules are unavailable."
+            )
+            return
+        print("→ Building the setup window frontend (apps/bootstrap-installer)...")
+        frontend = subprocess.run([npm, "run", "build"], cwd=installer_dir, env=env, check=False)
+        if frontend.returncode != 0:
+            print(
+                f"⚠ Could not build the setup window frontend (npm run build exit {frontend.returncode}); "
+                f"{staged.name} was not staged."
+            )
+            return
+
+    print("→ Building the staged desktop updater (openamer-setup.exe)...")
+    built = subprocess.run(
+        [cargo, "build", "--release", "--features", "tauri/custom-protocol"],
+        cwd=src_tauri,
+        env=env,
+        check=False,
+    )
+    built_exe = src_tauri / "target" / "release" / "OpenAmer-Setup.exe"
+    if built.returncode != 0 or not built_exe.is_file():
+        print(
+            f"⚠ Could not build the setup window (cargo exit {built.returncode}); {staged.name} "
+            "was not staged — the desktop update button keeps its terminal dialog."
+        )
+        return
+
+    try:
+        staged.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(built_exe, staged)
+    except OSError as exc:
+        print(f"⚠ Could not stage {staged}: {exc}")
+        return
+
+    print(f"✓ Staged desktop updater: {staged} ({staged.stat().st_size} bytes)")
+
+
 def _desktop_packaged_executable(desktop_dir: Path) -> Optional[Path]:
     """Return the current platform's unpacked Electron app executable."""
     release_dir = desktop_dir / "release"
@@ -6921,6 +7011,9 @@ def cmd_gui(args: argparse.Namespace):
 
             # Build succeeded — write the stamp so next run can skip
             _write_desktop_build_stamp(PROJECT_ROOT, source_mode=source_mode)
+
+    if not source_mode:
+        _ensure_staged_desktop_updater(PROJECT_ROOT)
 
     # --build-only: produce the artifact but do NOT launch. The installer's
     # --update flow drives the rebuild headlessly and then launches the desktop
