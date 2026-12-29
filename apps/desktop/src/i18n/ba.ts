@@ -1946,7 +1946,9 @@ export const ba = defineLocale({
       failedLoad: 'Мәшхүрләр юклалмады',
       emptyTitle: 'Мәшхүрләр йоҡ',
       emptyDesc: 'Бу бэкендта автоматизация мәшхүрләре йоҡ.'
-    }
+    },
+    runOk: 'Ярай',
+    runFailed: 'Уңышһыҙ'
   },
   artifacts: {
     search: 'Артефактларды изләү...',

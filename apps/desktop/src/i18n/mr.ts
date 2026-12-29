@@ -2985,7 +2985,9 @@ export const mr = defineLocale({
       failedLoad: 'आराखडे लोड करण्यात अयशस्वी',
       emptyTitle: 'कोणतेही आराखडे उपलब्ध नाहीत',
       emptyDesc: 'या बॅकएंडवर स्वयंचलनाचे कोणतेही आराखडे उपलब्ध नाहीत.'
-    }
+    },
+    runOk: 'ठीक आहे',
+    runFailed: 'अयशस्वी'
   },
   artifacts: {
     search: 'निर्मिती शोधा...',

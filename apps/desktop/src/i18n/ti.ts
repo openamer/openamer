@@ -2482,7 +2482,9 @@ export const ti = defineLocale({
     everyDayOfWeekAt: (day, time) => `ኩሉ ${day} ኣብ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `ብዓንጻር ወርሒ ኣብ መዓልቲ ${dayOfMonth} ሰዓት ${time}`,
     everyHourAt: minute => `ኩሉ ሰዓት ኣብ :${minute}`,
-    actionsFor: title => `ን${title} ዝኾኑ ስርሓት`
+    actionsFor: title => `ን${title} ዝኾኑ ስርሓት`,
+    runOk: 'ሕራይ',
+    runFailed: 'ወዓለ'
   },
   updates: {
     stages: {

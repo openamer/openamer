@@ -1884,7 +1884,9 @@ ${mode} ڈیفالٹ رکھنے کے لیے خالی چھوڑ دیں۔`,
     everyDayOfWeekAt: (day, time) => `ہر ${day} پر ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `ماہانہ دن ${dayOfMonth} پر ${time}`,
     everyHourAt: minute => `ہر گھنٹے پر :${minute}`,
-    actionsFor: title => `عملیات برائے ${title}`
+    actionsFor: title => `عملیات برائے ${title}`,
+    runOk: 'ٹھیک ہے',
+    runFailed: 'ناکام'
   },
   artifacts: {
     search: 'آرٹی فیکٹس تلاش کریں...',

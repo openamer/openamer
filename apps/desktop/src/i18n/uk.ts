@@ -1943,7 +1943,9 @@ export const uk = defineLocale({
       failedLoad: 'Не вдалося завантажити шаблони',
       emptyTitle: 'Немає доступних шаблонів',
       emptyDesc: 'На цьому бекенді немає доступних шаблонів автоматизації.'
-    }
+    },
+    runOk: 'Гаразд',
+    runFailed: 'Не вдалося'
   },
   artifacts: {
     search: 'Пошук артефактів...',

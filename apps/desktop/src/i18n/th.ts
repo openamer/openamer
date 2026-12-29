@@ -1925,7 +1925,9 @@ export const th = defineLocale({
       failedLoad: 'โหลดบลูพรินต์ไม่สำเร็จ',
       emptyTitle: 'ไม่มีบลูพรินต์ที่ใช้ได้',
       emptyDesc: 'ไม่มีบลูพรินต์ระบบอัตโนมัติบนแบ็กเอนด์นี้'
-    }
+    },
+    runOk: 'ตกลง',
+    runFailed: 'ล้มเหลว'
   },
   artifacts: {
     search: 'ค้นหาอาร์ติแฟกต์...',

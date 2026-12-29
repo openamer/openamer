@@ -1934,7 +1934,9 @@ export const km = defineLocale({
     everyDayOfWeekAt: (day, time) => `រៀងរាល់ ${day} នៅម៉ោង ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `ប្រចាំខែនៅថ្ងៃទី ${dayOfMonth} ម៉ោង ${time}`,
     everyHourAt: minute => `រៀងរាល់ម៉ោងនៅនាទី :${minute}`,
-    actionsFor: title => `សកម្មភាពសម្រាប់ ${title}`
+    actionsFor: title => `សកម្មភាពសម្រាប់ ${title}`,
+    runOk: 'យល់ព្រម',
+    runFailed: 'បរាជ័យ'
   },
   artifacts: {
     refreshing: 'កំពុងផ្ទុកផល្តិកឡើយវិញ',

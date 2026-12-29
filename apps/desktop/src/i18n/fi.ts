@@ -881,7 +881,7 @@ export const fi = defineLocale({
       moaDesc:
         'Määritä nimettyjä esiasetuksia, jotka näkyvät malleina Agenttien sekoituksen tarjoajan alla. Aggregaattori on toimiva malli - se suorittaa jokaisen työkalun silmukan askeleen ja suurin osa suorituskustannuksista laskutetaan tarjoajalle.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) toimii yhä kohteessa ${provider}, ei päämallissasi.`,
+        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) ajetaan edelleen kohteessa ${provider}, ei päämallissasi.`,
       otherProviders: 'muita tarjoajia',
       setDefault: 'Aseta oletus',
       addPreset: 'Lisää esiasetus',
@@ -1947,7 +1947,9 @@ Jätä tyhjäksi, jos haluat säilyttää ${mode} oletusarvon.`,
       failedLoad: 'Suunnitelmien lataaminen epäonnistui',
       emptyTitle: 'Ei suunnitelmia saatavilla',
       emptyDesc: 'Tällä taustapalvelulla ei ole automaatiosuunnitelmia saatavilla.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Epäonnistui'
   },
   artifacts: {
     search: 'Hae artefakteja...',

@@ -1942,7 +1942,9 @@ ${mode} نىڭ ئاسىلىش تېمىنى ساقلاش ئۈچۈن بوش قال
     everyDayOfWeekAt: (day, time) => `ھەر ${day} سائەت ${time} دە`,
     monthlyOnDayAt: (dayOfMonth, time) => `ھەر ئاينىڭ ${dayOfMonth}-كۈنى سائەت ${time} دە`,
     everyHourAt: minute => `ھەر سائەتنىڭ ${minute}-مىنۇتىدا`,
-    actionsFor: title => `${title} ئۈچۈن مەشغۇلاتلار`
+    actionsFor: title => `${title} ئۈچۈن مەشغۇلاتلار`,
+    runOk: 'بولىدۇ',
+    runFailed: 'مەغلۇپ بولدى'
   },
   artifacts: {
     refreshing: 'ئەسۋاپلار يېڭىلانماقتە',

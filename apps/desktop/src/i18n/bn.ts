@@ -1933,7 +1933,9 @@ export const bn = defineLocale({
     everyDayOfWeekAt: (day, time) => `প্রতি ${day}-এ ${time}-এ`,
     monthlyOnDayAt: (dayOfMonth, time) => `মাসিক দিন ${dayOfMonth}-এ ${time}-এ`,
     everyHourAt: minute => `প্রতি ঘন্টায় :${minute}-এ`,
-    actionsFor: title => `${title}-এর জন্য অ্যাকশন`
+    actionsFor: title => `${title}-এর জন্য অ্যাকশন`,
+    runOk: 'ঠিক আছে',
+    runFailed: 'ব্যর্থ হয়েছে'
   },
   artifacts: {
     search: 'আর্টিফ্যাক্ট খুঁজুন...',

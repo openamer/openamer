@@ -2929,7 +2929,9 @@ Zîa sô pepe tî bata ndâ tî ${mode}.`,
       failedLoad: 'Müngö âblueprint a buba',
       emptyTitle: 'Blueprint a yeke pepe',
       emptyDesc: 'Blueprint tî automation a yeke na backend sô pepe.'
-    }
+    },
+    runOk: 'Nden',
+    runFailed: 'A koka pëpe'
   },
   artifacts: {
     search: 'Gi âartefact...',

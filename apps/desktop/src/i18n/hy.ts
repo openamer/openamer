@@ -2242,7 +2242,9 @@ export const hy = defineLocale({
       failedLoad: 'Չհաջողվեց բեռնել կաղապարները',
       emptyTitle: 'Կաղապարներ հասանելի չեն',
       emptyDesc: 'Այս բաքենդում ավտոմատացման կաղապարներ հասանելի չեն։'
-    }
+    },
+    runOk: 'Լավ',
+    runFailed: 'Ձախողվեց'
   },
   artifacts: {
     search: 'Փնտրել արտեֆակտներ...',

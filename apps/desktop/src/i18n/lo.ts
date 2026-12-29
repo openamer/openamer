@@ -1921,7 +1921,9 @@ export const lo = defineLocale({
     everyDayOfWeekAt: (day, time) => `ທຸກໆ ${day} ເວລາ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `ທຸກໆເດືອນ ວັນທີ ${dayOfMonth} ເວລາ ${time}`,
     everyHourAt: minute => `ທຸກໆຊົ່ວໂມງ ເວລາ :${minute}`,
-    actionsFor: title => `ການຈັດການສຳລັບ ${title}`
+    actionsFor: title => `ການຈັດການສຳລັບ ${title}`,
+    runOk: 'ຕົກລົງ',
+    runFailed: 'ລົ້ມເຫລວ'
   },
   sidebar: {
     groupAriaUngrouped: 'ຈັດກຸ່ມເຊສຊັນຕາມພື້ນທີ່ເຮັດວຽກ',

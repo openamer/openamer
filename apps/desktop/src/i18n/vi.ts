@@ -1938,7 +1938,9 @@ export const vi = defineLocale({
       failedLoad: 'Không tải được bản thiết kế',
       emptyTitle: 'Không có bản thiết kế nào',
       emptyDesc: 'Không có bản thiết kế tự động hóa nào trên backend này.'
-    }
+    },
+    runOk: 'Đồng ý',
+    runFailed: 'Thất bại'
   },
   artifacts: {
     search: 'Tìm kiếm tạo tác...',
