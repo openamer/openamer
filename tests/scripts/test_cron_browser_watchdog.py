@@ -15,6 +15,7 @@ without a browser, and without touching the user's profile.
 from __future__ import annotations
 
 import importlib.util
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -100,3 +101,51 @@ def test_missing_chrome_binary_is_not_planned_as_a_restart():
     assert wd.plan(
         chrome_path=None, alive=False, headless_ua=False, has_x_tab=False, cookie_count=451
     ) == []
+
+
+def test_fresh_start_waits_for_the_cookie_store_to_warm_up(monkeypatch):
+    """The first read after launch returns 0 before the store is loaded (2026-12-29).
+
+    ``settled_cookie_count`` keeps reading until the profile answers with its real
+    cookies, instead of reporting the warm-up zero as a wiped profile.
+    """
+    readings = iter([0, 0, 100])
+    monkeypatch.setattr(wd, "live_cookie_count", lambda: next(readings))
+    monkeypatch.setattr(wd.time, "sleep", lambda _seconds: None)
+    assert wd.settled_cookie_count() == 100
+
+
+def test_settled_cookie_count_reports_a_genuinely_empty_profile(monkeypatch):
+    monkeypatch.setattr(wd, "live_cookie_count", lambda: 0)
+    monkeypatch.setattr(wd.time, "sleep", lambda _seconds: None)
+    assert wd.settled_cookie_count(attempts=3) == 0
+
+
+def test_main_restarts_a_dead_browser_without_a_blind_restore(monkeypatch):
+    """2026-12-29: browser down -> restart -> healthy profile restored anyway.
+
+    ``main`` handed ``cookie_count=0`` to the plan for a browser that was simply
+    not running, so every restart also injected the stale cookie jar. The restart
+    path must re-read the count and restore only a profile that is still empty.
+    """
+    monkeypatch.setattr(wd, "cdp_info", lambda *a, **k: None)
+    monkeypatch.setattr(wd, "find_chrome", lambda: "chrome.exe")
+    monkeypatch.setattr(wd, "has_tab", lambda _needle: False)
+    monkeypatch.setattr(wd, "start_visible", lambda _chrome: True)
+    monkeypatch.setattr(wd, "settled_cookie_count", lambda *a, **k: 100)
+    monkeypatch.setattr(
+        wd, "restore_session", lambda: (_ for _ in ()).throw(AssertionError("blind restore"))
+    )
+    monkeypatch.setattr(sys, "argv", ["cron-browser-watchdog.py"])
+    assert wd.main() == 0
+
+
+def test_main_restores_a_profile_that_is_still_empty_after_the_restart(monkeypatch):
+    monkeypatch.setattr(wd, "cdp_info", lambda *a, **k: None)
+    monkeypatch.setattr(wd, "find_chrome", lambda: "chrome.exe")
+    monkeypatch.setattr(wd, "has_tab", lambda _needle: False)
+    monkeypatch.setattr(wd, "start_visible", lambda _chrome: True)
+    monkeypatch.setattr(wd, "settled_cookie_count", lambda *a, **k: 0)
+    monkeypatch.setattr(wd, "restore_session", lambda: 0)
+    monkeypatch.setattr(sys, "argv", ["cron-browser-watchdog.py"])
+    assert wd.main() == 0

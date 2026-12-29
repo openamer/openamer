@@ -201,6 +201,26 @@ def live_cookie_count() -> int:
             pass
 
 
+def settled_cookie_count(attempts: int = 6, delay: float = 2.5) -> int:
+    """Cookie count after a fresh browser start, waiting for the store to warm up.
+
+    A just-started profile answers CDP before its cookie database is loaded:
+    the first ``Storage.getCookies`` after launch returned 0 on 2026-12-29 while
+    the same profile held 100 cookies seconds later. Reading that zero as a
+    wiped profile made the watchdog inject the stale cookie jar on every
+    restart. A count that has not settled stays ``-1`` (unknown), which is a
+    skip — only a profile that is still empty after the warm-up is restored.
+    """
+    last = -1
+    for attempt in range(attempts):
+        last = live_cookie_count()
+        if last > 0:
+            return last
+        if attempt < attempts - 1:
+            time.sleep(delay)
+    return last
+
+
 def has_tab(needle: str) -> bool:
     try:
         tabs = json.loads(
@@ -294,7 +314,9 @@ def main() -> int:
     headless_ua = bool(info) and "HeadlessChrome" in info.get("User-Agent", "")
     chrome = find_chrome()
     x_tab = has_tab("x.com") if info and not headless_ua else False
-    cookies = live_cookie_count() if info and not headless_ua else 0
+    # No browser on the port means the cookie count is *unknown* (-1), not zero:
+    # passing 0 here made every restart also plan a session restore.
+    cookies = live_cookie_count() if info and not headless_ua else -1
 
     actions = plan(
         chrome_path=chrome,
@@ -327,6 +349,12 @@ def main() -> int:
             print("FEHLER: sichtbarer Chrome antwortet nach 30 s nicht")
             return 1
         print("[watchdog] profile Chrome restarted (visible)")
+        # Re-observe after the restart instead of trusting the pre-start snapshot:
+        # that one was taken with nothing listening, so it carries no cookie fact.
+        cookies = settled_cookie_count()
+        actions = [action for action in actions if action != "restore_session"]
+        if not has_tab("x.com") and should_restore(cookies):
+            actions.append("restore_session")
 
     if "restore_session" in actions:
         print(f"[watchdog] profile looks wiped ({cookies} cookies) — restoring session")
