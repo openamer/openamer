@@ -14,8 +14,7 @@ const OVERLAY_FRAME_CLASS =
 const OVERLAY_SHEET_CLASS =
   'absolute inset-2 border-[color-mix(in_srgb,var(--dt-composer-ring)_55%,transparent)] bg-[color-mix(in_srgb,var(--dt-card)_55%,transparent)]'
 
-const OVERLAY_LABEL_CLASS =
-  'relative text-[11px] font-medium uppercase tracking-wide text-foreground'
+const OVERLAY_LABEL_CLASS = 'relative text-[11px] font-medium uppercase tracking-wide text-foreground'
 
 /**
  * Full-bleed affordance shown while files or a session are dragged over the chat

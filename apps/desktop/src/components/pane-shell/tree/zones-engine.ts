@@ -51,7 +51,8 @@ interface Point {
   y: number
 }
 
-const areaOf = (zone: EngineZone) => Math.max(0, zone.rect.right - zone.rect.left) * Math.max(0, zone.rect.bottom - zone.rect.top)
+const areaOf = (zone: EngineZone) =>
+  Math.max(0, zone.rect.right - zone.rect.left) * Math.max(0, zone.rect.bottom - zone.rect.top)
 
 function indexZones(zoneList: EngineZone[]): Map<string, EngineZone> {
   return new Map(zoneList.map(zone => [zone.id, zone] as const))
@@ -167,9 +168,10 @@ function pickByPosition(
   const height = Math.max(overlap.bottom - overlap.top, 1)
   const bands = candidates.length
 
-  const raw = height > width
-    ? Math.floor(((pt.y - overlap.top) * bands) / height)
-    : Math.floor(((pt.x - overlap.left) * bands) / width)
+  const raw =
+    height > width
+      ? Math.floor(((pt.y - overlap.top) * bands) / height)
+      : Math.floor(((pt.x - overlap.left) * bands) / width)
 
   return [candidates[Math.min(Math.max(raw, 0), bands - 1)]]
 }
