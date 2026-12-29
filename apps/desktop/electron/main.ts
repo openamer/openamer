@@ -129,6 +129,7 @@ import {
   listOpenAmerProcessesViaPowerShell
 } from './kill-openamer-processes'
 import { createLinkTitleWindow, guardLinkTitleSession, readLinkTitleWindowTitle } from './link-title-window'
+import { appImageDownloadUrl, canSelfUpdateAppImage } from './linux-appimage-update'
 import { ensureMainWindow } from './main-window-lifecycle'
 import {
   oauthGuardMayHardFail,
@@ -1286,6 +1287,7 @@ function openExternalUrl(rawUrl) {
   // (not in an external browser).
   if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
     void openAmerBrowserWindow(parsed.toString())
+
     return true
   }
 
@@ -3181,6 +3183,113 @@ function shellQuote(value) {
 // (`openamer desktop --build-only`), then atomically swap the running .app bundle
 // with the freshly built one and relaunch. Degrades to "backend updated,
 // restart to load the new GUI" if the swap can't be performed.
+// Linux AppImage self-update: an AppImage never lives under release/linux-unpacked,
+// so the in-app rebuild cannot reach its GUI (guiSkew terminal state). $APPIMAGE
+// names the file itself - download the release AppImage of the freshly-updated
+// version, swap it in, relaunch.
+function downloadFileTo(url: string, dest: string, redirects = 0): Promise<void> {
+  return new Promise((resolve, reject) => {
+    if (redirects > 5) {
+      reject(new Error('too many redirects'))
+
+      return
+    }
+
+    const request = https.get(url, response => {
+      const status = response.statusCode || 0
+      const location = response.headers.location
+
+      if (status >= 300 && status < 400 && location) {
+        response.resume()
+        downloadFileTo(new URL(location, url).toString(), dest, redirects + 1).then(resolve, reject)
+
+        return
+      }
+
+      if (status !== 200) {
+        response.resume()
+        reject(new Error(`HTTP ${status} for ${url}`))
+
+        return
+      }
+
+      const out = fs.createWriteStream(dest)
+
+      response.pipe(out)
+      out.on('finish', () => out.close(() => resolve()))
+      out.on('error', reject)
+    })
+
+    request.on('error', reject)
+  })
+}
+
+async function tryLinuxAppImageSelfUpdate() {
+  const appImagePath = process.env.APPIMAGE
+
+  if (!canSelfUpdateAppImage({ platform: process.platform, appImagePath })) {
+    return null
+  }
+
+  const version = resolveOpenAmerVersion()
+  const url = appImageDownloadUrl(version)
+
+  if (!url) {
+    return null
+  }
+
+  const tempPath = `${appImagePath}.openamer-update-new`
+  emitUpdateProgress({ stage: 'restart', message: 'Downloading the updated desktop app...', percent: 80 })
+
+  try {
+    await downloadFileTo(url, tempPath)
+    const bytes = fs.statSync(tempPath).size
+
+    // A 404 page or a truncated transfer must never replace a working AppImage.
+    if (bytes < 50 * 1024 * 1024) {
+      throw new Error(`downloaded AppImage is too small (${bytes} bytes)`)
+    }
+
+    fs.chmodSync(tempPath, 0o755)
+    fs.renameSync(tempPath, appImagePath)
+  } catch (err) {
+    rememberLog(`[updates] AppImage self-update failed: ${err.message}`)
+
+    try {
+      fs.unlinkSync(tempPath)
+    } catch {
+      // nothing to clean up
+    }
+
+    return null
+  }
+
+  rememberLog(`[updates] AppImage replaced with ${version}: ${appImagePath}`)
+  emitUpdateProgress({ stage: 'restart', message: 'Restarting OpenAmer...', percent: 100 })
+
+  try {
+    const child = spawn(appImagePath, [], { detached: true, stdio: 'ignore' })
+
+    child.unref()
+  } catch (err) {
+    rememberLog(`[updates] AppImage relaunch failed: ${err.message}`)
+
+    return {
+      ok: true,
+      backendUpdated: true,
+      guiUpdated: true,
+      manualRestart: true,
+      message: 'Desktop app updated. Quit and reopen OpenAmer to load the new version.'
+    }
+  }
+
+  isQuittingForHandoff = true
+  setTimeout(() => app.quit(), UPDATE_HANDOFF_DWELL_MS)
+
+  return { ok: true, handedOff: true, guiUpdated: true }
+}
+
+
 async function applyUpdatesPosixInApp(opts: any) {
   const updateRoot = resolveUpdateRoot()
   const openamer = resolveOpenAmerCliBinary(updateRoot)
@@ -3371,6 +3480,12 @@ async function applyUpdatesPosixInApp(opts: any) {
     }
 
     if (outcome === 'guiSkew') {
+      const appImageSelfUpdate = await tryLinuxAppImageSelfUpdate()
+
+      if (appImageSelfUpdate) {
+        return appImageSelfUpdate
+      }
+
       emitUpdateProgress({
         stage: 'guiSkew',
         message:
@@ -5253,16 +5368,19 @@ async function ensureSearchEngine(): Promise<void> {
 // The in-app browser: one window of this app, start page = the local search
 // engine. Links open in the same window; Alt+Left/Right, F5 navigate.
 import { registerBrowserHost } from './browser-host'
+
 // The browser UI ships inside the repo (apps/browser/electron) so every
 // OpenAmer install has it; the legacy OPENAMER_HOME/openamer-browser copy
 // is only a fallback for older installs.
 function browserUiRoot(): string {
   for (const root of [ACTIVE_OPENAMER_ROOT, OPENAMER_HOME]) {
     const dir = path.join(root, 'apps', 'browser', 'electron')
+
     if (fileExists(path.join(dir, 'renderer', 'browser.html'))) {
       return dir
     }
   }
+
   return path.join(OPENAMER_HOME, 'openamer-browser')
 }
 
@@ -5296,6 +5414,7 @@ async function openAmerBrowserWindow(startUrl?: string): Promise<void> {
     amerBrowserWindow = null
   })
   registerBrowserHost()
+
   if (startUrl) {
     win.webContents.once('did-finish-load', () => {
       win.webContents.send('cmd', 'open-url', startUrl)
