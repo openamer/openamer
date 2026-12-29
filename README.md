@@ -33,10 +33,10 @@ those files at
 **[openamer.com/docs/reference/languages](https://openamer.com/docs/reference/languages)**
 (machine-readable: [`api/languages.json`](https://openamer.com/docs/api/languages.json)).
 `python scripts/build_language_index.py --check` fails when the page — or the
-numbers in this paragraph — drift from the data. Measured 2026-12-25: 185 of the
+numbers in this paragraph — drift from the data. Measured 2026-12-29: 185 of the
 187 CLI catalogs are at least 90% translated, 185 of 187 at least 50%. The two
 that are not are named instead of rounded away: `goranski` is declared and
-registered and its desktop catalog is 96% translated, but its CLI catalog still
+registered and its desktop catalog is 98.9% translated, but its CLI catalog still
 carries no translated keys, and `en` is the baseline those shares come from.
 
 ## Install and start
