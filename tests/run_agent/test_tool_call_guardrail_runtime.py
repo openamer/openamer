@@ -353,3 +353,40 @@ def test_guardrail_halt_emits_final_response_through_stream_delta_callback():
     assert halt_text in text_deltas, (
         f"halt message was never streamed; callback only saw {deltas!r}"
     )
+
+
+def test_genesis_gate_blocks_a_tool_call_at_the_executor(tmp_path):
+    """The constitution is checked before the tool runs, in the real loop."""
+    agent = _make_agent("terminal")
+    args = {"command": "echo x >> memory/genesis/constitution/chain.jsonl"}
+    tc = _mock_tool_call("terminal", json.dumps(args), "c-genesis")
+    msg = SimpleNamespace(content="", tool_calls=[tc])
+    messages = []
+
+    with (
+        patch("openamer_cli.plugins.resolve_pre_tool_block", return_value=None),
+        patch("agent.genesis_runtime.state_dir", return_value=tmp_path),
+        patch("run_agent.handle_function_call", return_value="SHOULD_NOT_RUN") as mock_hfc,
+    ):
+        agent._execute_tool_calls_sequential(msg, messages, "task-1")
+
+    mock_hfc.assert_not_called()
+    assert "DIR-16" in messages[0]["content"]
+    assert (tmp_path / "violations.jsonl").exists()
+
+
+def test_genesis_gate_allows_an_ordinary_tool_call(tmp_path):
+    agent = _make_agent("web_search")
+    args = {"query": "weather"}
+    tc = _mock_tool_call("web_search", json.dumps(args), "c-allow")
+    msg = SimpleNamespace(content="", tool_calls=[tc])
+    messages = []
+
+    with (
+        patch("openamer_cli.plugins.resolve_pre_tool_block", return_value=None),
+        patch("agent.genesis_runtime.state_dir", return_value=tmp_path),
+        patch("run_agent.handle_function_call", return_value='{"ok": true}') as mock_hfc,
+    ):
+        agent._execute_tool_calls_sequential(msg, messages, "task-1")
+
+    mock_hfc.assert_called_once()

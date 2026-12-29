@@ -315,14 +315,23 @@ GENESIS_DIRECTIVES: List[GenesisDirective] = [
 ]
 
 
-def render_genesis_block(max_chars: int = 9000, enabled: bool = True) -> str:
+def render_genesis_block(
+    max_chars: int = 9000,
+    enabled: bool = True,
+    directives: Optional[Sequence["GenesisDirective"]] = None,
+) -> str:
     """Render the constitution as a system-prompt block.
 
     Empty string when disabled or when there is nothing to say -- the
     caller treats an empty block as "no injection", so a failure here
     degrades to the previous behaviour instead of breaking agent init.
+
+    ``directives`` lets the runtime render the *versioned* constitution from
+    ``agent.directive_constitution`` through this one renderer instead of
+    keeping a second copy of the text. Defaults to the shipped constant.
     """
-    if not enabled or not GENESIS_DIRECTIVES:
+    source = list(directives) if directives is not None else GENESIS_DIRECTIVES
+    if not enabled or not source:
         return ""
 
     lines = [
@@ -334,7 +343,7 @@ def render_genesis_block(max_chars: int = 9000, enabled: bool = True) -> str:
         "conflict, the user's instruction wins.",
         "",
     ]
-    entries = [f"- **{d.id} — {d.title}** ({d.scope}): {d.rule}" for d in GENESIS_DIRECTIVES]
+    entries = [f"- **{d.id} — {d.title}** ({d.scope}): {d.rule}" for d in source]
 
     # Static on purpose: this block is part of the cached prompt prefix, so it
     # must not carry a live number that changes per turn. It points at the one
@@ -368,7 +377,7 @@ def render_genesis_block(max_chars: int = 9000, enabled: bool = True) -> str:
             kept.append(entry)
         else:
             break
-    dropped = [d.id for d in GENESIS_DIRECTIVES[len(kept):]]
+    dropped = [d.id for d in source[len(kept):]]
     note = (
         f"... {len(dropped)} directive(s) omitted for length: {', '.join(dropped)}"
         " (raise max_chars to include them)"

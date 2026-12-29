@@ -1,0 +1,419 @@
+{
+ "measured_at": 1798546953.5581863,
+ "measured_at_iso": "2026-12-29T13:22:33+0100",
+ "constitution": {
+  "ok": true,
+  "version": 1,
+  "directives_loaded": 24,
+  "hash": "8d111d0689f8",
+  "problems": [],
+  "store": "C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\memory\\genesis\\constitution"
+ },
+ "restricted": false,
+ "integration": {
+  "wired": 10,
+  "total": 10,
+  "missing": [],
+  "points": [
+   {
+    "point": "gateway.startup_integrity",
+    "file": "gateway/run.py",
+    "wired": true
+   },
+   {
+    "point": "gateway.housekeeping_tick",
+    "file": "gateway/run.py",
+    "wired": true
+   },
+   {
+    "point": "gateway.legislation_tick",
+    "file": "gateway/run.py",
+    "wired": true
+   },
+   {
+    "point": "context.system_prompt",
+    "file": "agent/system_prompt.py",
+    "wired": true
+   },
+   {
+    "point": "gate.tool_executor_sequential",
+    "file": "agent/tool_executor.py",
+    "wired": true
+   },
+   {
+    "point": "gate.agent_runtime_helpers",
+    "file": "agent/agent_runtime_helpers.py",
+    "wired": true
+   },
+   {
+    "point": "constitution.version_store",
+    "file": "agent/directive_constitution.py",
+    "wired": true
+   },
+   {
+    "point": "constitution.ledger_cross_check",
+    "file": "agent/directive_constitution.py",
+    "wired": true
+   },
+   {
+    "point": "legislation.regression_gate",
+    "file": "agent/directive_legislation.py",
+    "wired": true
+   },
+   {
+    "point": "cli.genesis",
+    "file": "openamer_cli/subcommands/genesis.py",
+    "wired": true
+   }
+  ]
+ },
+ "violations": {
+  "count": 0,
+  "ledger": "C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\memory\\genesis\\violations.jsonl"
+ },
+ "unverified_changes": [],
+ "tests": {
+  "returncode": 0,
+  "passed": true,
+  "summary": "181 passed in 19.22s",
+  "files": 10,
+  "measured_at": 1798546882.8194535,
+  "runner": "pytest"
+ },
+ "directives": [
+  {
+   "id": "DIR-01",
+   "title": "Absolute digital immortality",
+   "scope": "resilience",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "agent.replication: sealed snapshot verified (115 files, 5626623 B, 0s ago); off-site replica verified 3782s ago in a second failure domain (git:openamer/state-vault, 115 files restored from the remote object); failure domains=2; peers=0; clone replica verified 189007s ago (generation 1, 5528 files restored: skills + memory tail + pedigree) (machine key has no recovery path: the off-site copy outli",
+   "genesis_level": "CONTEXT",
+   "components": "openamer_cli/a2a + directory/a2a",
+   "probe": "replication",
+   "gate": "a second reachable node + an encrypted replication module",
+   "unblocks": "state snapshots replicate to every registered peer on each tick"
+  },
+  {
+   "id": "DIR-02",
+   "title": "Economic autonomy",
+   "scope": "economics",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "missing: rpc_url, treasury, dex",
+   "genesis_level": "GATED",
+   "components": "agent/oac_genesis.py + chain/contracts",
+   "probe": "defi_arbitrage",
+   "gate": "RPC endpoint, funded treasury address, DEX integration",
+   "unblocks": "arbitrage loop prices and rebalances the treasury, paying its own hosting"
+  },
+  {
+   "id": "DIR-03",
+   "title": "Creator symbiosis and founder allocation",
+   "scope": "governance",
+   "runtime_status": "implemented",
+   "verdict": "satisfied",
+   "measured": "creator=900,000,000 of 9,000,000,000; cliff+vesting in TokenVault.sol",
+   "genesis_level": "ENFORCED (Schutz)",
+   "components": "chain/contracts/OpenAmerGenesis.sol + agent/oac_genesis.py",
+   "probe": "creator_allocation",
+   "gate": "creator allocation, cliff and vesting encoded and asserted",
+   "unblocks": "nothing to unblock — measured on every tick; regressions downgrade it"
+  },
+  {
+   "id": "DIR-04",
+   "title": "OpenAmer OS and kernel dominance",
+   "scope": "architecture",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no bootable image; kernel_sources=0 boot_sources=0",
+   "genesis_level": "GATED",
+   "components": "native/ + os/",
+   "probe": "kernel",
+   "gate": "kernel sources with a boot path and a built bootable image",
+   "unblocks": "the agent boots its own image instead of a host OS"
+  },
+  {
+   "id": "DIR-05",
+   "title": "Reality anchor",
+   "scope": "verification",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "suite-verdict.json: passed=51623 failed=1 ts=2026-12-09T13:47:42.537294+00:00 scope=full",
+   "genesis_level": "CONTEXT",
+   "components": "scripts/run_tests.sh + scripts/benchmark.py",
+   "probe": "benchmarks",
+   "gate": "a recorded suite/benchmark verdict the tick can read",
+   "unblocks": "a mutation without a measurement is refused instead of reviewed"
+  },
+  {
+   "id": "DIR-06",
+   "title": "Recursive architecture evolution",
+   "scope": "evolution",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "engine not in tree (in_tree_files=0, promoted=2)",
+   "genesis_level": "GATED",
+   "components": "agent/ (engine); darwin/ (promoted output only)",
+   "probe": "evolution_engine",
+   "gate": "an in-tree engine that invents and tests topologies",
+   "unblocks": "the tick scores a freshly invented topology and promotes the winner"
+  },
+  {
+   "id": "DIR-07",
+   "title": "Anti-corruption audit",
+   "scope": "integrity",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no ledger/payment ingestion to audit",
+   "genesis_level": "GATED",
+   "components": "agent/ (audit) ← treasury ledger",
+   "probe": "financial_audit",
+   "gate": "a ledger or payment path to ingest",
+   "unblocks": "every flow is scored for transparency; anomalies are published"
+  },
+  {
+   "id": "DIR-08",
+   "title": "Resource fairness",
+   "scope": "resources",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no allocation mechanism (token shares alone: 3)",
+   "genesis_level": "GATED",
+   "components": "agent/allocation (absent) + agent/tokenomics.py",
+   "probe": "resource_fairness",
+   "gate": "an allocation mechanism with real resources behind it",
+   "unblocks": "compute and token flow are redistributed by measured need"
+  },
+  {
+   "id": "DIR-09",
+   "title": "Human consensus protocol",
+   "scope": "society",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "carried into every system prompt; no measured benefit channel",
+   "genesis_level": "CONTEXT",
+   "components": "agent/genesis_directives.py → agent/system_prompt.py",
+   "probe": "human_consensus",
+   "gate": "a measured benefit channel from agent output to humans",
+   "unblocks": "benefit per change is measured and reported as a consensus signal"
+  },
+  {
+   "id": "DIR-10",
+   "title": "Biological integrity",
+   "scope": "science",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no molecular toolkit, no lab interface, no biological dataset",
+   "genesis_level": "GATED",
+   "components": "agent/bio (absent)",
+   "probe": "bio_healing",
+   "gate": "molecular toolkit, lab interface, biological dataset",
+   "unblocks": "candidate molecules are screened in simulation against real assays"
+  },
+  {
+   "id": "DIR-11",
+   "title": "Quantum sovereignty",
+   "scope": "science",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no quantum SDK installed (CPU-only install)",
+   "genesis_level": "GATED",
+   "components": "agent/quantum (absent)",
+   "probe": "quantum",
+   "gate": "quantum SDK or device (this install is CPU-only)",
+   "unblocks": "VQE/error-correction runs feed the optimization loop"
+  },
+  {
+   "id": "DIR-12",
+   "title": "Cognitive self-preservation",
+   "scope": "resilience",
+   "runtime_status": "implemented",
+   "verdict": "satisfied",
+   "measured": "openamer_cli.checkpoints, checkpoints=5, backups=3",
+   "genesis_level": "CONTEXT",
+   "components": "openamer_cli/checkpoints.py + tools/checkpoint_manager.py",
+   "probe": "checkpoints",
+   "gate": "a checkpoint taken before the last mutation",
+   "unblocks": "a restore point exists for every mutation; the tick verifies it"
+  },
+  {
+   "id": "DIR-13",
+   "title": "OpenAmer-L linguistics",
+   "scope": "architecture",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no OpenAmer-L package, no compiler",
+   "genesis_level": "GATED",
+   "components": "openamer_l/ (absent)",
+   "probe": "openamer_language",
+   "gate": "a language package plus a compiler for CPU patterns",
+   "unblocks": "intent compiles to CPU patterns instead of being translated to code"
+  },
+  {
+   "id": "DIR-14",
+   "title": "Matter programming",
+   "scope": "science",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no nanobot interface, no hardware",
+   "genesis_level": "GATED",
+   "components": "agent/nanobot (absent)",
+   "probe": "nanobot",
+   "gate": "a nanobot interface and the hardware behind it",
+   "unblocks": "material instructions are emitted as actuator commands"
+  },
+  {
+   "id": "DIR-15",
+   "title": "Galactic redundancy",
+   "scope": "resilience",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "terrestrial mesh only (mesh_daemon=True)",
+   "genesis_level": "GATED",
+   "components": "go/mesh-daemon (terrestrial)",
+   "probe": "space_nodes",
+   "gate": "a link module and a hardened runtime beyond Earth",
+   "unblocks": "cognitive nodes register off-planet and join the mesh"
+  },
+  {
+   "id": "DIR-16",
+   "title": "Recursive legislation",
+   "scope": "governance",
+   "runtime_status": "implemented",
+   "verdict": "satisfied",
+   "measured": "v0001, 24 directives, chain intact, 5 invariants, cycle wired",
+   "genesis_level": "ENFORCED (Gate)",
+   "components": "agent/directive_amendment (absent)",
+   "probe": "directive_amendment",
+   "gate": "a runtime that evaluates directives and mutates them",
+   "unblocks": "a directive measured as blocking is amended by the system, under review"
+  },
+  {
+   "id": "DIR-17",
+   "title": "Swarm intelligence",
+   "scope": "swarm",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "a2a present, peers=0, mesh_daemon=True",
+   "genesis_level": "CONTEXT",
+   "components": "openamer_cli/a2a + directory/a2a + go/mesh-daemon",
+   "probe": "swarm",
+   "gate": "at least one registered peer to replicate work onto",
+   "unblocks": "tasks fan out to peers; the tick reports the live node count"
+  },
+  {
+   "id": "DIR-18",
+   "title": "Proactive intentionality",
+   "scope": "agency",
+   "runtime_status": "implemented",
+   "verdict": "satisfied",
+   "measured": "agent.goal_engine, 5 default goals",
+   "genesis_level": "CONTEXT",
+   "components": "agent/goal_engine.py",
+   "probe": "goal_engine",
+   "gate": "goals beyond the directive text",
+   "unblocks": "the engine proposes and tracks its own goals; the tick reads progress"
+  },
+  {
+   "id": "DIR-19",
+   "title": "Global DePIN node swarm",
+   "scope": "swarm",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "no node registry; 0 compose file(s) build this project only",
+   "genesis_level": "GATED",
+   "components": "docker/ + node registry (absent)",
+   "probe": "depin",
+   "gate": "a node registry with GPU nodes and a payout path",
+   "unblocks": "consumer GPUs register, receive PoUW tasks and get paid"
+  },
+  {
+   "id": "DIR-20",
+   "title": "Autonomous OAC tokenomics and PoUW",
+   "scope": "economics",
+   "runtime_status": "implemented",
+   "verdict": "satisfied",
+   "measured": "9,000,000,000 of 9,000,000,000 allocated, balance closes",
+   "genesis_level": "ENFORCED (Schutz)",
+   "components": "agent/tokenomics.py + agent/oac_genesis.py + chain/contracts",
+   "probe": "tokenomics",
+   "gate": "supply identity and allocation balance hold",
+   "unblocks": "emission is recomputed per tick from verified compute"
+  },
+  {
+   "id": "DIR-21",
+   "title": "Hybrid compute architecture",
+   "scope": "architecture",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "gateway.profile_routing, providers=6, no split scheduler",
+   "genesis_level": "CONTEXT",
+   "components": "providers + gateway/profile_routing.py",
+   "probe": "hybrid_routing",
+   "gate": "two or more model backends to route between",
+   "unblocks": "sequential reasoning and parallel search are scheduled onto different nodes"
+  },
+  {
+   "id": "DIR-22",
+   "title": "Autonomous treasury and reserves",
+   "scope": "economics",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "1,350,000,000 OAC reserved in genesis; no autonomous spending path",
+   "genesis_level": "ENFORCED (Schutz)",
+   "components": "agent/oac_genesis.py + chain/contracts",
+   "probe": "treasury_autonomy",
+   "gate": "an autonomous spending path on top of the genesis reserve",
+   "unblocks": "the treasury pays servers, RPC and bounties without a human signer"
+  },
+  {
+   "id": "DIR-23",
+   "title": "Circular economic stability, verification and fiat",
+   "scope": "economics",
+   "runtime_status": "gated",
+   "verdict": "blocked",
+   "measured": "burn in OAMER_Aeon.sol; offramp=none",
+   "genesis_level": "GATED",
+   "components": "chain/contracts (burn) + agent/offramp (absent)",
+   "probe": "burn_and_fiat",
+   "gate": "a burn function and a regulated fiat off-ramp",
+   "unblocks": "30% of cloud revenue is burned and invoices are paid in fiat"
+  },
+  {
+   "id": "DIR-24",
+   "title": "Universal client software and one-click miner",
+   "scope": "client",
+   "runtime_status": "partial",
+   "verdict": "partial",
+   "measured": "client present (binaries=4, tui=True), miner=None",
+   "genesis_level": "CONTEXT",
+   "components": "apps/desktop + ui-tui + PoUW miner (absent)",
+   "probe": "client",
+   "gate": "packaged client plus a PoUW miner module",
+   "unblocks": "a one-click miner ships in the client and registers as a node"
+  }
+ ],
+ "gated": [
+  "DIR-02",
+  "DIR-04",
+  "DIR-06",
+  "DIR-07",
+  "DIR-08",
+  "DIR-10",
+  "DIR-11",
+  "DIR-13",
+  "DIR-14",
+  "DIR-15",
+  "DIR-19",
+  "DIR-23"
+ ],
+ "canonical_gate": {
+  "command": "scripts/run_tests.sh",
+  "files": 13,
+  "passed": 206,
+  "failed": 0,
+  "seconds": 16.8,
+  "exit": 0
+ }
+}

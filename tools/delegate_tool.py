@@ -734,6 +734,20 @@ def _build_child_system_prompt(
             f"NOTE: You are at depth {child_depth}. The delegation tree "
             f"is capped at max_spawn_depth={max_spawn_depth}. {child_note}"
         )
+
+    # The constitution travels with the delegation. A child used to start with
+    # a task and no Genesis context at all -- the one place a subagent could
+    # be spawned outside the rules. The block comes from the same runtime call
+    # the parent's prompt uses, so an amendment or a restricted-mode banner
+    # reaches children too.
+    try:
+        from agent import genesis_runtime as _genesis
+
+        _genesis_block = _genesis.context_block(enabled=True)
+        if _genesis_block:
+            parts.append("\n" + _genesis_block)
+    except Exception:
+        pass
     return "\n".join(parts)
 
 

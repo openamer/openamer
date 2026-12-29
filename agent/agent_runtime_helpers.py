@@ -2503,6 +2503,13 @@ def invoke_tool(agent, function_name: str, function_args: dict, effective_task_i
             )
         except Exception:
             block_message = None
+        if block_message is None:
+            try:
+                from agent.genesis_runtime import gate_tool_call
+
+                block_message = gate_tool_call(function_name, function_args)
+            except Exception:
+                pass
     if block_message is not None:
         result = json.dumps({"error": block_message}, ensure_ascii=False)
         try:

@@ -42,10 +42,12 @@ violations by name; a caller that ignores them still cannot write a file.
 
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import json
 import os
 import time
+import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
@@ -144,6 +146,70 @@ class ChangeResult:
 
     def why(self) -> str:
         return "; ".join(self.problems) if self.problems else "accepted"
+
+
+@dataclass(frozen=True)
+class GateAttestation:
+    """Proof that a regression run passed before this candidate was written.
+
+    ``apply_change`` refuses every REPAIR/RETIRE without one. The attestation is
+    not a signature -- it is an in-process contract that is also recorded in the
+    version file, so a caller that fabricates one leaves that fabrication in the
+    audit ledger instead of hiding it.
+    """
+
+    tests_passed: bool
+    witness: str
+    issued_at: float
+    allow_protected: bool = False
+
+
+#: How long a second writer waits for the store lock before giving up.
+LOCK_TIMEOUT_S = 30.0
+
+
+@contextlib.contextmanager
+def _store_lock(directory: Path, timeout: Optional[float] = None):
+    """Exclusive lock over the version store (one writer, no lost versions).
+
+    Two gate writers racing used to read the same parent and both write the
+    same version number: one amendment vanished without a trace. The lock is a
+    plain O_EXCL file next to the versions, with a stale-holder cutoff so a
+    killed process cannot wedge the store forever.
+    """
+    timeout = LOCK_TIMEOUT_S if timeout is None else timeout
+    directory.mkdir(parents=True, exist_ok=True)
+    lock = directory / ".store.lock"
+    deadline = time.time() + timeout
+    fd = None
+    while True:
+        try:
+            fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - lock.stat().st_mtime > 120:
+                    lock.unlink()
+                    continue
+            except OSError:
+                pass
+            if time.time() > deadline:
+                raise TimeoutError(f"constitution store lock is busy: {lock}")
+            time.sleep(0.05)
+    try:
+        if fd is not None:
+            os.write(fd, f"{os.getpid()} {time.time()}".encode("ascii"))
+        yield
+    finally:
+        if fd is not None:
+            try:
+                os.close(fd)
+            except OSError:
+                pass
+        try:
+            lock.unlink()
+        except OSError:
+            pass
 
 
 def genesis_directives() -> List[DirectiveText]:
@@ -281,7 +347,7 @@ def current_version(directory: Optional[Path] = None) -> int:
 
 
 def _write_atomic(path: Path, payload: dict) -> None:
-    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp = path.parent / f".{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(payload, fh, indent=1, ensure_ascii=False, sort_keys=True)
         fh.write("\n")
@@ -317,6 +383,7 @@ def _new_record(
     reason: str,
     parent_hash: Optional[str],
     proposal_id: Optional[str],
+    gate: Optional[GateAttestation] = None,
 ) -> dict:
     return {
         "version": version,
@@ -327,12 +394,25 @@ def _new_record(
         "proposal_id": proposal_id,
         "reason": reason,
         "directives": canonical_payload(directives),
+        "gate": (
+            {
+                "tests_passed": bool(gate.tests_passed),
+                "witness": gate.witness,
+                "issued_at": gate.issued_at,
+            }
+            if gate is not None else None
+        ),
     }
 
 
 def ensure_genesis(directory: Optional[Path] = None) -> int:
     """Create version 1 from the shipped text if the store is empty."""
     directory = directory or constitution_dir()
+    with _store_lock(directory):
+        return _ensure_genesis_locked(directory)
+
+
+def _ensure_genesis_locked(directory: Path) -> int:
     if versions(directory):
         return current_version(directory)
     record = _new_record(
@@ -351,35 +431,109 @@ def apply_change(
     reason: str,
     proposal_id: Optional[str] = None,
     directory: Optional[Path] = None,
+    gate: Optional[GateAttestation] = None,
 ) -> ChangeResult:
     """Validate, then write exactly one new version. Never rewrites history.
 
-    The invariant check runs *before* anything touches disk, so a rejected
-    candidate cannot leave a partial version behind.
+    Every automatic amendment (REPAIR / RETIRE) needs a ``GateAttestation``
+    from a passing regression run -- there is no second entry point and no
+    flag that turns the requirement off, so a direct call to this function is
+    held to the same rule as the legislation loop (DIR-16).
+
+    The whole read-check-write-verify sequence runs under the store lock and
+    the chain is verified *after* the write: a write that breaks the chain is
+    undone instead of being left on disk.
     """
     if action not in ACTIONS:
         return ChangeResult(False, problems=[f"unknown action {action!r}"])
     directory = directory or constitution_dir()
-    ensure_genesis(directory)
+    try:
+        with _store_lock(directory):
+            return _apply_change_locked(action, directives, reason, proposal_id, directory, gate)
+    except TimeoutError as exc:
+        return ChangeResult(False, problems=[str(exc)])
+
+
+def _apply_change_locked(
+    action: str,
+    directives: Sequence[DirectiveText],
+    reason: str,
+    proposal_id: Optional[str],
+    directory: Path,
+    gate: Optional[GateAttestation],
+) -> ChangeResult:
+    seeded = bool(versions(directory))
+    _ensure_genesis_locked(directory)
+    existing = versions(directory)
+    parent = existing[-1]
+
+    if action == GENESIS and seeded:
+        return ChangeResult(
+            False, int(parent["version"]), parent["hash"],
+            ["GENESIS is the seed action only; the store already has versions"],
+        )
+    if action != GENESIS and not (reason or "").strip():
+        return ChangeResult(False, problems=["a change needs a reason (audit record)"])
+
+    if action in (REPAIR, RETIRE):
+        if gate is None or not gate.tests_passed:
+            return ChangeResult(
+                False,
+                problems=[
+                    "DIR-16 gate: no regression attestation -- an automatic amendment "
+                    "is refused until the directive tests have passed"
+                ],
+            )
 
     problems = check_invariants(directives)
     if problems:
         return ChangeResult(False, problems=problems)
 
-    existing = versions(directory)
-    parent = existing[-1]
-    if canonical_hash(directives) == parent["hash"]:
+    parent_text = {d.id: d.rule for d in _directives_from(parent)}
+    touched = [d.id for d in directives if d.id in PROTECTED_IDS and parent_text.get(d.id) != d.rule]
+    if touched and not (gate is not None and gate.allow_protected) and action != ROLLBACK:
+        return ChangeResult(
+            False,
+            problems=[
+                f"protected directive(s) {touched} may not be rewritten: only the "
+                "shipped text (REPAIR) or a recorded ROLLBACK may restore them"
+            ],
+        )
+
+    candidate_hash = canonical_hash(directives)
+    if candidate_hash == parent["hash"]:
         return ChangeResult(
             False, int(parent["version"]), parent["hash"],
-            ["candidate is identical to the current version — no version written"],
+            ["candidate is identical to the current version -- no version written"],
         )
 
     record = _new_record(
         int(parent["version"]) + 1, directives, action, reason,
-        parent["hash"], proposal_id,
+        parent["hash"], proposal_id, gate,
     )
-    _write_atomic(_version_path(directory, record["version"]), record)
+    path = _version_path(directory, record["version"])
+    chain_path = directory / "chain.jsonl"
+    before_size = chain_path.stat().st_size if chain_path.exists() else 0
+
+    _write_atomic(path, record)
     _append_chain(directory, record)
+
+    after = verify_chain(directory)
+    if after:
+        # Undo the write: a version whose chain does not verify must not stay.
+        try:
+            path.unlink()
+        except OSError:
+            pass
+        try:
+            with open(chain_path, "r+b") as fh:
+                fh.truncate(before_size)
+        except OSError:
+            pass
+        return ChangeResult(
+            False, int(parent["version"]), parent["hash"],
+            [f"chain verification failed after write, rolled back: {after[0]}"],
+        )
     return ChangeResult(True, record["version"], record["hash"], [])
 
 
@@ -432,6 +586,52 @@ def verify_chain(directory: Optional[Path] = None) -> List[str]:
                 f"!= previous {str(previous_hash)[:12]}"
             )
         previous_hash = record.get("hash")
+    problems.extend(_verify_ledger(directory))
+    return problems
+
+
+def _verify_ledger(directory: Path) -> List[str]:
+    """Cross-check chain.jsonl against the version files.
+
+    ``verify_chain`` used to read only v*.json, so the ledger could lose rows
+    (or gain forged ones) with nothing noticing. The two artifacts are one
+    chain and are now compared row by row.
+    """
+    records = versions(directory)
+    path = directory / "chain.jsonl"
+    if not records:
+        return []
+    if not path.exists():
+        return [f"chain.jsonl is missing while {len(records)} version(s) exist"]
+    problems: List[str] = []
+    rows: List[dict] = []
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            problems.append(f"chain.jsonl line {number} is not valid JSON")
+    if problems:
+        return problems
+    for record in records:
+        version = int(record["version"])
+        match = [r for r in rows if int(r.get("version", -1)) == version]
+        if not match:
+            problems.append(f"chain.jsonl has no row for v{version:04d}")
+            continue
+        row = match[-1]
+        for field in ("hash", "parent_hash", "action", "reason"):
+            if row.get(field) != record.get(field):
+                problems.append(
+                    f"chain.jsonl v{version:04d}: {field} differs from the version file"
+                )
+    known = {int(r["version"]) for r in records}
+    for row in rows:
+        if int(row.get("version", -1)) not in known:
+            problems.append(
+                f"chain.jsonl has a row for v{row.get('version')} with no version file"
+            )
     return problems
 
 

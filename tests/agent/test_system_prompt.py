@@ -170,9 +170,12 @@ def test_coding_prompt_preserves_legacy_workspace_order(monkeypatch):
     # their exact byte layout -- the cache prefix is built on them.  It is
     # rendered from the tracked constitution, so the test pins its
     # position, not its content (the content has its own test module).
-    from agent.genesis_directives import render_genesis_block
+    from agent.genesis_runtime import context_block
 
-    genesis_block = render_genesis_block()
+    # Rendered from the VERSIONED constitution (runtime -> constitution store),
+    # which is what system_prompt now injects; the static renderer is only the
+    # fallback when the runtime cannot be imported.
+    genesis_block = context_block()
 
     expected = "\n\n".join((
         "IDENTITY",

@@ -1109,3 +1109,388 @@ def render(rows: List[dict], *, age_s: Optional[float] = None) -> str:
     if age_s is not None:
         tail += f" · last tick {int(age_s)}s ago"
     return "\n".join(lines) + tail
+
+
+# --------------------------------------------------------------------------- #
+# The live constitution: one source, verified, rendered, enforced
+# --------------------------------------------------------------------------- #
+# Until here the runtime MEASURED the directives. This section is what the rest
+# of the system calls: the versioned constitution as the single source for the
+# prompt block, an integrity verdict for startup and restricted mode, and the
+# pre-execution gate for critical tool calls. Nothing below keeps a second copy
+# of the 24 rules -- it reads ``directive_constitution``.
+
+#: Tools that change state. In restricted mode (constitution not verifiable)
+#: these are refused; read-only tools still work so the agent can investigate.
+MUTATING_TOOLS = frozenset({
+    "write_file", "patch", "terminal", "execute_code", "skill_manage",
+    "cronjob", "delegate_task", "kanban_create", "kanban_complete",
+    "kanban_comment", "memory", "process", "computer_use", "browser_click",
+    "browser_type", "browser_navigate",
+})
+
+#: Files that carry the load-bearing numbers of the protected directives.
+PROTECTED_FILES = (
+    "genesis_directives.py", "directive_constitution.py", "directive_legislation.py",
+    "oac_genesis.py",
+)
+
+_SNAPSHOT: Dict[str, object] = {"fingerprint": None, "value": None}
+
+
+def _store_fingerprint(directory: Path) -> str:
+    try:
+        entries = sorted(directory.iterdir(), key=lambda item: item.name)
+    except OSError:
+        return "absent"
+    parts: List[str] = []
+    for entry in entries:
+        if entry.name == ".store.lock":
+            continue
+        try:
+            stat = entry.stat()
+        except OSError:
+            continue
+        parts.append(f"{entry.name}:{stat.st_mtime_ns}:{stat.st_size}")
+    return "|".join(parts) or "empty"
+
+
+def constitution_snapshot(force: bool = False) -> dict:
+    """The active constitution and its integrity, read from the version store.
+
+    Cached by the store fingerprint (names, sizes, mtimes): a prompt build costs
+    one directory listing, while any write to the store -- an amendment, a
+    rollback, a tampering -- changes the fingerprint and forces a fresh verify.
+    An unreadable or broken store is a *result*, not an exception: the caller
+    gets ``ok=False`` and the problems, which is what puts the system into
+    restricted mode instead of silently rendering something unverified.
+    """
+    from agent import directive_constitution as const
+
+    directory = const.constitution_dir()
+    fingerprint = _store_fingerprint(directory)
+    cached = _SNAPSHOT.get("value")
+    if not force and cached is not None and _SNAPSHOT.get("fingerprint") == fingerprint:
+        return cached  # type: ignore[return-value]
+
+    problems: List[str] = []
+    version = 0
+    directives: List[object] = []
+    try:
+        if not const.versions(directory):
+            # A store that was never seeded is not a broken one: seed it from
+            # the tracked text so there is something with a hash to verify from
+            # the very first call on a fresh install.
+            const.ensure_genesis(directory)
+        version = const.current_version(directory)
+        directives = list(const.load_current(directory))
+        problems = list(const.verify_chain(directory))
+    except Exception as exc:  # noqa: BLE001 - unverifiable is a verdict
+        problems = [f"unreadable: {type(exc).__name__}: {exc}"]
+    if directives and len(directives) != 24:
+        problems.append(f"constitution holds {len(directives)} directives, not 24")
+    if not directives:
+        problems.append("constitution is empty")
+
+    snapshot = {
+        "ok": not problems,
+        "version": version,
+        "count": len(directives),
+        "hash": const.canonical_hash(directives)[:12] if directives else "",
+        "problems": problems,
+        "directives": directives,
+        "store": str(directory),
+    }
+    _SNAPSHOT["fingerprint"] = fingerprint
+    _SNAPSHOT["value"] = snapshot
+    return snapshot
+
+
+def _restricted_block(snapshot: dict) -> str:
+    problem = snapshot["problems"][0] if snapshot.get("problems") else "unverifiable"
+    return (
+        "## Genesis Directives -- RESTRICTED MODE\n\n"
+        f"The constitution failed its integrity check: {problem}\n\n"
+        "This instance is in restricted mode. Mutating tool calls (file writes, "
+        "shell, code execution, skills, cron, delegation) are refused until the "
+        "store verifies; read-only inspection still works. Do not claim a "
+        "directive is enforced while this banner is shown.\n\n"
+        "Repair path (operator): `openamer genesis --repair` -- re-seeds the "
+        "version store from the tracked text and reports what was lost.\n\n"
+        f"Store: {snapshot.get('store')}\n"
+    )
+
+
+def context_block(enabled: bool = True, max_chars: int = 9000) -> str:
+    """The Genesis block for the system prompt, rendered from the live store.
+
+    The text the model reads is the versioned constitution -- the same artifact
+    DIR-16 amends and verifies -- not the shipped constant. An amendment
+    therefore reaches every new turn, and an unverifiable store turns the block
+    into the restricted-mode banner instead of a confident list of rules.
+    """
+    if not enabled:
+        return ""
+    snapshot = constitution_snapshot()
+    if not snapshot["ok"]:
+        return _restricted_block(snapshot)
+    from agent.genesis_directives import render_genesis_block
+
+    block = render_genesis_block(
+        max_chars=max_chars, enabled=True, directives=snapshot["directives"]
+    )
+    if not block:
+        return _restricted_block(snapshot)
+    header = (
+        f"Constitution: v{snapshot['version']:04d} | {snapshot['count']} directives | "
+        f"content hash {snapshot['hash']} | chain verified"
+    )
+    return block.replace("## Genesis Directives", "## Genesis Directives\n\n" + header, 1)
+
+
+def restricted_mode() -> bool:
+    return not constitution_snapshot()["ok"]
+
+
+# --------------------------------------------------------------------------- #
+# the pre-execution gate
+# --------------------------------------------------------------------------- #
+def violations_path() -> Path:
+    return state_dir() / "violations.jsonl"
+
+
+def log_violation(tool: str, rule: str, reason: str, arguments: object = None) -> None:
+    """Append one refusal to the audit ledger. Never raises."""
+    try:
+        row = {
+            "ts": time.time(),
+            "tool": tool,
+            "rule": rule,
+            "reason": reason[:600],
+            "args_digest": _digest(arguments),
+            "pid": os.getpid(),
+        }
+        path = violations_path()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "a", encoding="utf-8", newline="\n") as handle:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except Exception:  # noqa: BLE001 - an audit write must never break a call
+        logger.debug("genesis violation log failed", exc_info=True)
+
+
+def _digest(arguments: object) -> str:
+    import hashlib
+
+    try:
+        blob = json.dumps(arguments, sort_keys=True, default=str, ensure_ascii=False)
+    except Exception:  # noqa: BLE001
+        blob = repr(arguments)
+    return hashlib.sha256(blob.encode("utf-8", "replace")).hexdigest()[:16]
+
+
+def _argument_blob(arguments: object) -> str:
+    try:
+        return json.dumps(arguments, sort_keys=True, default=str, ensure_ascii=False)
+    except Exception:  # noqa: BLE001
+        return repr(arguments)
+
+
+def decide_tool_call(tool: str, arguments: object = None, *, _check_restricted: bool = True) -> dict:
+    """Would the constitution allow this tool call? ``allow`` or ``deny``.
+
+    Three rules, each one a real runtime effect rather than a label:
+
+    * restricted mode -- while the store does not verify, a mutating tool is
+      refused (fail closed, recoverable through the CLI);
+    * DIR-16 -- a tool call that writes into the constitution store or its
+      ledger would bypass the hash chain, the invariants and the test gate;
+      amendments go through ``apply_change``, never through a file write;
+    * DIR-03 / DIR-20 / DIR-22 -- a write to a genesis-critical file that drops
+      a protected number (creator allocation, OAC cap and split, treasury) is
+      refused before it lands.
+    """
+    blob = _argument_blob(arguments)
+    lowered = blob.lower()
+
+    if _check_restricted and tool in MUTATING_TOOLS and restricted_mode():
+        return {
+            "decision": "deny",
+            "rule": "restricted-mode",
+            "reason": (
+                "genesis restricted mode: the constitution does not verify "
+                f"({constitution_snapshot()['problems'][:1]}); mutating tool calls are "
+                "refused until `openamer genesis --repair` restores the store"
+            ),
+        }
+
+    # JSON escaping doubles the separators, so normalise before matching: a
+    # Windows path and a POSIX path must hit the same rule.
+    normalized = lowered.replace("\\\\", "/").replace("\\", "/").replace("//", "/")
+    store_markers = ("genesis/constitution", "chain.jsonl")
+    if any(marker in normalized for marker in store_markers) and tool in MUTATING_TOOLS:
+        return {
+            "decision": "deny",
+            "rule": "DIR-16",
+            "reason": (
+                "DIR-16: the constitution store is written only by "
+                "directive_constitution.apply_change (hash chain, invariants, test "
+                "gate, rollback). A direct file write is a bypass; use "
+                "`openamer directive amend`."
+            ),
+        }
+
+    if tool in ("write_file", "patch"):
+        target = ""
+        if isinstance(arguments, dict):
+            target = str(arguments.get("path") or arguments.get("file_path") or "")
+        if target and any(target.replace("\\", "/").endswith(name) for name in PROTECTED_FILES):
+            dropped = _protected_numbers_dropped(target, arguments)
+            if dropped:
+                return {
+                    "decision": "deny",
+                    "rule": "DIR-03/20/22",
+                    "reason": (
+                        "protected directive numbers may not be dropped from "
+                        f"{os.path.basename(target)}: {dropped}"
+                    ),
+                }
+
+    return {"decision": "allow", "rule": "", "reason": ""}
+
+
+def _protected_facts() -> Dict[str, tuple]:
+    try:
+        from agent.directive_constitution import PROTECTED_FACTS
+
+        return PROTECTED_FACTS
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _protected_numbers_dropped(target: str, arguments: object) -> List[str]:
+    """Protected numbers present today that this write would remove.
+
+    Only files under :data:`PROTECTED_FILES` are read, and only numbers the
+    file already carries count -- so writing a report that *mentions* the OAC
+    cap is never refused, while a rewrite that loses it is.
+    """
+    if not isinstance(arguments, dict):
+        return []
+    needles = [n for group in _protected_facts().values() for n in group]
+    try:
+        from pathlib import Path as _Path
+
+        current = _Path(target).read_text(encoding="utf-8", errors="replace")
+    except Exception:  # noqa: BLE001 - a new file has nothing to lose
+        return []
+    present = [n for n in needles if n in current]
+    if not present:
+        return []
+    if "content" in arguments:
+        candidate = str(arguments.get("content") or "")
+        return [n for n in present if n not in candidate]
+    old_text = str(arguments.get("old_string") or "")
+    new_text = str(arguments.get("new_string") or "")
+    return [n for n in present if n in old_text and n not in new_text]
+
+
+def gate_tool_call(tool: str, arguments: object = None) -> Optional[str]:
+    """The hook the executor calls. Returns a block message or ``None``."""
+    try:
+        verdict = decide_tool_call(tool, arguments)
+    except Exception as exc:  # noqa: BLE001 - a broken gate must not open silently
+        log_violation(tool, "gate-error", f"{type(exc).__name__}: {exc}", arguments)
+        return f"genesis gate unavailable ({type(exc).__name__}); call refused"
+    if verdict["decision"] == "allow":
+        return None
+    log_violation(tool, verdict["rule"], verdict["reason"], arguments)
+    return verdict["reason"]
+
+
+# --------------------------------------------------------------------------- #
+# startup integrity
+# --------------------------------------------------------------------------- #
+_STARTUP: Dict[str, object] = {"done": False, "result": None}
+
+
+def startup_check(force: bool = False) -> dict:
+    """Verify the constitution once per process and record the verdict.
+
+    Called from the gateway startup and from the first prompt build of a
+    process, so every cold start, restart and recovered process leaves a line
+    in ``events.jsonl``. Cached after the first call; ``force`` re-runs it.
+    """
+    if _STARTUP["done"] and not force:
+        return _STARTUP["result"]  # type: ignore[return-value]
+    snapshot = constitution_snapshot(force=True)
+    result = {
+        "ok": snapshot["ok"],
+        "version": snapshot["version"],
+        "count": snapshot["count"],
+        "hash": snapshot["hash"],
+        "problems": snapshot["problems"],
+        "restricted": not snapshot["ok"],
+    }
+    try:
+        path = events_path()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "a", encoding="utf-8", newline="\n") as handle:
+            handle.write(json.dumps(
+                {"ts": time.time(), "kind": "startup_integrity", **result},
+                ensure_ascii=False,
+            ) + "\n")
+    except Exception:  # noqa: BLE001
+        logger.debug("genesis startup event not written", exc_info=True)
+    _STARTUP["done"] = True
+    _STARTUP["result"] = result
+    return result
+
+
+def violations_count() -> int:
+    try:
+        with open(violations_path(), encoding="utf-8") as handle:
+            return sum(1 for line in handle if line.strip())
+    except OSError:
+        return 0
+
+
+def repair_store(reason: str = "operator repair: quarantine broken store, re-seed from the tracked text") -> dict:
+    """Recover from an unverifiable constitution store.
+
+    The broken store is moved aside, never deleted -- it is the evidence of what
+    happened -- and a fresh v0001 is seeded from ``agent/genesis_directives.py``.
+    This is the operator path out of restricted mode; it is deliberately a CLI
+    action and not something an agent tool call can trigger.
+    """
+    from agent import directive_constitution as const
+
+    directory = const.constitution_dir()
+    problems = list(const.verify_chain(directory)) if directory.exists() else ["store missing"]
+    if not problems:
+        return {"ok": True, "action": "none", "version": const.current_version(directory),
+                "problems": []}
+
+    stamp = time.strftime("%Y%m%d-%H%M%S")
+    quarantine = directory.parent / f"constitution.broken-{stamp}"
+    moved = False
+    if directory.exists():
+        import shutil
+
+        shutil.move(str(directory), str(quarantine))
+        moved = True
+    version = const.ensure_genesis(directory)
+    _SNAPSHOT["fingerprint"] = None
+    _SNAPSHOT["value"] = None
+    try:
+        path = events_path()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "a", encoding="utf-8", newline="\n") as handle:
+            handle.write(json.dumps({
+                "ts": time.time(), "kind": "repair", "reason": reason,
+                "quarantined": str(quarantine) if moved else None,
+                "problems": problems, "version": version,
+            }, ensure_ascii=False) + "\n")
+    except Exception:  # noqa: BLE001
+        pass
+    return {"ok": True, "action": "reseeded", "version": version, "problems": problems,
+            "quarantined": str(quarantine) if moved else None}

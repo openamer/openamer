@@ -475,16 +475,17 @@ def run_cycle(
     runtime_state: Optional[dict] = None,
     directory: Optional[Path] = None,
     auto_apply: bool = True,
-    verify_tests: bool = False,
+    verify_tests: bool = True,
     repo_root: Optional[str] = None,
     runner: Optional[Runner] = None,
     proposals_in: Optional[Sequence[Proposal]] = None,
 ) -> CycleReport:
     """detect → propose → gate → apply → verify → roll back if the chain broke.
 
-    ``verify_tests=True`` runs the directive test files as an independent
-    regression gate before the first write. It is off by default because it
-    costs ~10 s; the invariant and render checks always run.
+    The regression gate is ON by default: the directive test files run before
+    the first write and their pass produces the ``GateAttestation`` that
+    ``apply_change`` requires. Without it no REPAIR/RETIRE can be written --
+    not from this loop and not from a direct call (DIR-16).
     """
     from agent import directive_engine
 
@@ -510,11 +511,13 @@ def run_cycle(
         return report
 
     regression: Optional[Tuple[int, str]] = None
+    gate: Optional[const.GateAttestation] = None
     if verify_tests and any(p.applyable for p in proposals):
         root = repo_root or str(Path(__file__).resolve().parents[1])
         run = runner or _pytest_runner([
             "tests/agent/test_directive_constitution.py",
             "tests/agent/test_directive_legislation.py",
+            "tests/agent/test_genesis_dir16_security.py",
         ])
         regression = run(root)
         if regression[0] != 0:
@@ -525,6 +528,9 @@ def run_cycle(
             })
             report.version_after = const.current_version(directory)
             return report
+        gate = const.GateAttestation(
+            True, "regression gate rc=0: directive tests passed before write", time.time()
+        )
 
     for proposal in proposals:
         if not proposal.applyable:
@@ -551,7 +557,7 @@ def run_cycle(
         outcome = const.apply_change(
             proposal.action, candidate,
             f"{proposal.kind}: {proposal.rationale}",
-            proposal.proposal_id, directory,
+            proposal.proposal_id, directory, gate,
         )
         if outcome.ok:
             report.applied.append({
@@ -642,6 +648,7 @@ def legislation_tick_if_due(
     except OSError:
         pass
 
+    kwargs.setdefault("verify_tests", True)
     report = run_cycle(directory=directory, **kwargs)
     try:
         marker.parent.mkdir(parents=True, exist_ok=True)

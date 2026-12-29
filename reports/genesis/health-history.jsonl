@@ -1,0 +1,4 @@
+{"measured_at": 1798546761.1535525, "ok": true, "restricted": false, "directives_loaded": 24, "wired": 10, "points": 10, "violations": 0, "unverified_changes": 0, "tests_passed": null}
+{"measured_at": 1798546783.969246, "ok": true, "restricted": false, "directives_loaded": 24, "wired": 10, "points": 10, "violations": 0, "unverified_changes": 0, "tests_passed": true}
+{"measured_at": 1798546882.8381455, "ok": true, "restricted": false, "directives_loaded": 24, "wired": 10, "points": 10, "violations": 0, "unverified_changes": 0, "tests_passed": true}
+{"measured_at": 1798548744.7018502, "ok": true, "restricted": false, "directives_loaded": 24, "wired": 10, "points": 10, "violations": 1, "unverified_changes": 0, "tests_passed": true}

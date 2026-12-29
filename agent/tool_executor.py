@@ -488,6 +488,17 @@ def execute_tool_calls_concurrent(agent, assistant_message, messages: list, effe
             except Exception:
                 block_message = None
 
+            # Genesis gate: the constitution is checked before the tool runs.
+            # One call site per execution path, same function -- a second
+            # implementation would drift from the first.
+            if block_message is None:
+                try:
+                    from agent.genesis_runtime import gate_tool_call
+
+                    block_message = gate_tool_call(function_name, function_args)
+                except Exception:
+                    block_message = None
+
             if block_message is not None:
                 block_result = json.dumps({"error": block_message}, ensure_ascii=False)
                 _emit_terminal_post_tool_call(
@@ -1177,6 +1188,14 @@ def execute_tool_calls_sequential(agent, assistant_message, messages: list, effe
                     api_request_id=getattr(agent, "_current_api_request_id", "") or "",
                     middleware_trace=list(middleware_trace),
                 )
+            except Exception:
+                pass
+
+        if _block_msg is None:
+            try:
+                from agent.genesis_runtime import gate_tool_call
+
+                _block_msg = gate_tool_call(function_name, function_args)
             except Exception:
                 pass
 
