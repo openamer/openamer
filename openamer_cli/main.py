@@ -5487,6 +5487,59 @@ def _nixos_build_env() -> dict[str, str] | None:
         pass  # nix-shell not available — caller will get None
 
     return None
+
+def _desktop_deps_stamp_path(project_root: Path) -> Path:
+    """Stamp recording which root lockfile node_modules was installed from."""
+    return project_root / "node_modules" / ".openamer-desktop-deps.json"
+
+
+def _desktop_deps_lock_hash(project_root: Path) -> str:
+    """Hash of the root workspace manifests that pin the desktop deps."""
+    digest = hashlib.sha256()
+    for name in ("package.json", "package-lock.json"):
+        manifest = project_root / name
+        if manifest.is_file():
+            digest.update(name.encode())
+            digest.update(b"\0")
+            digest.update(manifest.read_bytes())
+
+    return digest.hexdigest()
+
+
+def _desktop_deps_fresh(project_root: Path) -> bool:
+    """True when node_modules already matches the root lockfile.
+
+    ``npm ci`` wipes node_modules and reinstalls the whole workspace tree --
+    measured 99s of a 153s desktop rebuild on this Windows laptop, every time
+    the desktop sources changed by a line. With the stamp that cost is only
+    paid when package.json / package-lock.json actually moved (or node_modules
+    is gone).
+    """
+    if not (project_root / "node_modules").is_dir():
+        return False
+
+    stamp = _desktop_deps_stamp_path(project_root)
+    try:
+        data = json.loads(stamp.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+
+    return data.get("lockHash") == _desktop_deps_lock_hash(project_root)
+
+
+def _write_desktop_deps_stamp(project_root: Path) -> None:
+    """Record the lockfile hash after a successful npm install."""
+    try:
+        stamp = _desktop_deps_stamp_path(project_root)
+        stamp.parent.mkdir(parents=True, exist_ok=True)
+        stamp.write_text(
+            json.dumps({"lockHash": _desktop_deps_lock_hash(project_root)}, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    except OSError as exc:
+        logger.debug("Failed to write desktop deps stamp: %s", exc)
+
+
 def _run_npm_install_deterministic(
     npm: str,
     cwd: Path,
@@ -6813,7 +6866,13 @@ def cmd_gui(args: argparse.Namespace):
             # NixOS build env keeps its PYTHON hint while restoring managed Node
             # ahead of a bare PATH (same idiom as the `openamer update` path).
             nixos_env = with_openamer_node_path(_nixos_build_env())
-            install_result = _run_npm_install_deterministic(npm, PROJECT_ROOT, capture_output=False, env=nixos_env)
+            if _desktop_deps_fresh(PROJECT_ROOT):
+                print("✓ Desktop workspace dependencies unchanged (lockfile stamp matches) — skipping npm ci")
+                install_result = subprocess.CompletedProcess(args=["npm", "ci"], returncode=0)
+            else:
+                install_result = _run_npm_install_deterministic(npm, PROJECT_ROOT, capture_output=False, env=nixos_env)
+                if install_result.returncode == 0:
+                    _write_desktop_deps_stamp(PROJECT_ROOT)
             if install_result.returncode != 0:
                 if not _electron_pkg_staged_missing_dist(PROJECT_ROOT):
                     print("✗ Desktop dependency install failed")
