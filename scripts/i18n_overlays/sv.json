@@ -36,7 +36,7 @@
   "composer.attachments": "${count} bilaga${count === 1 ? 'bilaga' : 'bilagor'}",
   "statusStack.subagents": "${count} Underagent${count === 1 ? 'Underagent' : 'Underagenter'}",
   "updates.moreChanges": "+ ${count} fler ändring${count === 1 ? 'ändring' : 'ändringar'} ingår.",
-  "install.lines": "${count} rad${count === 1 ? 'rad' : 'rader'}",
+  "install.lines": "${count} ${count === 1 ? 'rad' : 'rader'}",
   "shell.statusbar.commitsBehind": "${count} incheckning${count === 1 ? 'incheckning' : 'incheckningar'} bakom ${branch}",
   "shell.statusbar.subagents": "${count} underagent${count === 1 ? 'underagent' : 'underagenter'}",
   "preview.console.sentMessage": "${count} loggpost${count === 1 ? 'y' : 'ies'} tillagd i skrivfältet",
