@@ -518,7 +518,8 @@ export const ii = defineLocale({
         mono: 'ꌠꏝꌠꏝꌠꏝ',
         openamer: 'ꌠꏝꌠꏝ OpenAmer ꌠꏝꌠꏝ',
         'openamer-2026': 'Neutral greys, near-black actions, pill composer — the 2026 standard',
-        slate: 'Cool slate blue — focused developer theme'
+        slate: 'Cool slate blue — focused developer theme',
+        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
       },
       themeSearchPlaceholder: 'Search your themes or the VS Code Marketplace…',
       themeMarketplaceTag: 'From the VS Code Marketplace'
@@ -2262,7 +2263,7 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
       },
       prompts: {
         'compare-ai-vs-manual': {
-          body: 'Compare AI-assisted analysis with manual analysis for [purpose]: strengths, blind spots, and which method wins for which case.',
+          body: 'ꏦꄓ AI ꂵꌩꏦ ꂷꄿꌩꏦ ꑠꁱꏸ: ꌩꏦꂷ, ꑘꄓꄅꂷ, ꏦꄓꀕꂷꄓꂷꄅꂷ',
           title: 'ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ'
         },
         'compare-options': {
@@ -2295,11 +2296,11 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
         },
         'whats-missing': {
           body: 'ꌠꌠꌠ [goal] ꌠꌠꌠ ꌠꌠꌠ ꌠꌠꌠ',
-          title: 'What is still missing'
+          title: 'ꄓꄅꂷꄅꂷ'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: 'ꄿꆀꀕꂷꇗꄿ: ꄓꂷ, ꏦꄓꀕꂷ, ꀕꂷ, ꌩꏦꂷ, ꄓꄅꂷꄅꂷ',
+          title: 'ꄿꀕꂷꇗꄿ'
         },
         'second-opinion': {
           body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
@@ -2423,7 +2424,7 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
         },
         'quiz-me': {
           body: 'Quiz me on [topic] with five questions that get harder, then explain the ones I miss.',
-          title: 'Quiz me'
+          title: 'ꀀ'
         },
         'reading-list': {
           body: 'ꀀꀁꀂ [topic] ꀃꀄ',
@@ -2450,60 +2451,60 @@ ${mode} ꄓꈋꌠ ꉘꐨꄉꇬꆀ，ꍈꀋꁱ。`,
           title: 'ꀳꀴꀵ'
         },
         'set-tone': {
-          body: 'From now on answer in [tone, e.g. blunt and short]. Keep code and commits in English.',
-          title: 'Set the tone'
+          body: 'ꀀ',
+          title: 'ꀀ'
         },
         'set-format': {
-          body: 'Answer with the result first, then at most three supporting lines. No preamble, no summary at the end.',
-          title: 'Set the answer format'
+          body: 'ꀀ',
+          title: 'ꀀ'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
-          title: 'Define do and do not'
+          body: 'ꀀ',
+          title: 'ꀀ'
         },
         'remember-context': {
-          body: 'Store this as durable context: [fact]. Use it in future sessions without asking.',
-          title: 'Remember this context'
+          body: 'ꀀ',
+          title: 'ꀀ'
         },
         'explain-my-style': {
-          body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          body: 'ꀀ',
+          title: 'ꀀ'
         },
         'release-checklist': {
-          body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          body: 'ꀀ',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ [change]: ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'test-plan': {
-          body: 'Write the test plan for [feature]: the cases that matter, one test each, and which one you would write first.',
-          title: 'Test plan'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ [feature]: ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'risk-register': {
-          body: 'List the risks of [plan] with likelihood, impact and the cheapest early signal for each.',
-          title: 'Risk register'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ [plan]: ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'rollback-plan': {
-          body: 'Write the rollback plan for [change]: exact steps back, what data must be preserved, and how to prove the rollback worked.',
-          title: 'Rollback plan'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ [change]: ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'debug-repro': {
-          body: 'Build the smallest reproduction of [bug] and show it failing. No fix before the repro is reliable.',
-          title: 'Build a reproduction'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ [bug]: ꀗꃅꀊꃅꀊꃅꀊꃅ. ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꀗꃅꀊꃅꀊꃅꀊꃅ'
         },
         'read-stacktrace': {
-          body: 'Read this stack trace, name the first frame that belongs to us, and say what state the code was in at that point.',
-          title: 'Read the stack trace'
+          body: 'ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ, ꀗꃅꀊꃅꀊꃅꀊꃅ.',
+          title: 'ꌠꏃꌠꏃꌠꏃ'
         },
         'flaky-test': {
-          body: 'Find out why [test] is flaky: is it timing, shared state or the environment? Report the evidence, then fix the cause.',
-          title: 'Tame a flaky test'
+          body: 'ꌠꏃꌠꏃꌠꏃ [test] ꌠꏃꌠꏃꌠꏃ: ꌠꏃꌠꏃꌠꏃ, ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ? ꌠꏃꌠꏃꌠꏃ, ꌠꏃꌠꏃꌠꏃ.',
+          title: 'ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ'
         },
         'env-diff': {
-          body: 'Compare the environment where [thing] works with the one where it fails: versions, paths, env vars, permissions.',
-          title: 'Compare environments'
+          body: 'ꌠꏃꌠꏃꌠꏃ [thing] ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ: ꌠꏃꌠꏃꌠꏃ, ꌠꏃꌠꏃꌠꏃ, ꌠꏃꌠꏃꌠꏃ, ꌠꏃꌠꏃꌠꏃ.',
+          title: 'ꌠꏃꌠꏃꌠꏃ ꌠꏃꌠꏃꌠꏃ'
         },
         'recover-state': {
           body: 'ꀋꇗꑌ ꀃꌺꂷ: [ꑘꃅꌠ]. ꀋꇗꑳ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ, ꀋꇬꌠꂷ ꀑꌠꂷ, ꀑꌠꂷ ꀑꁧꂷ ꀋꇗꑳꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ ꀑꌠꂷ ꀋꇗꑌ ꀑꁧꂷ.',
