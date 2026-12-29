@@ -1,6 +1,6 @@
 {
- "measured_at": 1798548744.7018502,
- "measured_at_iso": "2026-12-29T13:52:24+0100",
+ "measured_at": 1798556499.7087214,
+ "measured_at_iso": "2026-12-29T16:01:39+0100",
  "constitution": {
   "ok": true,
   "version": 1,
@@ -11,8 +11,8 @@
  },
  "restricted": false,
  "runtime_state": {
-  "measured_at_iso": "2026-12-29T13:45:04",
-  "aged_seconds": 440.6,
+  "measured_at_iso": "2026-12-29T15:45:15",
+  "aged_seconds": 984.7,
   "levels": {
    "partial": 7,
    "gated": 12,
@@ -105,7 +105,7 @@
   "missing": []
  },
  "violations": {
-  "count": 1,
+  "count": 3,
   "ledger": "C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\memory\\genesis\\violations.jsonl"
  },
  "unverified_changes": [],
