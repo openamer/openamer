@@ -411,7 +411,7 @@ export const kw = defineLocale({
         openamer: 'Newtrals gweder gans aksentys glas OpenAmer',
         'openamer-2026': 'Llewyd neutra, gweithredoedd yn agos at du, cyfansoddyd pill — y safon 2026',
         slate: "Slat glas oer — thêm datblygwyr sy'n canol",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas paper yn gwiskasow, obsidian tewl, unn sinyal glas — an standart 2027'
       },
       themeSearchPlaceholder: "Hwylch eich thema' war neu'r VS Code Marketplace…",
       themeMarketplaceTag: "Vo'n VS Code Marketplace"
@@ -1810,7 +1810,9 @@ Gortha blank rag kemma an default ${mode}.`,
       failedLoad: 'Karga skantlyns a fyllis',
       emptyTitle: 'Nyns eus skantlyns kavadow',
       emptyDesc: "Nyns eus skantlyns awtomashyon kavadow y'n backend ma."
-    }
+    },
+    runOk: 'Da lowr',
+    runFailed: 'Fyllys'
   },
   artifacts: {
     refreshing: 'Adnewheva artefaktow',

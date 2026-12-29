@@ -438,7 +438,7 @@ export const gv = defineLocale({
         openamer: 'Neutrals glasey as gloon OpenAmer',
         'openamer-2026': 'Liat neutrall, gnith ny du, composer pill — stiùrd 2026',
         slate: 'Gloon slate fuar — thamh dhealannair air focuss',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Canvys pabyr lhieenagh, dorraghey obsideeagh, un chowrey gorrym — y chummey 2027'
       },
       themeSearchPlaceholder: 'Rearchraich your thamhan no VS Code Marketplace…',
       themeMarketplaceTag: 'Vo VS Code Marketplace'
@@ -1813,7 +1813,9 @@ Faagyl blank dy curryr ${mode} default.`,
     tabs: {
       jobs: 'Obbyryn',
       blueprints: 'Plannyn'
-    }
+    },
+    runOk: 'Kiart',
+    runFailed: 'Failleil'
   },
   artifacts: {
     search: 'Raam airdí...',

@@ -530,7 +530,7 @@ export const la = defineLocale({
         openamer: 'Neutra vitrea cum accentibus caeruleis OpenAmer',
         'openamer-2026': 'Gry neutra, actiones fere nigrae, compositor pillularum — norma anni 2026',
         slate: 'Slateus caeruleus frigidus — thema developeris intentum',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Tela chartacea stratificata, obscurum obsidianum, unum signum caeruleum — norma 2027'
       },
       themeSearchPlaceholder: 'Quaere thema tua aut VS Code Marketplace…',
       themeMarketplaceTag: 'Ex VS Code Marketplace'
@@ -1937,7 +1937,9 @@ Deixe em branco para manter o padrão do ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Toda ${day} às ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mensalmente no dia ${dayOfMonth} às ${time}`,
     everyHourAt: minute => `A cada hora às :${minute}`,
-    actionsFor: title => `Ações para ${title}`
+    actionsFor: title => `Ações para ${title}`,
+    runOk: 'Bene',
+    runFailed: 'Defecit'
   },
   artifacts: {
     refreshing: 'Aktualizans artefakta',

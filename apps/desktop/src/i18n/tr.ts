@@ -535,7 +535,7 @@ export const tr = defineLocale({
         openamer: 'Cam nötr tonlar, OpenAmer mavi vurgularıyla',
         'openamer-2026': 'Nötr griler, neredeyse siyah aksiyonlar, hap biçiminde composer — 2026 standardı',
         slate: 'Soğuk kayrak mavisi — odaklı geliştirici teması',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Katmanlı kağıt tuval, obsidyen karanlık, tek mavi sinyal — 2027 standardı'
       },
       themeSearchPlaceholder: "Temalarınızı veya VS Code Marketplace'i arayın…",
       themeMarketplaceTag: "VS Code Marketplace'ten"
@@ -884,7 +884,7 @@ export const tr = defineLocale({
       moaDesc:
         'Mixture of Agents sağlayıcısı altında modeller olarak görünen adlandırılmış ön ayarları yapılandırın. Birleştirici, görevde kullanılan modeldir — araç döngüsünün her adımını çalıştırır ve çalıştırma maliyetinin çoğu kendi sağlayıcısına faturalanır.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} yardımcı görev${count === 1 ? '' : 's'} (${names}) hâlâ ${provider} üzerinde çalışıyor, ana modelinizde değil.`,
       otherProviders: 'diğer sağlayıcılar',
       setDefault: 'Varsayılan olarak ayarla',
       addPreset: 'Ön ayar ekle',
@@ -1949,7 +1949,9 @@ ${mode} varsayılanını korumak için boş bırakın.`,
       failedLoad: 'Şablonlar yüklenemedi',
       emptyTitle: 'Kullanılabilir şablon yok',
       emptyDesc: 'Bu arka uçta kullanılabilir otomasyon şablonu yok.'
-    }
+    },
+    runOk: 'Tamam',
+    runFailed: 'Başarısız'
   },
   artifacts: {
     search: 'Yapıtları ara...',

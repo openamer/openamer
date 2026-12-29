@@ -409,7 +409,7 @@ export const om = defineLocale({
       moaDesc:
         "Barreeffama magaalaa qabsiyyee ofiirama Mixture of Agents provider ta'e giddutti argama. Walii qabichi model hojii raawwatama - kutaa kooti hundaa maqaa, kaffaltii runcbaa baayyee kanatti provider isaatiin bilisa.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} hojii gargaarsaa${count === 1 ? '' : 's'} (${names}) ammas ${provider} irratti hojjeta, modelii kee ijoo miti.`,
       otherProviders: 'provider biraa',
       setDefault: 'Dhaabbataa dhaqi',
       addPreset: 'Preset dabaladhu',
@@ -640,7 +640,7 @@ export const om = defineLocale({
         openamer: 'Neutraalii fullee kan faaya sammuu OpenAmer qabu',
         'openamer-2026': "Grii neutral, hojii qara qaqqaabsii, komposera pill — ka'ee 2026",
         slate: "Bluu slate qoola — temaa hundaa'uuf qabsiyee",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Waraqaa fakkii lakkuu, gurraacha obsidian, mallattoo cuquliisa tokko — safartuu 2027'
       },
       themeSearchPlaceholder: 'Barreeffama yookaan yookaan VS Code Marketplace… nagaan barbaadi',
       themeMarketplaceTag: 'VS Code Marketplace irraa'
@@ -1097,7 +1097,9 @@ Bakka bu'aa hin galchuu yoo ${mode} deebii tti jira.`,
       failedLoad: "Blueprints load gochuun failure ta'eera",
       emptyTitle: 'Blueprints tokko hin jiru',
       emptyDesc: 'Otomayishin blueprint kunu backend kana irratti hin jiru.'
-    }
+    },
+    runOk: 'Tole',
+    runFailed: 'Hin milkaane'
   },
   sidebar: {
     projects: {
@@ -3239,7 +3241,7 @@ Bakka bu'aa hin galchuu yoo ${mode} deebii tti jira.`,
       subagents: count => `${count} agantaa gadi${count === 1 ? '' : 's'}`,
       failed: count => `${count} hin milkoofne`,
       running: count => `${count} hojjechaa jira`,
-      cron: 'Cron',
+      cron: 'Sagantaa',
       openCron: 'Hojiiwwan Cron bani',
       webhooks: 'Weebhuukii',
       openWebhooks: 'Weebhuukii bani',

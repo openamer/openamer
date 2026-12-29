@@ -914,7 +914,8 @@ export const rm = defineLocale({
         mono: 'Grischun cliar — minimal e focusà',
         openamer: 'Neutrals da vitrè cun accents blau OpenAmer',
         'openamer-2026': 'Grischus neutrals, acziuns quasi nègras, composer a pilula — lo standard 2026',
-        slate: 'Blau ardesia fresch — tema da svilupadur focusà'
+        slate: 'Blau ardesia fresch — tema da svilupadur focusà',
+        'openamer-2027': 'Chanvas da palpieri a strats, stgir sco obsidian, in signal blau — il standard dal 2027'
       },
       themeSearchPlaceholder: 'Chercha tias temas u la VS Code Marketplace…',
       themeMarketplaceTag: 'Dalla VS Code Marketplace'
@@ -1937,7 +1938,9 @@ Lassa vid l'espazi per gardar il default da ${mode}.`,
     everyHourAt: minute => `Tgi ora a :${minute}`,
     actionsFor: title => `Acziuns per ${title}`,
     promptLabel: 'Instruccio',
-    modelLabel: 'Modell'
+    modelLabel: 'Modell',
+    runOk: 'Dacord',
+    runFailed: 'Betg reussì'
   },
   artifacts: {
     search: 'Tschertgar artifacts...',

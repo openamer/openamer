@@ -535,7 +535,7 @@ export const sq = defineLocale({
         openamer: 'Neutralë qelqore me theksa blu të OpenAmer',
         'openamer-2026': 'Gri neutrale, veprime gati të zeza, kompozitor pilulë — standardi i vitit 2026',
         slate: 'Blu slat i ftohtë — temë e fokusuar për zhvilluesit',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanavacë letre me shtresa, e errët si obsidiani, një sinjal blu — standardi i vitit 2027'
       },
       themeSearchPlaceholder: 'Kërkoni temat tuaja ose në VS Code Marketplace…',
       themeMarketplaceTag: 'Nga VS Code Marketplace'
@@ -1951,7 +1951,9 @@ Lëre bosh për të mbajtur parazgjedhjen ${mode}.`,
       failedLoad: 'Dështoi ngarkimi i skicave',
       emptyTitle: 'Nuk ka skica të disponueshme',
       emptyDesc: 'Nuk ka skica automatizimi të disponueshme në këtë backend.'
-    }
+    },
+    runOk: 'Në rregull',
+    runFailed: 'Dështoi'
   },
   artifacts: {
     search: 'Kërko artefakte...',

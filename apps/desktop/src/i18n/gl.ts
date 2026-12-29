@@ -523,7 +523,7 @@ export const gl = defineLocale({
         openamer: 'Neutros cristal con acentos azuis de OpenAmer',
         'openamer-2026': 'Grises neutros, accións case negras, compositor tipo pílula — o estándar de 2026',
         slate: 'Azul lousa frío — tema de desenvolvedor enfocado',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Lenzo de papel en capas, escuro obsidiana, un sinal azul — o estándar de 2027'
       },
       themeSearchPlaceholder: 'Busca os teus temas ou o VS Code Marketplace…',
       themeMarketplaceTag: 'Do VS Code Marketplace'
@@ -1952,7 +1952,9 @@ Deixa o campo baleiro para manter o valor predeterminado de ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Cada ${day} ás ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Cada mes o día ${dayOfMonth} ás ${time}`,
     everyHourAt: minute => `Cada hora ás :${minute}`,
-    actionsFor: title => `Accións para ${title}`
+    actionsFor: title => `Accións para ${title}`,
+    runOk: 'Aceptar',
+    runFailed: 'Fallou'
   },
   artifacts: {
     search: 'Buscar artefactos...',

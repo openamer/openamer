@@ -532,7 +532,9 @@ export const su = defineLocale({
     edit: 'Édit cron',
     promptLabel: 'Pituduh',
     modelLabel: 'Modél',
-    customPlaceholder: '0 9 * * * atawa dinten kerja jam 9am'
+    customPlaceholder: '0 9 * * * atawa dinten kerja jam 9am',
+    runOk: 'Oké',
+    runFailed: 'Gagal'
   },
   composer: {
     message: 'Pesan',
@@ -584,7 +586,7 @@ export const su = defineLocale({
       'composer.history': 'pindahkeun antara popover / riwayat'
     },
     attachUrlTitle: 'Lampirkan URL',
-    attachUrlDesc: 'OpenAmer will fetch the page and include it as context for this turn.',
+    attachUrlDesc: 'OpenAmer bakal nyandak halaman éta sareng ngalebetkeunana salaku kontéks pikeun péngkolan ieu.',
     urlPlaceholder: 'https://example.com/post',
     urlHintPre: 'Includé URL lengkep, contona',
     attach: 'Lampirkan',
@@ -1742,7 +1744,7 @@ export const su = defineLocale({
         openamer: 'Nétral kaca jeung aksen biru OpenAmer',
         'openamer-2026': 'Kulawu nétral, aksi ampir hideung, komposer pil — standar 2026',
         slate: 'Biru slate tiis — téma pamekar fokus',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas kertas berlapis, poék obsidian, hiji sinyal biru — standar 2027'
       },
       themeSearchPlaceholder: 'Pilari téma anjeun atawa VS Code Marketplace…',
       themeMarketplaceTag: 'Ti VS Code Marketplace'
@@ -2754,7 +2756,7 @@ export const su = defineLocale({
       },
       WHATSAPP_ENABLED: {
         label: 'Aktifkeun jembatan WhatsApp',
-        help: 'Set automatically by the toggle below. Leave alone unless you know you need it.'
+        help: 'Diatur otomatis ku togél di handap. Ulah diutak-atik iwal anjeun terang peryogi éta.'
       },
       WHATSAPP_MODE: {
         label: 'Mode jembatan'
@@ -3034,9 +3036,9 @@ export const su = defineLocale({
     search: 'Saring panyedot jeung model...',
     noModels: 'Teu mingkar model.',
     addProvider: 'Tambah panyedot',
-    loadFailed: 'Could not load models',
+    loadFailed: 'Teu tiasa ngamuat modél',
     noAuthenticatedProviders: 'Teu aya panyedot nu geus diautentikasi.',
-    pro: 'Pro',
+    pro: 'Profésional',
     proNeedsSubscription: 'Model Pro peryogi langganan OpenAmer anu mayar.',
     free: 'Gratis',
     freeTier: 'Tingkat Gratis',

@@ -299,7 +299,8 @@ export const rn = defineLocale({
         openamer: "Ibareera n'ibintu by'ubururu bw'OpenAmer",
         'openamer-2026': "Ibarafu z'umuhondo uhukwanye, ibintu birabukeye, umuhandisi w'ibuye — ibisanzwe bya 2026",
         slate: "Ibarafu y'umuhondo w'ubururu buke — isura y'abahinduzi ifitakaye",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          "Ubuso bw'impapuro zishizwe, umukara w'ibishashara, ikimenyetso kimwe c'ubururu — urugero rwa 2027"
       },
       themeSearchPlaceholder: 'Shakisha imirongo yawe cyangwa indangururamajwi ya VS Code…',
       themeMarketplaceTag: 'Kuri indangururamajwi ya VS Code'
@@ -1778,7 +1779,9 @@ Siga ubusa kugira ngo ugumane ${mode} isanzwe.`,
     everyDayOfWeekAt: (day, time) => `Buri ${day} kuri ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Buri kwezi ku musi wa ${dayOfMonth} saa ${time}`,
     everyHourAt: minute => `Buri saha kuri :${minute}`,
-    actionsFor: title => `Ibikorwa kuri ${title}`
+    actionsFor: title => `Ibikorwa kuri ${title}`,
+    runOk: 'Sawa',
+    runFailed: 'Byanze'
   },
   artifacts: {
     search: 'Shakisha ibikoresho...',

@@ -115,7 +115,7 @@ export const io = defineLocale({
         openamer: 'Vitra neutrali kun blu-akcenti di OpenAmer',
         'openamer-2026': 'Grises neutre, agites quasi nigre, compositor pill-forma — la standardo de 2026',
         slate: 'Blua de ardeso — temo developatori focusata',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Stratizita papera kanvaso, obsidiane nigra, un blua signalo — la standardo 2027'
       },
       themeSearchPlaceholder: 'Serche vua temi o la VS Code Marketplace…',
       themeMarketplaceTag: 'De la VS Code Marketplace'
@@ -1633,7 +1633,9 @@ Lasar blanka por konservar la ${mode} defaŭlt.`,
     tabs: {
       jobs: 'Taski',
       blueprints: 'Planaroj'
-    }
+    },
+    runOk: 'Oke',
+    runFailed: 'Faliis'
   },
   shell: {
     statusbar: {

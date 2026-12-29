@@ -1208,7 +1208,7 @@ export const tk = defineLocale({
         openamer: 'Aýna newtrallary OpenAmer gök aksentleri bilen',
         'openamer-2026': 'Newtrall çal reňkler, gara ýakyn hereketler, pil görnüşli düzüji — 2026 standarty',
         slate: 'Salkyn şifer gök — işläp düzüjiler üçin ýöriteleşdirilen tema',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Gatlakly kagyz kanwasy, obsidian goýy, bir gök signal — 2027-nji ýylyň standarty'
       },
       themeSearchPlaceholder: 'Temalaryňyzy ýa-da VS Code Marketplace gözläň…',
       themeMarketplaceTag: 'VS Code Marketplace-den'
@@ -2076,7 +2076,9 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
     monthlyOnDayAt: (dayOfMonth, time) => `Her aýda ${dayOfMonth} güni ${time} wagtynda`,
     everyHourAt: minute => `Her sagat :${minute} wagtynda`,
     actionsFor: title => `${title} üçin hereketler`,
-    modelLabel: 'Model'
+    modelLabel: 'Model',
+    runOk: 'Bolýar',
+    runFailed: 'Şowsuz'
   },
   artifacts: {
     search: 'Artefaktlary gözle...',
@@ -3756,7 +3758,7 @@ ${mode} standartyny saklamak üçin boş goýuň.`,
   menu: {
     file: 'Faýl',
     view: 'Görnüş',
-    agent: 'Agent',
+    agent: 'Wekil',
     help: 'Kömek',
     newSession: 'Täze sessiýa',
     settings: 'Sazlamalar',

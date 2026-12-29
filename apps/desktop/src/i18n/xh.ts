@@ -380,7 +380,8 @@ export const xh = defineLocale({
         'openamer-2026':
           'Iingwevu ezingathathi hlangothi, izenzo ezikufutshane nomnyama, i-composer yepilisi — umgangatho ka-2026',
         slate: 'I-slate eluhlaza epholileyo — itheme yomphuhlisi egxileyo',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Ikhanvasi yephepha elingqamekileyo, ubumnyama be-obsidian, umqondiso omnye oluhlaza okwesibhulu — umgangatho ka-2027'
       },
       themeSearchPlaceholder: 'Khangela iithemes zakho okanye i-VS Code Marketplace…',
       themeMarketplaceTag: 'Evela kwi-VS Code Marketplace'
@@ -2350,7 +2351,9 @@ Shiya kungenanto ukuze ugcine okungagqibekanga kwe-${mode}.`,
       failedLoad: 'Ukulayisha izicwangciso kusilele',
       emptyTitle: 'Akukho zicwangciso zikhoyo',
       emptyDesc: 'Akukho zicwangciso zemisebenzi ezenzekelayo zikhoyo kule nkonzo yangasemva.'
-    }
+    },
+    runOk: 'Kulungile',
+    runFailed: 'Kwehlulekile'
   },
   artifacts: {
     search: 'Khangela iziphumo ezenziweyo...',

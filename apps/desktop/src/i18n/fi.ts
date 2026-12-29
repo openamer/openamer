@@ -881,7 +881,7 @@ export const fi = defineLocale({
       moaDesc:
         'Määritä nimettyjä esiasetuksia, jotka näkyvät malleina Agenttien sekoituksen tarjoajan alla. Aggregaattori on toimiva malli - se suorittaa jokaisen työkalun silmukan askeleen ja suurin osa suorituskustannuksista laskutetaan tarjoajalle.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) ajetaan edelleen mallilla ${provider}, ei päämallillasi.`,
+        `${count} ${count === 1 ? 'tehtävä' : 'tehtävät'} (${names}) suoritetaan edelleen ${provider}:llä, ei päämallissasi.`,
       otherProviders: 'muita tarjoajia',
       setDefault: 'Aseta oletus',
       addPreset: 'Lisää esiasetus',

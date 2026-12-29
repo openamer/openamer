@@ -978,7 +978,7 @@ export const se = defineLocale({
       emptyTitle: 'Ii blueprinttaid oažžumis',
       emptyDesc: 'Ii automatihtabluprinttaid oažžumis dán backendas.'
     },
-    runOk: 'OK',
+    runOk: 'Okea',
     runFailed: 'Ii lihkostuvvan'
   },
   artifacts: {

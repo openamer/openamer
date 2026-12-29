@@ -536,7 +536,8 @@ export const bo = defineLocale({
         'openamer-2026':
           'དེ་བཞིན་མདོག་དང་མི་མངོན་གསང་གི་ལས་ཀྱི་སྤྱོད་ལམ། སྤར་མཛོད་སྤོད་མཛེས་སྦྱོར་ཆས། — ལོ་ ༢༠༢༦་ཀྱི་ཚད་ལྡན་ཚུལ།',
         slate: 'དྲི་མཐའ་སྦྱར་མདོག་སེར་མདོག — ལས་རྩལ་ཞིག་གི་གཞི་རྩ་ཚད་ལྡན་གྱི་མཛེས་སྦྱོར་ཆས།',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'ཤོག་བུའི་རིམ་པ་ཅན་གྱི་ཅེས་ཀ་།  Obsidian མདོག་ནག་པོ། གསལ་སེམས་སྤྱན་རྟགས་སྔོན་པོ་གཅིག་ — ༢༠༢༧ ལོའི་གཞི་རྟགས།'
       },
       themeSearchPlaceholder: 'ཁྱེད་ཀྱི་མཛེས་སྦྱོར་ཆས་ཡང་ཡང་ VS Code Marketplace ཀྱིས་བསྟེན་ལ།…',
       themeMarketplaceTag: 'VS Code Marketplace ནས་ཡོད།'
@@ -1954,7 +1955,9 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
     everyDayOfWeekAt: (day, time) => `${day} རེའི་ ${time} ལ།`,
     monthlyOnDayAt: (dayOfMonth, time) => `ཟླ་རེའི་ཚེས་ ${dayOfMonth} ཉིན་ཆུ་ཚོད་ ${time} ལ།`,
     everyHourAt: minute => `ཆུ་ཚོད་རེའི་སྐར་མ་ ${minute} ལ།`,
-    actionsFor: title => `${title} ཡི་བྱ་བ་ཁག`
+    actionsFor: title => `${title} ཡི་བྱ་བ་ཁག`,
+    runOk: 'ལེགས་པོ།',
+    runFailed: 'མ་འགྲུབ།'
   },
   artifacts: {
     search: 'བཟོ་ཐོན་འཚོལ...',
@@ -1977,7 +1980,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
     colTitleLink: 'སྦྲེལ་ཐག་གི་མཚོན་བྱང',
     colTitleFile: 'མིང',
     colTitleDefault: 'མཚོན་བྱང / མིང',
-    colLocationLink: 'URL',
+    colLocationLink: 'ཡུ་ཨར་ཨེལ།',
     colLocationFile: 'ལམ',
     colLocationDefault: 'གནས་ཡུལ',
     colSession: 'ཐེངས',

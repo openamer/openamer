@@ -536,7 +536,7 @@ export const lv = defineLocale({
         openamer: 'Stikla neitralie toņi ar OpenAmer ziliem akcentiem',
         'openamer-2026': 'Neitralie pelēkie, gandrīz melnās darbības, kapsuļveida redaktors — 2026. gada standarts',
         slate: 'Vēsi tīķļa zilā — koncentrēta izstrādātāju tēma',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Slāņots papīra audekls, obsidiāna melnums, viens zils signāls — 2027. gada standarts'
       },
       themeSearchPlaceholder: 'Meklējiet savas tēmas vai VS Code Marketplace…',
       themeMarketplaceTag: 'No VS Code Marketplace'
@@ -886,7 +886,7 @@ export const lv = defineLocale({
       moaDesc:
         'Konfigurējiet nosauktos priekšstatījumus, kas parādās kā modeļi sadaļā Mixture of Agents. Agregators ir darbīgais modelis — tas izpilda katru rīku cikla posmu, un lielākā daļa izmaksas tiek rēķināta tā pakalpojuma sniedzējam.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} palīguzdevums${count === 1 ? '' : 's'} (${names}) joprojām darbojas uz ${provider}, nevis uz jūsu galvenā modeļa.`,
       otherProviders: 'citi pakalpojumu sniedzēji',
       setDefault: 'Iestatīt noklusējumu',
       addPreset: 'Pievienot priekšstatījumu',
@@ -1952,7 +1952,9 @@ Atstājiet tukšu, lai saglabātu ${mode} noklusējumu.`,
       failedLoad: 'Neizdevās ielādēt blueprints',
       emptyTitle: 'Nav pieejamu blueprints',
       emptyDesc: 'Šajā aizmugurē nav pieejamu automatizācijas blueprints.'
-    }
+    },
+    runOk: 'Labi',
+    runFailed: 'Neizdevās'
   },
   artifacts: {
     search: 'Meklēt artefaktus...',

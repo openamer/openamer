@@ -191,7 +191,9 @@ export const sc = defineLocale({
         mono: 'Scala de grisos neta — minimale e cuntzentrada',
         openamer: 'Neutros de vetru cun accèntos bleus de OpenAmer',
         'openamer-2026': 'Grigios neutros, aziones near-black, compositor a pillola — su standard de 2026',
-        slate: 'Blaù ardesia frescu — tema de developamentu concentradu'
+        slate: 'Blaù ardesia frescu — tema de developamentu concentradu',
+        'openamer-2027':
+          "Tela de pabiru a stratus, iscura comente s'obsidiana, unu sinnale biaitu — s'istandard de su 2027"
       },
       themeSearchPlaceholder: 'Cherca in sos temas tuos o in su VS Code Marketplace…',
       themeMarketplaceTag: 'Dai su VS Code Marketplace'
@@ -509,7 +511,7 @@ export const sc = defineLocale({
       cloudTitle: 'OpenAmer Nue',
       cloudDesc: 'Iscriviti una volta a OpenAmer Cloud e scegli da is agents de su contu tuo — no URL de incollare.',
       cloudSignInTitle: 'OpenAmer Nue',
-      cloudSignIn: '登录 OpenAmer Cloud',
+      cloudSignIn: 'Sign in to OpenAmer Cloud',
       cloudSignedIn: 'Iscritto a OpenAmer Cloud',
       cloudNeedsSignIn: 'Iscriviti a OpenAmer Cloud pro scoprire is agents de su contu tuo.',
       cloudSignedInDesc: 'Ses iscritto. Scegli un agent in deas; sa sessione si refresca automaticamente.',
@@ -517,11 +519,11 @@ export const sc = defineLocale({
       cloudOrgPickerTitle: 'Scegli una organizzatzione',
       cloudOrgSelect: '选择',
       cloudOrgChange: 'Cambia organizatzione',
-      cloudOrgRole: role => `角色: ${role}`,
+      cloudOrgRole: role => `Role: ${role}`,
       cloudLoadingAgents: 'Càrrigando is agents tuos…',
       cloudNoAgents: {
         before: 'No agents agatados in custu contu. Crea unu in su ',
-        linkText: 'OpenAmer 门户',
+        linkText: 'OpenAmer portal',
         after: ', a pustis annoa.'
       },
       cloudRefresh: 'Annoa',
@@ -1249,7 +1251,9 @@ export const sc = defineLocale({
     updated: 'Cron agiornadu',
     failedLoad: 'Faddina in su carrigamentu de sos traballos cron',
     failedUpdate: "Faddina in s'agiornamentu de su traballu cron",
-    failedTrigger: 'Ativamentu de su traballu cron fallidu'
+    failedTrigger: 'Ativamentu de su traballu cron fallidu',
+    runOk: 'Bene',
+    runFailed: 'Fallidu'
   },
   artifacts: {
     search: 'Cherca artifacts...',

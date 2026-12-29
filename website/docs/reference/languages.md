@@ -141,7 +141,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `km` | ខ្មែរ | Khmer | 91% | 100% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 86% | LTR |
 | `rw` | Ikinyarwanda | Kinyarwanda | 95% | 88% | LTR |
-| `rn` | Ikirundi | Kirundi | 94% | 90% | LTR |
+| `rn` | Ikirundi | Kirundi | 94% | 84% | LTR |
 | `kv` | Komi | Komi | 92% | 72% | LTR |
 | `kg` | Kikongo | Kongo | 95% | 99% | LTR |
 | `ko` | 한국어 | Korean | 94% | 100% | LTR |
@@ -194,7 +194,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `sg` | Sängö | Sango | 95% | 96% | LTR |
 | `sa` | संस्कृतम् | Sanskrit | 95% | 100% | LTR |
 | `sc` | Sardu | Sardinian | 95% | 92% | LTR |
-| `gd` | Gàidhlig | Scottish Gaelic | 92% | 86% | LTR |
+| `gd` | Gàidhlig | Scottish Gaelic | 92% | 83% | LTR |
 | `sr` | Српски | Serbian | 95% | 99% | LTR |
 | `sn` | chiShona | Shona | 92% | 99% | LTR |
 | `ii` | Sichuan Yi | Sichuan Yi | 94% | 99% | LTR |
@@ -220,13 +220,13 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `th` | ไทย | Thai | 95% | 100% | LTR |
 | `bo` | བོད་སྐད | Tibetan | 94% | 100% | LTR |
 | `ti` | ትግርኛ | Tigrinya | 95% | 100% | LTR |
-| `to` | Lea faka-Tonga | Tonga | 94% | 92% | LTR |
+| `to` | Lea faka-Tonga | Tonga | 94% | 90% | LTR |
 | `torbeski` | Torbeški | Torbeški | 95% | 88% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 100% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 89% | LTR |
 | `tn` | Setswana | Tswana | 92% | 100% | LTR |
 | `tr` | Türkçe | Turkish | 93% | 77% | LTR |
-| `tk` | Türkmençe | Turkmen | 94% | 99% | LTR |
+| `tk` | Türkmençe | Turkmen | 94% | 100% | LTR |
 | `tw` | Twi | Twi | 96% | 83% | LTR |
 | `uk` | Українська | Ukrainian | 95% | 89% | LTR |
 | `ur` | اردو | Urdu | 94% | 100% | RTL |

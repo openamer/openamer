@@ -535,7 +535,7 @@ export const et = defineLocale({
         openamer: 'Klaasneutraalsed toonid OpenAmeri siniste aktsentidega',
         'openamer-2026': 'Neutraalsed hallid, peaaegu mustad tegevused, pillkoostaja — 2026. aasta standard',
         slate: 'Jahe kivimisinine — keskendatud arendajateema',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kihiline paberlõuend, obsidiaanmust, üks sinine signaal — 2027. aasta standard'
       },
       themeSearchPlaceholder: "Otsi oma teemasid või VS Code Marketplace'ist…",
       themeMarketplaceTag: "VS Code Marketplace'ist"
@@ -879,7 +879,7 @@ export const et = defineLocale({
       moaDesc:
         'Konfigureeri nimega eelnevaid seadistusi, mis kuvatakse mudelitena Mixture of Agents pakkuja all. Agregaator on tegutsev mudel – see käivitab tööriista tsükli iga sammu ja suurem osa käivituse maksumusest laetakse selle pakkuja arvele.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'ülesanne' : 'ülesanded'} (${names}) töötab endiselt ${provider}, mitte sinu põhimudelil.`,
+        `${count} ${count === 1 ? 'ülesanne' : 'ülesanded'} (${names}) töötab endiselt ${provider} peal, mitte sinu peamisel mudelil.`,
       otherProviders: 'muud pakkujad',
       setDefault: 'Määra vaikeväärtuseks',
       addPreset: 'Lisa eelnev seadistus',
@@ -1943,7 +1943,9 @@ Jäta tühjaks, et säilitada ${mode} vaikeväärtus.`,
       failedLoad: 'Mallide laadimine ebaõnnestus',
       emptyTitle: 'Malle pole saadaval',
       emptyDesc: 'Sellel backendil pole automatsioonimalle saadaval.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Ebaõnnestus'
   },
   artifacts: {
     search: 'Otsi artefakte...',
