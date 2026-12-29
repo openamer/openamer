@@ -292,7 +292,7 @@ function CronJobSidebarRuns({ jobId, onOpenRun }: { jobId: string; onOpenRun: (s
       getCronJobRuns(jobId, PEEK_RUN_LIMIT)
         .then(result => {
           if (!cancelled) {
-            setRuns(result)
+            setRuns(result.runs)
           }
         })
         .catch(() => {

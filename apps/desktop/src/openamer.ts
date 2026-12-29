@@ -15,6 +15,7 @@ import type {
   CronDeliveryTarget,
   CronJob,
   CronJobCreatePayload,
+  CronJobExecution,
   CronJobUpdates,
   CuratorStatusResponse,
   CustomEndpointsResponse,
@@ -1271,13 +1272,24 @@ export function getCronJob(jobId: string): Promise<CronJob> {
   })
 }
 
-export async function getCronJobRuns(jobId: string, limit = 20): Promise<SessionInfo[]> {
-  const { runs } = await window.openamerDesktop.api<{ runs: SessionInfo[] }>({
+export interface CronJobRunsResult {
+  executions: CronJobExecution[]
+  runs: SessionInfo[]
+}
+
+// Script jobs (no_agent) never create a session, so their history is the
+// scheduler's durable per-job run records (`executions`) — the same endpoint
+// returns both lists and the dashboard renders them together.
+export async function getCronJobRuns(jobId: string, limit = 20): Promise<CronJobRunsResult> {
+  const result = await window.openamerDesktop.api<{
+    executions?: CronJobExecution[]
+    runs: SessionInfo[]
+  }>({
     ...profileScoped(),
     path: `/api/cron/jobs/${encodeURIComponent(jobId)}/runs?limit=${limit}`
   })
 
-  return runs ?? []
+  return { executions: result?.executions ?? [], runs: result?.runs ?? [] }
 }
 
 // The single source of truth for cron delivery targets (local + configured

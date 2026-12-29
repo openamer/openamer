@@ -230,7 +230,7 @@
         "catalog": true,
         "registered": true,
         "strings": 1592,
-        "translated_share": 0.0879
+        "translated_share": 0.0886
       }
     },
     {
@@ -926,7 +926,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3172,
+        "strings": 3174,
         "translated_share": 0.9909
       }
     },

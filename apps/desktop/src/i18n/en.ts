@@ -1793,6 +1793,8 @@ export const en: Translations = {
     showRuns: 'Show runs',
     hideRuns: 'Hide runs',
     runHistory: 'Run history',
+    runOk: 'OK',
+    runFailed: 'Failed',
     actionsFor: title => `Actions for ${title}`,
     actionsTitle: 'Cron job actions',
     resume: 'Resume cron',

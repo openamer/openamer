@@ -735,6 +735,18 @@ export interface CronJobSchedule {
   kind?: string
 }
 
+// One finished run of a script job, from the durable per-job history
+// (cron/job_run_history). A no_agent job never creates a session, so this is
+// the only run record its Ausfuehrungsverlauf can show.
+export interface CronJobExecution {
+  error: null | string
+  finished_at: string
+  id: number
+  job_id: string
+  started_at: null | string
+  status: string
+}
+
 export interface CronJobUpdates {
   deliver?: string
   enabled?: boolean
