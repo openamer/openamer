@@ -32,7 +32,7 @@
   "profiles.count": "${count} ${count === 1 ? 'profil' : 'profiller'}",
   "profiles.skills": "${count} ${count === 1 ? 'beceri' : 'beceriler'}",
   "cron.count": "${count} ${count === 1 ? 'iş' : 'işler'}",
-  "composer.attachments": "${count} ek${count === 1 ? 'ek' : 'ekler'}",
+  "composer.attachments": "${count} ${count === 1 ? 'ek' : 'ekler'}",
   "statusStack.subagents": "${count} Alt ajan${count === 1 ? 'Alt ajan' : 'Alt ajanlar'}",
   "updates.moreChanges": "+ ${count} daha fazla değişiklik${count === 1 ? 'değişiklik' : 'değişiklikler'} dahil.",
   "install.lines": "${count} satır${count === 1 ? 'satır' : 'satırlar'}",
