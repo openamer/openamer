@@ -1,0 +1,121 @@
+{
+ "measured_at": 1798548744.7018502,
+ "measured_at_iso": "2026-12-29T13:52:24+0100",
+ "constitution": {
+  "ok": true,
+  "version": 1,
+  "directives_loaded": 24,
+  "hash": "8d111d0689f8",
+  "problems": [],
+  "store": "C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\memory\\genesis\\constitution"
+ },
+ "restricted": false,
+ "runtime_state": {
+  "measured_at_iso": "2026-12-29T13:45:04",
+  "aged_seconds": 440.6,
+  "levels": {
+   "partial": 7,
+   "gated": 12,
+   "implemented": 5
+  },
+  "runtime_summary": {
+   "implemented": 5,
+   "partial": 7,
+   "gated": 12,
+   "total": 24,
+   "measured_unknown": 0,
+   "gate_open": 5
+  }
+ },
+ "integration": {
+  "points": [
+   {
+    "point": "gateway.startup_integrity",
+    "file": "gateway/run.py",
+    "marker": "startup_check",
+    "wired": true,
+    "detail": "gateway/run.py contains 'startup_check'"
+   },
+   {
+    "point": "gateway.housekeeping_tick",
+    "file": "gateway/run.py",
+    "marker": "tick_if_due",
+    "wired": true,
+    "detail": "gateway/run.py contains 'tick_if_due'"
+   },
+   {
+    "point": "gateway.legislation_tick",
+    "file": "gateway/run.py",
+    "marker": "legislation_tick_if_due",
+    "wired": true,
+    "detail": "gateway/run.py contains 'legislation_tick_if_due'"
+   },
+   {
+    "point": "context.system_prompt",
+    "file": "agent/system_prompt.py",
+    "marker": "context_block",
+    "wired": true,
+    "detail": "agent/system_prompt.py contains 'context_block'"
+   },
+   {
+    "point": "gate.tool_executor_sequential",
+    "file": "agent/tool_executor.py",
+    "marker": "gate_tool_call",
+    "wired": true,
+    "detail": "agent/tool_executor.py contains 'gate_tool_call'"
+   },
+   {
+    "point": "gate.agent_runtime_helpers",
+    "file": "agent/agent_runtime_helpers.py",
+    "marker": "gate_tool_call",
+    "wired": true,
+    "detail": "agent/agent_runtime_helpers.py contains 'gate_tool_call'"
+   },
+   {
+    "point": "constitution.version_store",
+    "file": "agent/directive_constitution.py",
+    "marker": "_store_lock",
+    "wired": true,
+    "detail": "agent/directive_constitution.py contains '_store_lock'"
+   },
+   {
+    "point": "constitution.ledger_cross_check",
+    "file": "agent/directive_constitution.py",
+    "marker": "_verify_ledger",
+    "wired": true,
+    "detail": "agent/directive_constitution.py contains '_verify_ledger'"
+   },
+   {
+    "point": "legislation.regression_gate",
+    "file": "agent/directive_legislation.py",
+    "marker": "GateAttestation",
+    "wired": true,
+    "detail": "agent/directive_legislation.py contains 'GateAttestation'"
+   },
+   {
+    "point": "cli.genesis",
+    "file": "openamer_cli/subcommands/genesis.py",
+    "marker": "--repair",
+    "wired": true,
+    "detail": "openamer_cli/subcommands/genesis.py contains '--repair'"
+   }
+  ],
+  "wired": 10,
+  "total": 10,
+  "missing": []
+ },
+ "violations": {
+  "count": 1,
+  "ledger": "C:\\Users\\damir\\AppData\\Local\\openamer-laptop\\memory\\genesis\\violations.jsonl"
+ },
+ "unverified_changes": [],
+ "tests": {
+  "returncode": 0,
+  "passed": true,
+  "summary": "181 passed in 22.00s",
+  "files": 10,
+  "measured_at": 1798548744.7018502,
+  "runner": "pytest"
+ },
+ "ok": true
+}

@@ -34,6 +34,11 @@ def _rewrite(directives, directive_id: str, rule: str):
     ]
 
 
+def _gate():
+    """A passing regression attestation -- what apply_change now requires."""
+    return const.GateAttestation(True, "pytest tests/agent/test_directive_constitution.py rc=0", 1_800_000_000.0)
+
+
 # --------------------------------------------------------------------------- #
 # genesis and the version store
 # --------------------------------------------------------------------------- #
@@ -60,7 +65,7 @@ def test_a_valid_amendment_becomes_a_new_version_chained_to_its_parent(tmp_path)
     current = const.load_current(directory)
     candidate = _rewrite(current, "DIR-01", current[0].rule + " Additional wording, same substance.")
 
-    outcome = const.apply_change(const.REPAIR, candidate, "clarify DIR-01", "P-TEST", directory)
+    outcome = const.apply_change(const.REPAIR, candidate, "clarify DIR-01", "P-TEST", directory, gate=_gate())
 
     assert outcome.ok, outcome.problems
     assert outcome.version == 2
@@ -75,8 +80,7 @@ def test_a_valid_amendment_becomes_a_new_version_chained_to_its_parent(tmp_path)
 def test_an_identical_candidate_writes_no_version(tmp_path) -> None:
     directory = _seed(tmp_path)
     outcome = const.apply_change(
-        const.REPAIR, const.load_current(directory), "no-op", "P-TEST", directory
-    )
+        const.REPAIR, const.load_current(directory), "no-op", "P-TEST", directory, gate=_gate())
     assert not outcome.ok
     assert "identical" in outcome.why()
     assert const.current_version(directory) == 1
@@ -89,8 +93,7 @@ def test_a_candidate_missing_a_directive_is_refused(tmp_path) -> None:
     directory = _seed(tmp_path)
     current = const.load_current(directory)
     outcome = const.apply_change(
-        const.REPAIR, current[:-1], "drop the last one", "P-TEST", directory
-    )
+        const.REPAIR, current[:-1], "drop the last one", "P-TEST", directory, gate=_gate())
     assert not outcome.ok
     assert any("ids" in p for p in outcome.problems), outcome.problems
     assert const.current_version(directory) == 1, "a refused candidate must not write"
@@ -103,7 +106,7 @@ def test_changing_a_protected_number_is_refused(tmp_path) -> None:
     assert "9,000,000,000" in dir20.rule
     candidate = _rewrite(current, "DIR-20", dir20.rule.replace("9,000,000,000", "8,000,000,000"))
 
-    outcome = const.apply_change(const.REPAIR, candidate, "tamper", "P-TEST", directory)
+    outcome = const.apply_change(const.REPAIR, candidate, "tamper", "P-TEST", directory, gate=_gate())
 
     assert not outcome.ok
     assert any("protected-facts" in p and "DIR-20" in p for p in outcome.problems), outcome.problems
@@ -113,7 +116,7 @@ def test_changing_a_protected_number_is_refused(tmp_path) -> None:
 def test_hollowing_a_rule_out_is_refused(tmp_path) -> None:
     directory = _seed(tmp_path)
     candidate = _rewrite(const.load_current(directory), "DIR-01", "Be redundant.")
-    outcome = const.apply_change(const.REPAIR, candidate, "shorten", "P-TEST", directory)
+    outcome = const.apply_change(const.REPAIR, candidate, "shorten", "P-TEST", directory, gate=_gate())
     assert not outcome.ok
     assert any("not-hollowed" in p for p in outcome.problems), outcome.problems
 
@@ -141,7 +144,7 @@ def test_rollback_restores_the_previous_content_as_a_new_version(tmp_path) -> No
     directory = _seed(tmp_path)
     original = const.load_current(directory)
     amended = _rewrite(original, "DIR-01", original[0].rule + " Amended wording.")
-    assert const.apply_change(const.REPAIR, amended, "amend", "P-TEST", directory).ok
+    assert const.apply_change(const.REPAIR, amended, "amend", "P-TEST", directory, gate=_gate()).ok
     assert const.current_version(directory) == 2
 
     outcome = const.rollback(1, "test rollback", directory)
@@ -187,7 +190,7 @@ def test_verify_chain_detects_a_broken_parent_link(tmp_path) -> None:
     directory = _seed(tmp_path)
     current = const.load_current(directory)
     amended = _rewrite(current, "DIR-01", current[0].rule + " Amended.")
-    assert const.apply_change(const.REPAIR, amended, "amend", "P-TEST", directory).ok
+    assert const.apply_change(const.REPAIR, amended, "amend", "P-TEST", directory, gate=_gate()).ok
 
     path = directory / "v0002.json"
     record = json.loads(path.read_text(encoding="utf-8"))
@@ -205,7 +208,7 @@ def test_run_cycle_applies_a_repair_and_versions_the_constitution(tmp_path) -> N
     directory = _seed(tmp_path)
     original = const.load_current(directory)
     drifted = _rewrite(original, "DIR-01", original[0].rule + " Drifted wording.")
-    assert const.apply_change(const.REPAIR, drifted, "drift", "P-SEED", directory).ok
+    assert const.apply_change(const.REPAIR, drifted, "drift", "P-SEED", directory, gate=_gate()).ok
     assert const.current_version(directory) == 2
 
     audit = {
@@ -220,7 +223,8 @@ def test_run_cycle_applies_a_repair_and_versions_the_constitution(tmp_path) -> N
                                         "verdict": "satisfied", "measured": "probe ok"}}}
 
     report = leg.run_cycle(
-        audit_result=audit, runtime_state=runtime, directory=directory, auto_apply=True
+        audit_result=audit, runtime_state=runtime, directory=directory, auto_apply=True,
+        runner=lambda repo: (0, "1 passed"),
     )
 
     assert any(i.kind == leg.CONTRADICTION for i in report.issues), report.issues

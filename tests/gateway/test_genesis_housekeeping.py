@@ -55,3 +55,45 @@ def test_a_failing_genesis_tick_does_not_break_housekeeping(monkeypatch):
     gw._start_gateway_housekeeping(stop, adapters=None, loop=None, interval=0)
 
     assert stop.waited >= 1, "the loop reached its wait, i.e. it survived the failure"
+
+
+def test_housekeeping_runs_the_startup_integrity_check(monkeypatch):
+    """A cold start verifies the constitution before it measures anything."""
+    calls = []
+
+    monkeypatch.setattr("agent.genesis_runtime.tick_if_due", lambda *a, **k: {"measured_at": 1.0})
+    monkeypatch.setattr(
+        "agent.genesis_runtime.startup_check",
+        lambda *a, **k: calls.append("startup") or {"ok": True, "restricted": False, "problems": []},
+    )
+
+    gw._start_gateway_housekeeping(_OneShotEvent(), adapters=None, loop=None, interval=0)
+
+    assert calls, "gateway housekeeping must run the genesis startup integrity check"
+
+
+def test_a_restricted_start_is_logged_and_does_not_kill_the_loop(monkeypatch):
+    import logging as _logging
+
+    records = []
+
+    class _Capture(_logging.Handler):
+        def emit(self, record):
+            records.append(record)
+
+    handler = _Capture()
+    logger = _logging.getLogger("gateway.run")
+    logger.addHandler(handler)
+    try:
+        monkeypatch.setattr("agent.genesis_runtime.tick_if_due", lambda *a, **k: {"measured_at": 1.0})
+        monkeypatch.setattr(
+            "agent.genesis_runtime.startup_check",
+            lambda *a, **k: {"ok": False, "restricted": True, "problems": ["chain broken"], "version": 0},
+        )
+        stop = _OneShotEvent()
+        gw._start_gateway_housekeeping(stop, adapters=None, loop=None, interval=0)
+    finally:
+        logger.removeHandler(handler)
+
+    assert any("restricted" in r.getMessage().lower() for r in records)
+    assert stop.waited >= 1

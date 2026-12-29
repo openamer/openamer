@@ -36,6 +36,27 @@ def _load_runtime():
 def _cmd_genesis(args) -> int:
     rt = _load_runtime()
 
+    if getattr(args, "constitution", False):
+        snap = rt.constitution_snapshot(force=True)
+        print(json.dumps({k: v for k, v in snap.items() if k != "directives"},
+                         indent=2, ensure_ascii=False))
+        return 0
+
+    if getattr(args, "repair", False):
+        outcome = rt.repair_store()
+        print(json.dumps(outcome, indent=2, ensure_ascii=False))
+        return 0
+
+    if getattr(args, "health", False):
+        from agent import genesis_health
+
+        health = genesis_health.collect(with_tests=bool(getattr(args, "tests", False)))
+        if getattr(args, "json", False):
+            print(json.dumps(health, indent=2, ensure_ascii=False))
+        else:
+            print(genesis_health.render_markdown(health))
+        return 0 if health.get("ok") or not getattr(args, "strict", False) else 1
+
     if getattr(args, "tick", False):
         state = rt.tick()
     else:
@@ -100,4 +121,14 @@ def build_genesis_parser(subparsers) -> None:
     p.add_argument("--json", action="store_true", help="JSON-Ausgabe")
     p.add_argument("--tick", action="store_true", help="jetzt messen und persistieren")
     p.add_argument("--gates", action="store_true", help="nur geschlossene Gates + Voraussetzung")
+    p.add_argument("--constitution", action="store_true",
+                   help="Integritaet der versionierten Verfassung (Snapshot, Hash, Probleme)")
+    p.add_argument("--health", action="store_true",
+                   help="Genesis Health Monitor: Integrationspunkte, Verstoesse, Tests")
+    p.add_argument("--tests", action="store_true",
+                   help="mit --health: die Genesis-Testdateien jetzt laufen lassen")
+    p.add_argument("--strict", action="store_true",
+                   help="mit --health: Exit-Code 1, wenn der Health-Check nicht ok ist")
+    p.add_argument("--repair", action="store_true",
+                   help="kaputten Verfassungs-Store beiseite legen und neu seeden")
     p.set_defaults(func=_cmd_genesis)

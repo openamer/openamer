@@ -479,16 +479,30 @@ def build_system_prompt_parts(agent: Any, system_message: Optional[str] = None) 
     # and invalidate the prefix on every rebuild.  Gated by config.yaml
     # ``agent.genesis_directives`` (default True) — a constitution the
     # operator cannot decline is a takeover.
+    #
+    # The text comes from the VERSIONED constitution (agent.genesis_runtime ->
+    # agent.directive_constitution), not from the shipped constant: an amendment
+    # then reaches the next turn, and an unverifiable store renders the
+    # restricted-mode banner instead of a confident list of rules. The shipped
+    # renderer stays as the fallback, so a runtime failure degrades to the last
+    # known-good text rather than to no constitution at all.
+    _genesis_enabled = getattr(agent, "_genesis_directives", True)
+    _genesis_block = ""
     try:
-        from agent.genesis_directives import render_genesis_block
-        _genesis_block = render_genesis_block(
-            enabled=getattr(agent, "_genesis_directives", True)
-        )
-        if _genesis_block:
-            post_workspace_parts.append(_genesis_block)
+        from agent import genesis_runtime as _genesis_runtime
+
+        _genesis_runtime.startup_check()
+        _genesis_block = _genesis_runtime.context_block(enabled=_genesis_enabled)
     except Exception:
-        # Genesis failure must never block prompt build.
-        pass
+        try:
+            from agent.genesis_directives import render_genesis_block
+
+            _genesis_block = render_genesis_block(enabled=_genesis_enabled)
+        except Exception:
+            # Genesis failure must never block prompt build.
+            _genesis_block = ""
+    if _genesis_block:
+        post_workspace_parts.append(_genesis_block)
 
     platform_key = (agent.platform or "").lower().strip()
     # Resolve the built-in/plugin default hint for this platform, then apply

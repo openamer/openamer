@@ -23681,8 +23681,17 @@ def _start_gateway_housekeeping(stop_event: threading.Event, adapters=None, loop
         # and never blocks the gateway.
         if tick_count == 1 or tick_count % GENESIS_EVERY == 0:
             try:
-                from agent.genesis_runtime import tick_if_due
+                from agent.genesis_runtime import startup_check, tick_if_due
 
+                # Integrity first, then measure: a cold start or a restart
+                # records whether the constitution verified before the first
+                # tick can report on it.
+                _genesis_start = startup_check()
+                if _genesis_start.get("restricted"):
+                    logger.warning(
+                        "Genesis restricted mode: %s",
+                        (_genesis_start.get("problems") or ["unverifiable"])[0],
+                    )
                 tick_if_due()
             except Exception as _genesis_err:  # noqa: BLE001 - never fatal
                 logger.debug("Genesis tick error: %s", _genesis_err)
