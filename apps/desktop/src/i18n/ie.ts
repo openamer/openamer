@@ -2995,7 +2995,9 @@ Lass vacui por conservar li ${mode} standard.`,
       failedLoad: 'Echec de cargar plans',
       emptyTitle: 'Null plans disponibil',
       emptyDesc: 'Null plans de automatisme es disponibil sur ti backend.'
-    }
+    },
+    runOk: 'Bene',
+    runFailed: 'Fallet'
   },
   artifacts: {
     search: 'Sercha artefactes...',

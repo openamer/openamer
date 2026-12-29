@@ -887,7 +887,7 @@ export const es = defineLocale({
       moaDesc:
         'Configura preajustes con nombre que aparecen como modelos en el proveedor Mixture of Agents. El agregador es el modelo activo: ejecuta cada paso del bucle de herramientas y la mayor parte del coste de la ejecución se factura a su proveedor.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'task' : 'tareas'} (${names}) todavía se ejecuta en ${provider}, no en tu modelo principal.`,
+        `${count} ${count === 1 ? 'task' : 'tareas'} (${names}) sigue ejecutándose en ${provider}, no en tu modelo principal.`,
       otherProviders: 'otros proveedores',
       setDefault: 'Establecer predeterminado',
       addPreset: 'Añadir preajuste',
@@ -1956,7 +1956,9 @@ Déjalo en blanco para mantener el valor predeterminado de ${mode}.`,
       failedLoad: 'No se pudieron cargar los planes',
       emptyTitle: 'No hay planes disponibles',
       emptyDesc: 'No hay planes de automatización disponibles en este backend.'
-    }
+    },
+    runOk: 'Aceptar',
+    runFailed: 'Error'
   },
   artifacts: {
     search: 'Buscar artefactos...',

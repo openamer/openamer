@@ -1943,7 +1943,9 @@ Lämna tomt för att behålla ${mode} som standard.`,
       failedLoad: 'Det gick inte att läsa in mallar',
       emptyTitle: 'Inga mallar tillgängliga',
       emptyDesc: 'Det finns inga automatiseringsmallar på denna serverdel.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Misslyckades'
   },
   artifacts: {
     search: 'Sök artefakter...',

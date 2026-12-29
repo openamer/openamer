@@ -2259,7 +2259,9 @@ Lit it leeg om de standert fan ${mode} te behâlden.`,
       failedLoad: 'Blauprints lade mislearre',
       emptyTitle: 'Gjin blauprints beskikber',
       emptyDesc: 'Gjin automatisearringsblauprinten beskikber op dizze backend.'
-    }
+    },
+    runOk: 'Okee',
+    runFailed: 'Mislearre'
   },
   sidebar: {
     row: {

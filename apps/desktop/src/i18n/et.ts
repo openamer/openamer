@@ -879,7 +879,7 @@ export const et = defineLocale({
       moaDesc:
         'Konfigureeri nimega eelnevaid seadistusi, mis kuvatakse mudelitena Mixture of Agents pakkuja all. Agregaator on tegutsev mudel – see käivitab tööriista tsükli iga sammu ja suurem osa käivituse maksumusest laetakse selle pakkuja arvele.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'ülesanne' : 'ülesanded'} (${names}) töötab endiselt ${provider} peal, mitte sinu peamisel mudelil.`,
+        `${count} ${count === 1 ? 'ülesanne' : 'ülesanded'} (${names}) töötab endiselt ${provider} peal, mitte sinu põhimudelil.`,
       otherProviders: 'muud pakkujad',
       setDefault: 'Määra vaikeväärtuseks',
       addPreset: 'Lisa eelnev seadistus',
@@ -1944,7 +1944,7 @@ Jäta tühjaks, et säilitada ${mode} vaikeväärtus.`,
       emptyTitle: 'Malle pole saadaval',
       emptyDesc: 'Sellel backendil pole automatsioonimalle saadaval.'
     },
-    runOk: 'OK',
+    runOk: 'Sobib',
     runFailed: 'Ebaõnnestus'
   },
   artifacts: {
@@ -2107,7 +2107,7 @@ Jäta tühjaks, et säilitada ${mode} vaikeväärtus.`,
       ageNow: 'praegu',
       ageDay: 'p',
       ageHour: 't',
-      ageMin: 'm'
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Täna varem',

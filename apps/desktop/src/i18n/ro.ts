@@ -1949,7 +1949,9 @@ Lasă gol pentru a păstra valoarea implicită ${mode}.`,
       failedLoad: 'Încărcarea șabloanelor a eșuat',
       emptyTitle: 'Nu există șabloane disponibile',
       emptyDesc: 'Nu există șabloane de automatizare pe acest backend.'
-    }
+    },
+    runOk: 'Bine',
+    runFailed: 'Eșuat'
   },
   artifacts: {
     search: 'Caută artefacte...',

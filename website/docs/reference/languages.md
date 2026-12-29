@@ -231,7 +231,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `uk` | Українська | Ukrainian | 95% | 89% | LTR |
 | `ur` | اردو | Urdu | 94% | 100% | RTL |
 | `ug` | ئۇيغۇرچە | Uyghur | 96% | 100% | RTL |
-| `uz` | Oʻzbekcha | Uzbek | 95% | 86% | LTR |
+| `uz` | Oʻzbekcha | Uzbek | 95% | 92% | LTR |
 | `ve` | Tshivenḓa | Venda | 96% | 89% | LTR |
 | `vi` | Tiếng Việt | Vietnamese | 95% | 100% | LTR |
 | `vo` | Volapük | Volapuk | 96% | 99% | LTR |

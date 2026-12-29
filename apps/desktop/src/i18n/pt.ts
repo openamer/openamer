@@ -535,7 +535,8 @@ export const pt = defineLocale({
         mono: 'Cinza limpo — minimalista e focado',
         openamer: 'Neutros de vidro com acentos azuis OpenAmer',
         'openamer-2026': 'Cinzas neutros, ações quase pretas, compositor em pílula — o padrão de 2026',
-        slate: 'Azul ardósia frio — tema focado para desenvolvedores'
+        slate: 'Azul ardósia frio — tema focado para desenvolvedores',
+        'openamer-2027': 'Tela de papel em camadas, obsidiana escura, um único sinal azul — o padrão de 2027'
       },
       themeSearchPlaceholder: 'Pesquise seus temas ou o VS Code Marketplace…',
       themeMarketplaceTag: 'Do VS Code Marketplace'
@@ -1951,7 +1952,9 @@ Deixe em branco para manter o padrão ${mode}.`,
       failedLoad: 'Falha ao carregar modelos',
       emptyTitle: 'Nenhum modelo disponível',
       emptyDesc: 'Nenhum modelo de automação está disponível neste back-end.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Falhou'
   },
   artifacts: {
     search: 'Pesquisar artefatos...',

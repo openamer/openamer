@@ -1947,7 +1947,9 @@ Biarkan kosong untuk mengekalkan lalai ${mode}.`,
       failedLoad: 'Gagal memuatkan cetak biru',
       emptyTitle: 'Tiada cetak biru tersedia',
       emptyDesc: 'Tiada cetak biru automasi tersedia pada bahagian belakang ini.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Gagal'
   },
   artifacts: {
     search: 'Cari artifak...',
@@ -3256,7 +3258,7 @@ Biarkan kosong untuk mengekalkan lalai ${mode}.`,
       },
       prefixes: {
         browser: 'Pelayar',
-        web: 'Web'
+        web: 'Sesawang'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,

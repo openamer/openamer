@@ -1948,7 +1948,9 @@ Lassen et eidel fir den ${mode} Standard ze behalen.`,
       failedLoad: 'Feeler beim Lueden vun den Plänen',
       emptyTitle: 'Keng Plänen disponibel',
       emptyDesc: 'Keng Automatiséierungsplänen op dësem Backend disponibel.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Feeler'
   },
   artifacts: {
     search: 'Artefakter sichen...',

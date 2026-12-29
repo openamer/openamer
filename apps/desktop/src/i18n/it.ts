@@ -1952,7 +1952,9 @@ Lascia vuoto per mantenere il default ${mode}.`,
       failedLoad: 'Impossibile caricare i modelli',
       emptyTitle: 'Nessun modello disponibile',
       emptyDesc: 'Nessun modello di automazione disponibile su questo backend.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Non riuscito'
   },
   artifacts: {
     search: 'Cerca artefatti...',

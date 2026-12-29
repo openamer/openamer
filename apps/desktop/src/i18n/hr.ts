@@ -881,7 +881,7 @@ export const hr = defineLocale({
       moaDesc:
         'Konfiguriraj imenovane predpostavke koje se pojavljuju kao modeli pod Mixture of Agents providerom. Agregator je aktivni model - radi svaki korak petlje alata i većina troškova izvođenja naplaćuje se njegovom providerom.',
       staleAux: (count, names, provider) =>
-        `${count} pomoćni ${count === 1 ? 'zadatak' : 'zadaci'} (${names}) još se izvršava na ${provider}, ne na vašem glavnom modelu.`,
+        `${count} pomoćni ${count === 1 ? 'zadatak' : 'zadaci'} (${names}) i dalje se izvršava na ${provider}, a ne na vašem glavnom modelu.`,
       otherProviders: 'drugi provideri',
       setDefault: 'Postavi zadano',
       addPreset: 'Dodaj predpostavku',
@@ -1946,7 +1946,9 @@ Ostavi prazno za zadano ${mode}.`,
       failedLoad: 'Učitavanje predložaka nije uspjelo',
       emptyTitle: 'Nema dostupnih predložaka',
       emptyDesc: 'Na ovom pozadinskom sustavu nema dostupnih predložaka automatizacije.'
-    }
+    },
+    runOk: 'U redu',
+    runFailed: 'Neuspješno'
   },
   artifacts: {
     search: 'Pretraži artefakte...',

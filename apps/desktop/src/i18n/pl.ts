@@ -882,7 +882,7 @@ export const pl = defineLocale({
       moaDesc:
         'Skonfiguruj nazwane presety, które pojawiają się jako modele w dostawcy Mixture of Agents. Agregator jest modelem działającym — wykonuje każdy krok pętli narzędziowej, a większość kosztu przebiegu jest rozliczana u jego dostawcy.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} zadanie pomocnicze${count === 1 ? '' : 's'} (${names}) nadal działa na ${provider}, a nie na twoim głównym modelu.`,
       otherProviders: 'inni dostawcy',
       setDefault: 'Ustaw jako domyślny',
       addPreset: 'Dodaj preset',
@@ -1947,7 +1947,9 @@ Pozostaw puste, aby zachować domyślne ${mode}.`,
       failedLoad: 'Nie udało się załadować szablonów',
       emptyTitle: 'Brak dostępnych szablonów',
       emptyDesc: 'Na tym backendzie nie ma dostępnych szablonów automatyzacji.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Niepowodzenie'
   },
   artifacts: {
     search: 'Szukaj artefaktów...',

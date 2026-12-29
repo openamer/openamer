@@ -1939,7 +1939,9 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       failedLoad: 'Načtení plánů selhalo',
       emptyTitle: 'Žádné plány nejsou k dispozici',
       emptyDesc: 'Na tomto backendu nejsou k dispozici žádné plány automatizace.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Selhalo'
   },
   artifacts: {
     search: 'Hledat artefakty…',
@@ -2102,7 +2104,7 @@ Nechejte prázdné, aby se zachoval ${mode} výchozí.`,
       ageNow: 'teď',
       ageDay: 'd',
       ageHour: 'h',
-      ageMin: 'm'
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Dříve dnes',

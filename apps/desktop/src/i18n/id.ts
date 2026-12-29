@@ -1942,7 +1942,9 @@ Biarkan kosong untuk mempertahankan default ${mode}.`,
       failedLoad: 'Gagal memuat cetak biru',
       emptyTitle: 'Tidak ada cetak biru tersedia',
       emptyDesc: 'Tidak ada cetak biru otomasi yang tersedia di backend ini.'
-    }
+    },
+    runOk: 'Oke',
+    runFailed: 'Gagal'
   },
   artifacts: {
     search: 'Cari artefak...',

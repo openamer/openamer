@@ -1940,7 +1940,9 @@ Lad stå tomt for at beholde ${mode} standarden.`,
       failedLoad: 'Kunne ikke indlæse skabeloner',
       emptyTitle: 'Ingen skabeloner tilgængelige',
       emptyDesc: 'Ingen automatiseringsskabeloner er tilgængelige på denne backend.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Mislykkedes'
   },
   artifacts: {
     search: 'Søg artefakter...',

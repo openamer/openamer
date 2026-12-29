@@ -535,7 +535,7 @@ export const sk = defineLocale({
         openamer: 'Sklenené neutrálne tóny s modrými akcentmi OpenAmer',
         'openamer-2026': 'Neutrálne sivé, takmer čierne akcie, pill composer — štandard roku 2026',
         slate: 'Chladná bridlicová modrá — sústredený vývojársky motív',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Vrstvené papierové plátno, obsidiánová tma, jeden modrý signál — štandard 2027'
       },
       themeSearchPlaceholder: 'Hľadajte svoje motívy alebo na VS Code Marketplace…',
       themeMarketplaceTag: 'Z VS Code Marketplace'
@@ -884,7 +884,7 @@ export const sk = defineLocale({
       moaDesc:
         'Nastavte pomenované predvoľby, ktoré sa zobrazujú ako modely v poskytovateľovi Mixture of Agents. Agregátor je aktívny model – vykonáva každý krok slučky nástrojov a väčšina nákladov behu sa účtová jeho poskytovateľovi.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} pomocná úloha${count === 1 ? '' : 's'} (${names}) stále beží na ${provider}, nie na vašom hlavnom modeli.`,
       otherProviders: 'iné poskytovatele',
       setDefault: 'Nastaviť ako predvolené',
       addPreset: 'Pridať predvoľbu',
@@ -1948,7 +1948,9 @@ Nechajte prázdne, aby sa zachovalo predvolené ${mode}.`,
       failedLoad: 'Nepodarilo sa načítať šablóny',
       emptyTitle: 'Nie sú dostupné žiadne šablóny',
       emptyDesc: 'Na tomto backende nie sú dostupné žiadne šablóny automatizácií.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Zlyhalo'
   },
   artifacts: {
     search: 'Hľadať artefakty...',
@@ -2935,7 +2937,7 @@ Nechajte prázdne, aby sa zachovalo predvolené ${mode}.`,
       subagents: count => `${count} podagent${count === 1 ? 'subagent' : 'subagenti'}`,
       failed: count => `${count} zlyhalo`,
       running: count => `${count} beží`,
-      cron: 'Cron',
+      cron: 'Plánovač',
       openCron: 'Otvoriť cron úlohy',
       webhooks: 'Webhooky',
       openWebhooks: 'Otvoriť webhooky',
