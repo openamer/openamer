@@ -1502,6 +1502,8 @@ export interface Translations {
     showRuns: string
     hideRuns: string
     runHistory: string
+    runOk: string
+    runFailed: string
     actionsFor: (title: string) => string
     actionsTitle: string
     resume: string

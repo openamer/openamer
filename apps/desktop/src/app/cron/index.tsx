@@ -35,6 +35,7 @@ import {
   createCronJob,
   type CronDeliveryTarget,
   type CronJob,
+  type CronJobRunsResult,
   deleteCronJob,
   getAutomationBlueprints,
   getCronDeliveryTargets,
@@ -43,7 +44,6 @@ import {
   instantiateAutomationBlueprint,
   pauseCronJob,
   resumeCronJob,
-  type SessionInfo,
   triggerCronJob,
   updateCronJob
 } from '@/openamer'
@@ -672,10 +672,22 @@ function formatRunTime(seconds?: null | number): string {
   return Number.isNaN(date.valueOf()) ? '—' : date.toLocaleString()
 }
 
+function formatRunTimestamp(iso?: null | string): string {
+  if (!iso) {
+    return '—'
+  }
+
+  const date = new Date(iso)
+
+  return Number.isNaN(date.valueOf()) ? '—' : date.toLocaleString()
+}
+
 // Runs are produced by the background scheduler tick (no UI signal), so poll
 // while the panel is open + on tab re-focus so a fired run shows up within a few
 // seconds instead of waiting for a reload.
 const RUNS_POLL_INTERVAL_MS = 8000
+
+const EMPTY_CRON_RUNS: CronJobRunsResult = { executions: [], runs: [] }
 
 function CronJobRuns({
   c,
@@ -686,7 +698,7 @@ function CronJobRuns({
   jobId: string
   onOpenSession?: (sessionId: string) => void
 }) {
-  const [runs, setRuns] = useState<null | SessionInfo[]>(null)
+  const [runs, setRuns] = useState<null | CronJobRunsResult>(null)
 
   useEffect(() => {
     let cancelled = false
@@ -700,7 +712,7 @@ function CronJobRuns({
         })
         .catch(() => {
           if (!cancelled) {
-            setRuns(prev => prev ?? [])
+            setRuns(prev => prev ?? EMPTY_CRON_RUNS)
           }
         })
 
@@ -727,21 +739,25 @@ function CronJobRuns({
     }
   }, [jobId])
 
+  const sessionRuns = runs?.runs ?? []
+  const executions = runs?.executions ?? []
+  const total = sessionRuns.length + executions.length
+
   return (
     <div>
       <PanelSectionLabel className="mb-1.5">
         {c.runHistory}
-        {runs && runs.length > 0 ? ` · ${runs.length}` : ''}
+        {runs && total > 0 ? ` · ${total}` : ''}
       </PanelSectionLabel>
       {runs === null ? (
         <div className="flex items-center gap-1.5 py-1 text-xs text-muted-foreground">
           <Codicon name="loading" size="0.75rem" spinning />
         </div>
-      ) : runs.length === 0 ? (
+      ) : total === 0 ? (
         <div className="py-1 text-xs text-muted-foreground">{c.noRuns}</div>
       ) : (
         <div className="flex flex-col gap-px">
-          {runs.map(run => (
+          {sessionRuns.map(run => (
             <button
               className="row-hover flex items-center justify-between gap-3 rounded-md px-2 py-1 text-left text-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40"
               key={run.id}
@@ -753,6 +769,28 @@ function CronJobRuns({
                 {formatRunTime(run.last_active || run.started_at)}
               </span>
             </button>
+          ))}
+          {executions.map(exec => (
+            <div
+              className="flex items-center justify-between gap-3 rounded-md px-2 py-1 text-xs"
+              key={`execution-${exec.id}`}
+              title={exec.error ?? exec.status}
+            >
+              <span className="flex min-w-0 items-center gap-1.5">
+                <span
+                  aria-hidden
+                  className={`inline-block size-1.5 shrink-0 rounded-full ${
+                    exec.status === 'completed' ? 'bg-emerald-500' : 'bg-destructive'
+                  }`}
+                />
+                <span className="truncate text-foreground/85">
+                  {exec.status === 'completed' ? c.runOk : c.runFailed}
+                </span>
+              </span>
+              <span className="shrink-0 text-[0.62rem] text-muted-foreground/55 tabular-nums">
+                {formatRunTimestamp(exec.finished_at)}
+              </span>
+            </div>
           ))}
         </div>
       )}

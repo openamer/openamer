@@ -21,6 +21,9 @@ from openamer_time import now as _openamer_now
 
 EXECUTIONS_FILE = get_openamer_home().resolve() / "cron" / "executions.db"
 MAX_TERMINAL_EXECUTIONS = 1000
+#: Per-job durable history kept in ``job_run_history`` — independent of the
+#: global ring above, so a daily job still has a record the next morning.
+RUN_HISTORY_PER_JOB = 20
 _TERMINAL_STATES = ("completed", "failed", "unknown")
 _lock = threading.RLock()
 _PROCESS_ID = uuid.uuid4().hex
@@ -61,6 +64,20 @@ def _initialize_schema(conn: sqlite3.Connection) -> None:
     conn.execute(
         "CREATE INDEX IF NOT EXISTS idx_executions_status_claimed "
         "ON executions(status, claimed_at DESC, id DESC)"
+    )
+    conn.execute(
+        """CREATE TABLE IF NOT EXISTS job_run_history (
+             id INTEGER PRIMARY KEY AUTOINCREMENT,
+             job_id TEXT NOT NULL,
+             started_at TEXT,
+             finished_at TEXT NOT NULL,
+             status TEXT NOT NULL,
+             error TEXT
+           )"""
+    )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_job_run_history_job "
+        "ON job_run_history(job_id, finished_at DESC, id DESC)"
     )
 
 
@@ -158,6 +175,39 @@ def mark_execution_running(execution_id: str) -> Optional[Dict[str, Any]]:
         ).fetchone())
 
 
+def _remember_run_unlocked(conn: sqlite3.Connection, row: sqlite3.Row) -> None:
+    """Append one finished run to the per-job history and trim it.
+
+    ``executions`` is a 1000-row ring (~7 h at today's fire rate): a daily job's
+    only record is gone long before its next run. Measured 2026-12-29: the ring
+    held 09:55..16:56 while Darwin Skill AutoPatch had run at 04:01 and left no
+    row, which is also why the dashboard showed "Noch keine Ausführungen".
+    """
+    conn.execute(
+        "INSERT INTO job_run_history (job_id, started_at, finished_at, status, error) "
+        "VALUES (?, ?, ?, ?, ?)",
+        (row["job_id"], row["started_at"], row["finished_at"], row["status"], row["error"]),
+    )
+    conn.execute(
+        """DELETE FROM job_run_history WHERE job_id=? AND id NOT IN (
+             SELECT id FROM job_run_history WHERE job_id=?
+             ORDER BY finished_at DESC, id DESC LIMIT ?)""",
+        (row["job_id"], row["job_id"], RUN_HISTORY_PER_JOB),
+    )
+
+
+def list_run_history(job_id: str, limit: int = 20) -> List[Dict[str, Any]]:
+    """Newest-first durable run history for one job (survives ring rotation)."""
+    with _transaction() as conn:
+        rows = conn.execute(
+            "SELECT id, job_id, started_at, finished_at, status, error "
+            "FROM job_run_history WHERE job_id=? "
+            "ORDER BY finished_at DESC, id DESC LIMIT ?",
+            (str(job_id), max(1, min(int(limit), 100))),
+        ).fetchall()
+    return [dict(r) for r in rows]
+
+
 def finish_execution(
     execution_id: str, *, success: bool, error: Optional[str] = None,
 ) -> Optional[Dict[str, Any]]:
@@ -173,10 +223,12 @@ def finish_execution(
         )
         if cur.rowcount != 1:
             return None
-        _prune_unlocked(conn)
-        return _record(conn.execute(
+        row = conn.execute(
             "SELECT * FROM executions WHERE id=?", (execution_id,)
-        ).fetchone())
+        ).fetchone()
+        _remember_run_unlocked(conn, row)
+        _prune_unlocked(conn)
+        return _record(row)
 
 
 def recover_interrupted_executions() -> int:

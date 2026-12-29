@@ -12305,6 +12305,40 @@ async def get_cron_job(job_id: str, profile: Optional[str] = None):
     return await _run_cron_dashboard_io(_get_cron_job_sync, job_id, profile)
 
 
+def _list_cron_run_history(job_id: str, profile: Optional[str], limit: int) -> list:
+    """Durable per-job run history (cron/job_run_history) for script jobs.
+
+    ``no_agent`` script jobs never create a session, and cron/executions.db is a
+    1000-row ring (~7 h): both left the dashboard's Ausfuehrungsverlauf empty
+    for 87 of 107 enabled jobs (measured 2026-12-29). The scheduler now also
+    writes a per-job history row on every finished run.
+    """
+    import sqlite3
+
+    try:
+        _name, home = _cron_profile_home(profile)
+        db_path = Path(home) / "cron" / "executions.db"
+        if not db_path.exists():
+            return []
+        con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        try:
+            rows = con.execute(
+                "SELECT id, job_id, started_at, finished_at, status, error "
+                "FROM job_run_history WHERE job_id=? "
+                "ORDER BY finished_at DESC, id DESC LIMIT ?",
+                (job_id, limit),
+            ).fetchall()
+        finally:
+            con.close()
+    except Exception:
+        return []
+    return [
+        {"id": r[0], "job_id": r[1], "started_at": r[2],
+         "finished_at": r[3], "status": r[4], "error": r[5]}
+        for r in rows
+    ]
+
+
 def _list_cron_job_runs_sync(job_id: str, profile: Optional[str] = None, limit: int = 20):
     """Run sessions produced by a cron job, newest first.
 
@@ -12333,6 +12367,8 @@ def _list_cron_job_runs_sync(job_id: str, profile: Optional[str] = None, limit: 
     except (TypeError, ValueError):
         limit_n = 20
 
+    executions = _list_cron_run_history(canonical, selected, limit_n)
+
     db = _open_session_db_for_profile(selected)
     try:
         runs = db.list_cron_job_runs(canonical, limit=limit_n, offset=0)
@@ -12345,7 +12381,7 @@ def _list_cron_job_runs_sync(job_id: str, profile: Optional[str] = None, limit: 
             s["archived"] = bool(s.get("archived"))
             if selected:
                 s["profile"] = selected
-        return {"runs": runs, "limit": limit_n}
+        return {"runs": runs, "executions": executions, "limit": limit_n}
     finally:
         db.close()
 
