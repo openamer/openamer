@@ -1931,7 +1931,9 @@ Na'suha para u ma'usa i ${mode} yanggen tåya' pinili.`,
       failedLoad: 'Ti måpos kargå blueprint',
       emptyTitle: 'Ti i blueprint disponible',
       emptyDesc: 'Ti i automation blueprint disponible gi este na backend.'
-    }
+    },
+    runOk: 'Maolek',
+    runFailed: 'Fåhak'
   },
   artifacts: {
     search: 'Båska artifact...',

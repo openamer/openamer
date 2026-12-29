@@ -1940,7 +1940,9 @@ Leka nga njeru okusiga ya butongole ${mode}.`,
       failedLoad: 'Kiremese okutikka enteekateeka',
       emptyTitle: 'Tewali nteekateeka eriwo',
       emptyDesc: 'Tewali nteekateeka ya otomatiki eriwo ku seva eno.'
-    }
+    },
+    runOk: 'Kale',
+    runFailed: 'Kulemererwa'
   },
   artifacts: {
     search: 'Noonya ebikolebwa...',

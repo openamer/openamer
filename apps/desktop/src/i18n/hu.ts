@@ -538,7 +538,7 @@ export const hu = defineLocale({
         openamer: 'Üveges semleges színek OpenAmer kék akcentusokkal',
         'openamer-2026': 'Semleges szürkék, majdnem fekete műveletek, pill alakú szövegmező — a 2026-os standard',
         slate: 'Hideg pala-kék — fókuszált fejlesztői téma',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Rétegezett papírvászon, obszidián sötét, egy kék jelzés — a 2027-es szabvány'
       },
       themeSearchPlaceholder: 'Keresés a témáid között vagy a VS Code Marketplace-en…',
       themeMarketplaceTag: 'A VS Code Marketplace-ről'
@@ -889,7 +889,7 @@ export const hu = defineLocale({
       moaDesc:
         'Nevezett előbeállítások konfigurálása, amelyek a Mixture of Agents szolgáltató alatt modellekként jelennek meg. Az aggregátor a végrehajtó modell – az eszközhurok minden lépését lefuttatja, és a futtatási költség nagy része az ő szolgáltatójának számlázódik.',
       staleAux: (count, names, provider) =>
-        `${count} kiegészítő ${count === 1 ? 'feladat' : 'feladatok'} (${names}) továbbra is ${provider} modellen fut, nem a fő modelleden.`,
+        `${count} auxiliary ${count === 1 ? 'feladat' : 'feladatok'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'egyéb szolgáltatók',
       setDefault: 'Alapértelmezett beállítása',
       addPreset: 'Előbeállítás hozzáadása',
@@ -1959,7 +1959,9 @@ Hagyja üresen a ${mode} alapértelmezés megtartásához.`,
       failedLoad: 'Nem sikerült betölteni a tervrajzokat',
       emptyTitle: 'Nincsenek elérhető tervrajzok',
       emptyDesc: 'Ezen a háttérrendszeren nincsenek elérhető automatizálási tervrajzok.'
-    }
+    },
+    runOk: 'Rendben',
+    runFailed: 'Sikertelen'
   },
   artifacts: {
     search: 'Artefaktumok keresése...',

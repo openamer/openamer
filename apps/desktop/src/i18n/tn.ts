@@ -529,7 +529,8 @@ export const tn = defineLocale({
         'openamer-2026':
           'Maja o mantsho o a tsotlhe, ditso tse di tsotlhe ha mo, mophatisi wa pilisi — se standard sa 2026',
         slate: 'Boi e e tsotlhe ya slate — mokwalo o kgatlha mo kgatlhang',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Kanabase ya pampiri e e nang le dikarolo, bofifi jwa obsidian, letshwao le le lengwe le le tala — maemo a 2027'
       },
       themeSearchPlaceholder: 'Tshela mokwalo wa gago kapa VS Code Marketplace…',
       themeMarketplaceTag: 'Go tswa VS Code Marketplace'
@@ -660,7 +661,7 @@ export const tn = defineLocale({
       moaDesc:
         'Beeletsa mokwalo o o tsegileng o o nang le ditso tse di tota mo provider ya Mixture of Agents. Mogatlapisi ke modumo o o dirang — o tsamaya dikgato tsohle tsa loop ya tool mme bogolo jwa ntle ya tsamayiso bo billed kwa provider ya gagwe.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tiro ya tlatsetso${count === 1 ? '' : 's'} (${names}) e sa ntse e dirisiwa mo ${provider}, eseng modelo wa gago wa konokono.`,
       otherProviders: 'providers tse dingwe',
       setDefault: 'Beela se ntseha',
       addPreset: 'Tswetsa mokwalo',
@@ -1599,7 +1600,9 @@ Tlologa e le e e tlhola go boloka ya ${mode} ya motheo.`,
       failedLoad: 'Go palelwe go load blueprints',
       emptyTitle: 'Ga go na blueprints tse di utlwang',
       emptyDesc: 'Ga go na dipulaganyo tsa boitlamo tse di gona mo backend eno.'
-    }
+    },
+    runOk: 'Go siame',
+    runFailed: 'Go paletse'
   },
   rightSidebar: {
     emptyTitle: 'Se ntle',

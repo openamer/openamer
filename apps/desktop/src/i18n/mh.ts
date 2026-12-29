@@ -643,7 +643,7 @@ export const mh = defineLocale({
         openamer: 'Neutrals glass ñan accents blue in OpenAmer',
         'openamer-2026': 'Greys neitral, akshon nno-black, pill composer — standard 2026',
         slate: 'Slate blue kōl — theme nne developer',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas peba kabōkāk, marok āinwōt obsidian, juon sain būlū — standard eo an 2027'
       },
       themeSearchPlaceholder: 'Sērch theme nne ya VS Code Marketplace…',
       themeMarketplaceTag: 'Kōm OpenAmer VS Code Marketplace'
@@ -1835,7 +1835,9 @@ Jab jino juon bar juon non jolok ${mode} jeḷā.`,
       failedLoad: 'Kar jab maroñ bōk pilaen ko',
       emptyTitle: 'Ejjeḷọk pilaen',
       emptyDesc: 'Ejjeḷọk pilaen in jerbal make ilo jikin jerbal in itulik in.'
-    }
+    },
+    runOk: 'Eṃṃan',
+    runFailed: 'Jab tōprak'
   },
   install: {
     incompleteTokenTest: 'Ijirim session token ri mokaj test gateway.',

@@ -3043,7 +3043,9 @@ Sala fhasi u vhulunga ${mode} khaṱhi.`,
       failedLoad: 'Ho kundelwa u loda dziphulani',
       emptyTitle: 'A huna dziphulani dzi wanalaho',
       emptyDesc: 'A huna dziphulani dza otomesheni dzi wanalaho kha murahu wa sisiteme iyi.'
-    }
+    },
+    runOk: 'Ndi zwone',
+    runFailed: 'Zwo kundelwa'
   },
   artifacts: {
     search: 'Sosa zwithu zwo itwaho...',

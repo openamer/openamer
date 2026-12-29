@@ -1939,7 +1939,9 @@ export const ng = defineLocale({
     everyDayOfWeekAt: (day, time) => `Mỗi ${day} vào lúc ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Hàng tháng vào ngày ${dayOfMonth} lúc ${time}`,
     everyHourAt: minute => `Mỗi giờ vào lúc :${minute}`,
-    actionsFor: title => `Hành động cho ${title}`
+    actionsFor: title => `Hành động cho ${title}`,
+    runOk: 'Oke',
+    runFailed: 'Osha hulila'
   },
   artifacts: {
     search: 'Procurar artefatos...',

@@ -977,7 +977,9 @@ export const se = defineLocale({
       failedLoad: 'Blueprintat eai lohkkon',
       emptyTitle: 'Ii blueprinttaid oažžumis',
       emptyDesc: 'Ii automatihtabluprinttaid oažžumis dán backendas.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Ii lihkostuvvan'
   },
   artifacts: {
     kindImage: 'govva',

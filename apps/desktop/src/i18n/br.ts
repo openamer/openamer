@@ -533,7 +533,7 @@ export const br = defineLocale({
         openamer: 'Neutraalioù stiv gant touchou bleu OpenAmer',
         'openamer-2026': 'Grisioù neptu, oberoù tost du, kompozer pilhenn — ar standard 2026',
         slate: 'Glas ardoazh yen — tem darbarerien kreizet',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas paper gweleadet, obsidian teñval, ur signal glas — ar standard 2027'
       },
       themeSearchPlaceholder: 'Klaskit ho temoù pe VS Code Marketplace…',
       themeMarketplaceTag: 'Eus VS Code Marketplace'
@@ -1945,7 +1945,9 @@ Lezit goullo evit mirout dre ziouer ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Bep ${day} da ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Bep miz d'an deiz ${dayOfMonth} da ${time}`,
     everyHourAt: minute => `Bep eur da :${minute}`,
-    actionsFor: title => `Oberoù evit ${title}`
+    actionsFor: title => `Oberoù evit ${title}`,
+    runOk: 'Mat',
+    runFailed: "C'hwitet"
   },
   artifacts: {
     search: 'Klask artefaktoù...',

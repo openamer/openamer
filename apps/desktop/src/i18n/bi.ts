@@ -1936,7 +1936,7 @@ Litim i emti blong kipim ${mode} difolt.`,
     optional: 'Opshonal',
     promptRequired: 'Prompt i mas stap.',
     promptScheduleRequired: 'Prompt mo skedjul i mas stap.',
-    runOk: 'OK',
+    runOk: 'Oraet',
     runFailed: 'I foldaon'
   },
   artifacts: {

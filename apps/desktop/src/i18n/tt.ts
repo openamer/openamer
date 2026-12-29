@@ -1934,7 +1934,9 @@ export const tt = defineLocale({
     everyDayOfWeekAt: (day, time) => `Каждый ${day} в ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ежемесячно ${dayOfMonth} числа в ${time}`,
     everyHourAt: minute => `Каждый час в :${minute}`,
-    actionsFor: title => `Действия для ${title}`
+    actionsFor: title => `Действия для ${title}`,
+    runOk: 'Ярар',
+    runFailed: 'Уңышсыз'
   },
   artifacts: {
     search: 'Артефактларны табык...',

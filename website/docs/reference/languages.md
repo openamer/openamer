@@ -115,7 +115,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `gn` | Avañe\'ẽ | Guarani | 94% | 87% | LTR |
 | `gu` | ગુજરાતી | Gujarati | 95% | 100% | LTR |
 | `ht` | Kreyòl ayisyen | Haitian Creole | 93% | 85% | LTR |
-| `ha` | Hausa | Hausa | 93% | 95% | LTR |
+| `ha` | Hausa | Hausa | 93% | 96% | LTR |
 | `he` | עברית | Hebrew | 94% | 75% | RTL |
 | `hz` | Otjiherero | Herero | 93% | 96% | LTR |
 | `hi` | हिन्दी | Hindi | 95% | 100% | LTR |
@@ -140,7 +140,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `kk` | Қазақша | Kazakh | 94% | 100% | LTR |
 | `km` | ខ្មែរ | Khmer | 91% | 100% | LTR |
 | `ki` | Gĩkũyũ | Kikuyu | 93% | 86% | LTR |
-| `rw` | Ikinyarwanda | Kinyarwanda | 95% | 87% | LTR |
+| `rw` | Ikinyarwanda | Kinyarwanda | 95% | 88% | LTR |
 | `rn` | Ikirundi | Kirundi | 94% | 90% | LTR |
 | `kv` | Komi | Komi | 92% | 72% | LTR |
 | `kg` | Kikongo | Kongo | 95% | 99% | LTR |
@@ -224,7 +224,7 @@ Generated 2026-12-29 from the repository. RTL = right-to-left script.
 | `torbeski` | Torbeški | Torbeški | 95% | 88% | LTR |
 | `zh-hant` | 繁體中文 | Traditional Chinese | 96% | 100% | LTR |
 | `ts` | Xitsonga | Tsonga | 93% | 89% | LTR |
-| `tn` | Setswana | Tswana | 92% | 99% | LTR |
+| `tn` | Setswana | Tswana | 92% | 100% | LTR |
 | `tr` | Türkçe | Turkish | 93% | 77% | LTR |
 | `tk` | Türkmençe | Turkmen | 94% | 99% | LTR |
 | `tw` | Twi | Twi | 96% | 83% | LTR |

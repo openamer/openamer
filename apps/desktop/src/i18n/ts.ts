@@ -1379,7 +1379,9 @@ Siya ku nga ri na xilo leswaku u hlayisa xiyimiso xa ntolovelo xa ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Hi ${day} wun’wana ni wun’wana hi ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `N’hweti yin’wana ni yin’wana hi siku ${dayOfMonth} hi ${time}`,
     everyHourAt: minute => `Awara yin’wana ni yin’wana hi :${minute}`,
-    actionsFor: title => `Swiendlo swa ${title}`
+    actionsFor: title => `Swiendlo swa ${title}`,
+    runOk: 'Kulungile',
+    runFailed: 'Swi tsandzekile'
   },
   webhooks: {
     createdSecretHint: "Kopa xihundla sweswi — xi kombisiwa kan'we ntsena.",

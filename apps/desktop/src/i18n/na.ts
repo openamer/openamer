@@ -549,7 +549,7 @@ export const na = defineLocale({
         openamer: 'Glass neutral me aksen blue OpenAmer',
         'openamer-2026': 'Neutraal grey, akina-kina mal, pill composer — 2026 ka standard',
         slate: 'Cool slate blue — developer ka focused theme',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Pepa canvas e bwaidonga, obsidian eñeta, aiquen blue signal — 2027 standard'
       },
       themeSearchPlaceholder: 'Rakata nga theme ko VS Code Marketplace…',
       themeMarketplaceTag: 'Ea go VS Code Marketplace'
@@ -2636,7 +2636,9 @@ Muri i addressi long keke ${mode} defalt.`,
       failedLoad: 'Fail load blueprints',
       emptyTitle: 'Blueprints tara',
       emptyDesc: 'Automation blueprint tara longole backend-ni.'
-    }
+    },
+    runOk: 'Ebok',
+    runFailed: 'Etsa'
   },
   composer: {
     message: 'Messeji',

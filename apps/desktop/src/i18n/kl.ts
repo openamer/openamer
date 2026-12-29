@@ -1970,7 +1970,9 @@ ${mode}-p nalinginnaasumik inissitaa atorumallugu imaqartinnagu qimallugu.`,
     everyDayOfWeekAt: (day, time) => `${day} tamaasa nal. ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Qaammatit tamaasa ulloq ${dayOfMonth} nal. ${time}`,
     everyHourAt: minute => `Nal. akunneri tamaasa :${minute}`,
-    actionsFor: title => `${title}-mut iliuutsit`
+    actionsFor: title => `${title}-mut iliuutsit`,
+    runOk: 'Aap',
+    runFailed: 'Ajorpoq'
   },
   artifacts: {
     search: 'Artefaktit ujarlugit...',

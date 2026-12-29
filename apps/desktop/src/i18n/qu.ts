@@ -217,7 +217,7 @@ export const qu = defineLocale({
         openamer: "Q'illqa neutrals, OpenAmer yuraq achkaqniyuq",
         'openamer-2026': "Q'illu q'umuy, ch'imi q'ara akllay, pilla q'illaynin — 2026 llaqt'a standard",
         slate: "Q'illu slate q'illu — developerpa focusqaq themes",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Papel capas canvas, obsidiana yana, huk anqas señal — 2027 estándar'
       },
       themeSearchPlaceholder: 'Themes nispaqta utaq VS Code Marketplacepi maskay…',
       themeMarketplaceTag: 'VS Code Marketplacepi'
@@ -1789,7 +1789,7 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
     appliesToNewSessions: name => `${name} musuq llamk'ay mit'akunaqpaqmi.`,
     failedToUpdate: name => `${name} musuqchay mana atikurqanchu`,
     sortMostUsed: "Aswan llamk'achisqa",
-    sortAlpha: 'A–Z',
+    sortAlpha: 'A-manta Z-kama',
     sortMostUsedDesc: "↓ Aswan llamk'achisqa",
     sortLeastUsedAsc: "↑ Aswan pisi llamk'achisqa",
     enableAll: 'Llapan kallichiy',
@@ -2712,7 +2712,9 @@ Wayqllayta qiyarichay ${mode} default qhipaq.`,
       failedLoad: 'Ruray plankunata mana cargay atikunchu',
       emptyTitle: 'Mana ruray plan kanchu',
       emptyDesc: 'Kay backendpi mana automatizacion ruray plan kanchu.'
-    }
+    },
+    runOk: 'Allin',
+    runFailed: 'Pantay'
   },
   composer: {
     message: 'Willakuy',

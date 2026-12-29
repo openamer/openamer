@@ -520,7 +520,7 @@ export const sm = defineLocale({
         openamer: "Neutrals tioa mea ma fa'amatalaga lanume o OpenAmer",
         'openamer-2026': 'Greys tuʻatuli, actions e sosoo lalo, composer pill — tulaga 2026',
         slate: 'Slate blue malulu — theme faʻatele mo faʻalautoga',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': "Tapoleni pepa fa'apapa, uliuli obsidian, tasi le fa'ailo lanu moana — le tulaga mo le 2027"
       },
       themeSearchPlaceholder: 'Search i au themes poʻo le VS Code Marketplace…',
       themeMarketplaceTag: 'Mai le VS Code Marketplace'
@@ -1945,7 +1945,9 @@ Tuu avanoa e faaaogā ai le tulaga masani o ${mode}.`,
       'Fa\'amatalaga o taimi fa\'atulagaina, po o fuaitau e pei o le "itula ta\'itasi" po o le "Aso Gafua i le Aso Faraile i le 9 i le taeao".',
     optional: "E lē fa'amalosia",
     promptRequired: "E mana'omia se fa'atonuga.",
-    promptScheduleRequired: "E mana'omia se fa'atonuga ma se fa'asologa o taimi."
+    promptScheduleRequired: "E mana'omia se fa'atonuga ma se fa'asologa o taimi.",
+    runOk: 'Ua lelei',
+    runFailed: 'Ua le manuia'
   },
   artifacts: {
     search: "Su'u mea...",

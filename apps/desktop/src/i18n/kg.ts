@@ -1846,7 +1846,9 @@ Sima na moke mpo na kolinga ${mode} ya moke.`,
     deleteDescPrefix: 'Yayi ekufuma ',
     deleteDescSuffix: ' muna mbebe. Ekutula kusalela muna mbebe.',
     deleting: 'Kufuma...',
-    resumed: 'Cron ekutubulami'
+    resumed: 'Cron ekutubulami',
+    runOk: 'Ee',
+    runFailed: 'Kusala ve'
   },
   artifacts: {
     search: 'Sosa bima...',

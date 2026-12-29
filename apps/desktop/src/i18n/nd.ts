@@ -2332,7 +2332,9 @@ Yeka kungenalutho ukuze ugcine okumisiwe kwe-${mode}.`,
       failedLoad: 'Kwehlulekile ukulayisha amabhulephrinti',
       emptyTitle: 'Awekho amabhulephrinti akhona',
       emptyDesc: 'Awekho amabhulephrinti e-automation akhona kule backend.'
-    }
+    },
+    runOk: 'Kulungile',
+    runFailed: 'Kuhlulekile'
   },
   artifacts: {
     search: 'Sesha ama-artifact...',
@@ -3417,7 +3419,7 @@ Yeka kungenalutho ukuze ugcine okumisiwe kwe-${mode}.`,
     yoloArmed: 'I-YOLO ilungiselelwe le ngxoxo',
     yoloOff: 'I-YOLO icimiwe',
     yoloSystem: active => `I-YOLO ${active ? 'on' : 'off'} yale seshini`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Uphila kanye kuphela',
     yoloToggleFailed: 'Akukwazanga ukuguqula i-YOLO',
     profileStatus: current =>
       `Iphrofayili: ${current}. Sebenzisa /profile <name> noma isikhethi esithi "Iseshini entsha" ukuze uqale ingxoxo kwenye iphrofayili.`,

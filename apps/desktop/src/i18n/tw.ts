@@ -517,7 +517,7 @@ export const tw = defineLocale({
         openamer: 'Glass neutrals ne OpenAmer blue accents',
         'openamer-2026': 'Grey akyerɛ, akoma black nkyerɛ, pill composer — 2026 standard',
         slate: 'Slate blue akyerɛ — developer theme a nsɔhwɛfo',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Krataa a wɔasoa so kanvas, obsidian tuntum, sɛnkyerɛnne bruu baako — 2027 gyinapɛn no'
       },
       themeSearchPlaceholder: 'Hwehwɛ wo themes anaa VS Code Marketplace…',
       themeMarketplaceTag: 'Efi VS Code Marketplace'
@@ -1932,7 +1932,9 @@ Gyae mu hɔ na fa ${mode} de a wɔahyɛ ato hɔ no di dwuma.`,
     everyDayOfWeekAt: (day, time) => `${day} biara wɔ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ɔsram biara da ${dayOfMonth} wɔ ${time}`,
     everyHourAt: minute => `Dɔnhwerew biara wɔ :${minute}`,
-    actionsFor: title => `${title} ho nneyɛe`
+    actionsFor: title => `${title} ho nneyɛe`,
+    runOk: 'Yoo',
+    runFailed: 'Ɛfaa'
   },
   artifacts: {
     search: 'Hwehwɛ nneɛma...',
