@@ -1934,7 +1934,9 @@ export const os = defineLocale({
     hideRuns: 'Æххæстдзинæдтæ басакка кæнын',
     runHistory: 'Рунды хъады',
     actionsFor: title => `Дыгъдæрттæ ${title}-ы стæм`,
-    actionsTitle: 'Cron job-ы дыгъдæрттæ'
+    actionsTitle: 'Cron job-ы дыгъдæрттæ',
+    runOk: 'Хорз',
+    runFailed: 'Нæ рауад'
   },
   artifacts: {
     refreshing: 'Артефакттæ ног кæнын',

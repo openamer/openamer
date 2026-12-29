@@ -1475,7 +1475,9 @@ Tlohela e se na letho ho boloka ${mode} ya kamehla.`,
     everyDayOfWeekAt: (day, time) => `Nako e ngoe le e ngoe ea ${day} ka ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Khoeli e ngoe le e ngoe ka letsatsi ${dayOfMonth} ka ${time}`,
     everyHourAt: minute => `Hora e ngoe le e ngoe ka :${minute}`,
-    actionsFor: title => `Ditso tsa ${title}`
+    actionsFor: title => `Ditso tsa ${title}`,
+    runOk: 'Ho lokile',
+    runFailed: 'Ho hlolehile'
   },
   artifacts: {
     refreshing: 'Ho khahlisa lihlahlela',

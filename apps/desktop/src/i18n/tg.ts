@@ -1837,7 +1837,9 @@ export const tg = defineLocale({
     everyDayOfWeekAt: (day, time) => `Ҳар ${day} дар соати ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ҳар моҳ дар рӯзи ${dayOfMonth} дар соати ${time}`,
     everyHourAt: minute => `Ҳар соат дар :${minute}`,
-    actionsFor: title => `Амалҳо барои ${title}`
+    actionsFor: title => `Амалҳо барои ${title}`,
+    runOk: 'Хуб',
+    runFailed: 'Ноком шуд'
   },
   artifacts: {
     refreshing: 'Навсозӣи маводҳо',

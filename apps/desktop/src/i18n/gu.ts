@@ -1981,7 +1981,9 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     promptLabel: 'પ્રોમ્પ્ટ',
     promptPlaceholder: 'મારા અણવાંચેલા Slack થ્રેડ્સનું સારાંશ આપો અને મને ટોચના 5 ઇમેઇલ કરો...',
     frequencyLabel: 'આવર્તન',
-    deliverLabel: 'ડિલિવર કરો'
+    deliverLabel: 'ડિલિવર કરો',
+    runOk: 'બરાબર',
+    runFailed: 'નિષ્ફળ'
   },
   composer: {
     images: 'છબીઓ…',

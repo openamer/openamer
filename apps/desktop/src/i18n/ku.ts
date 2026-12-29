@@ -1676,7 +1676,9 @@ Vala bihêle da ku ${mode} binyatî bimîne.`,
     everyDayOfWeekAt: (day, time) => `Her ${day} li ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Her mehê roja ${dayOfMonth} li ${time}`,
     everyHourAt: minute => `Her saet di :${minute} de`,
-    actionsFor: title => `Kiryarên ji bo ${title}`
+    actionsFor: title => `Kiryarên ji bo ${title}`,
+    runOk: 'OK',
+    runFailed: 'Failed'
   },
   artifacts: {
     search: 'Li berheman bigere...',

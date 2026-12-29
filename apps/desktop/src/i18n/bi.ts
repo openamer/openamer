@@ -1935,7 +1935,9 @@ Litim i emti blong kipim ${mode} difolt.`,
     customHint: 'Cron expression, o ol fraes olsem "evri awa" o "ol dei blong wok long 9am".',
     optional: 'Opshonal',
     promptRequired: 'Prompt i mas stap.',
-    promptScheduleRequired: 'Prompt mo skedjul i mas stap.'
+    promptScheduleRequired: 'Prompt mo skedjul i mas stap.',
+    runOk: 'OK',
+    runFailed: 'I foldaon'
   },
   artifacts: {
     search: 'Lukim artifakt...',

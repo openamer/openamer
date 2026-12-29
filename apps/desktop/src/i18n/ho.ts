@@ -1715,7 +1715,9 @@ export const ho = defineLocale({
     failedLoad: 'Cron lala lau lala',
     failedUpdate: 'Cron lala update lau lala',
     failedTrigger: 'Cron lala trigger lau lala',
-    failedDelete: 'Cron lala hada lau lala'
+    failedDelete: 'Cron lala hada lau lala',
+    runOk: 'Okei',
+    runFailed: 'E dia vara'
   },
   artifacts: {
     search: 'I search artifacts...',

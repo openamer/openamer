@@ -1899,7 +1899,9 @@ ${mode} డిఫాల్ట్‌ను ఉంచడానికి ఖాళ�
     everyDayOfWeekAt: (day, time) => `ప్రతి ${day} ${time} సమయంలో`,
     monthlyOnDayAt: (dayOfMonth, time) => `నెలవారీగా ${dayOfMonth}వ తేదీన ${time} సమయంలో`,
     everyHourAt: minute => `ప్రతి గంటకు :${minute} సమయంలో`,
-    actionsFor: title => `${title} కోసం చర్యలు`
+    actionsFor: title => `${title} కోసం చర్యలు`,
+    runOk: 'సరే',
+    runFailed: 'విఫలమైంది'
   },
   artifacts: {
     search: 'ఆర్టిఫ్యాక్ట్‌లను శోధించండి...',

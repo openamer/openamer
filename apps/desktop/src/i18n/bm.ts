@@ -1918,7 +1918,9 @@ I k'a kura n'i b'a fɛ k'a sigi ${mode} default na.`,
     everyDayOfWeekAt: (day, time) => `Kuma-kuma ${day} ${time} na`,
     monthlyOnDayAt: (dayOfMonth, time) => `Kuma-kuma numɛrɔ ${dayOfMonth} ${time} na`,
     everyHourAt: minute => `Kuma-kuma lora-lora :${minute} na`,
-    actionsFor: title => `Action-w ${title} na`
+    actionsFor: title => `Action-w ${title} na`,
+    runOk: 'Awa',
+    runFailed: 'A man ɲɛ'
   },
   artifacts: {
     search: 'Artifakw tɔgɔ...',

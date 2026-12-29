@@ -1749,7 +1749,9 @@ export const mt = defineLocale({
     everyDayOfWeekAt: (day, time) => `Kull ${day} fl- ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Pulimali fil-jum ${dayOfMonth} fl- ${time}`,
     everyHourAt: minute => `Kull siegħa fl- :${minute}`,
-    actionsFor: title => `Azzjonijiet għal ${title}`
+    actionsFor: title => `Azzjonijiet għal ${title}`,
+    runOk: 'Tajjeb',
+    runFailed: 'Ma rnexxiex'
   },
   artifacts: {
     search: 'Fittex l-artifatti...',

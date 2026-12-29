@@ -1946,7 +1946,9 @@ export const ky = defineLocale({
     everyDayOfWeekAt: (day, time) => `Ар ${day} саат ${time}да`,
     monthlyOnDayAt: (dayOfMonth, time) => `Айына бир, ${dayOfMonth}-күнү саат ${time}да`,
     everyHourAt: minute => `Ар саат :${minute}да`,
-    actionsFor: title => `${title} үчүн аркылуулар`
+    actionsFor: title => `${title} үчүн аркылуулар`,
+    runOk: 'ОК',
+    runFailed: 'Ийгиликсиз'
   },
   artifacts: {
     search: 'Артефактілерди издөө...',
@@ -3444,7 +3446,7 @@ export const ky = defineLocale({
     skillCommandsAvailable: count => `${count} навык буйруктары жеткиликтүү.`,
     warningLine: message => `эскертуу: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} бул сессия үчүн`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Жашоо бир жолу',
     profileStatus: current =>
       `Профиль: ${current}. Башка профильде чатты баштоо үчүн /profile <name> же "Жаңы сессия" тандоочуну колдонуңуз.`,
     noProfileNamed: (target, available) => `"${target}" деген профиль жок. Жеткиликтүү: ${available}`,

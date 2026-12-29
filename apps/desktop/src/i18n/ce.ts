@@ -1933,7 +1933,9 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
       failedLoad: 'Blueprint-аш ахьяр бехкбила',
       emptyTitle: 'Blueprint-аш дац',
       emptyDesc: 'ХӀокху backend-ехь автоматизацин blueprint-аш дац'
-    }
+    },
+    runOk: 'Гӏал',
+    runFailed: 'Кхелхина'
   },
   artifacts: {
     search: 'Artifact-аш ахьяр...',
@@ -3383,7 +3385,7 @@ ${mode}-н стандартан ма-хиллара дита лууш хилар
     yoloArmed: 'YOLO хӀокху чатехь хьаьттина',
     yoloOff: 'YOLO дӀаяьккхина',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} хӀокху сессехь`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Цкъа бен ца веха',
     yoloToggleFailed: 'YOLO хийца ца таро',
     profileStatus: current =>
       `Профиль: ${current}. Кхечу профилехь чат схьабилла /profile <name> йа «Керла сесси» харжаран гӀирс леладе.`,

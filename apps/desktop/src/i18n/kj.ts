@@ -1882,7 +1882,9 @@ Shiyele shiku okukala ${mode} sha default.`,
     everyDayOfWeekAt: (day, time) => `Efiku lilika ${day} pa ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Omukalo wa efiku ${dayOfMonth} pa ${time}`,
     everyHourAt: minute => `Owoora lilika pa :${minute}`,
-    actionsFor: title => `Omalundululo ga ${title}`
+    actionsFor: title => `Omalundululo ga ${title}`,
+    runOk: 'Ee',
+    runFailed: 'Sha puka'
   },
   artifacts: {
     search: 'Konga omikanda...',

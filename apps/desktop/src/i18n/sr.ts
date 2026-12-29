@@ -1579,7 +1579,9 @@ Ostavi prazno da zadržiš podrazumevano za ${mode}.`,
     tabs: {
       jobs: 'Zadaci',
       blueprints: 'Šabloni'
-    }
+    },
+    runOk: 'U redu',
+    runFailed: 'Neuspešno'
   },
   artifacts: {
     search: 'Pretraži artefakte...',

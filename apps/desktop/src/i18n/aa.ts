@@ -1924,7 +1924,9 @@ ${mode} qimbô doorit dacrisuh, maro cab.`,
     everyDayOfWeekAt: (day, time) => `Kulli ${day} ${time}-l`,
     monthlyOnDayAt: (dayOfMonth, time) => `Kulli alsa ${dayOfMonth} ayroh ${time}-l`,
     everyHourAt: minute => `Kulli saaqata :${minute}-l`,
-    actionsFor: title => `${title}-h abnisso`
+    actionsFor: title => `${title}-h abnisso`,
+    runOk: 'Eey',
+    runFailed: 'Malfe'
   },
   artifacts: {
     search: 'Raadi sanduuqaha...',

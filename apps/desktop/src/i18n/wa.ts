@@ -1952,7 +1952,9 @@ Leyîz vude po wåde l' adroet ${mode}.`,
       failedLoad: "Dji n' a nén polou tcherdjî les planes",
       emptyTitle: 'Nole plane disponibe',
       emptyDesc: "Nole plane d' otomatixhaedje disponibe so ci cierva la."
-    }
+    },
+    runOk: "D'acoird",
+    runFailed: 'A fwait défaut'
   },
   artifacts: {
     search: 'Cweri des årtifacts...',
@@ -2288,7 +2290,7 @@ Leyîz vude po wåde l' adroet ${mode}.`,
         ask: 'Dmandî',
         assist: 'Aidî',
         followUp: 'Suivi',
-        code: 'Code',
+        code: 'Côde',
         create: 'Féî',
         edit: 'Modifî',
         learn: 'Aprî',

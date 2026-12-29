@@ -1950,7 +1950,9 @@ Leeka okuba kwagalala okuleka ${mode} nga bwe kiri.`,
     everyDayOfWeekAt: (day, time) => `Buli ${day} ku ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Buli mwezi ku lunaku ${dayOfMonth} ku ${time}`,
     everyHourAt: minute => `Buli saawa ku :${minute}`,
-    actionsFor: title => `Ebikolwa bya ${title}`
+    actionsFor: title => `Ebikolwa bya ${title}`,
+    runOk: 'Chabwino',
+    runFailed: 'Zalephera'
   },
   artifacts: {
     search: 'Tafuna zopangwa...',

@@ -1666,7 +1666,9 @@ export const nv = defineLocale({
     everyDayOfWeekAt: (day, time) => `Tʼáá ákwíí ${day} ${time}-go`,
     monthlyOnDayAt: (dayOfMonth, time) => `Tʼáá daaztsą́, jį́ ${dayOfMonth}, ${time} bikʼeh`,
     everyHourAt: minute => `Tʼáá oolkił, :${minute} bikʼeh`,
-    actionsFor: title => `${title} bínaalnish`
+    actionsFor: title => `${title} bínaalnish`,
+    runOk: 'Ákótʼé',
+    runFailed: 'Doo ályaa da'
   },
   artifacts: {
     search: 'Wóí yóó yóóltah...',

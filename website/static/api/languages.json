@@ -59,8 +59,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2926,
-        "translated_share": 0.8985
+        "strings": 2928,
+        "translated_share": 0.8986
       }
     },
     {
@@ -212,7 +212,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2691,
+        "strings": 2693,
         "translated_share": 0.9651
       }
     },
@@ -382,7 +382,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9956
       }
     },
@@ -501,7 +501,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3172,
+        "strings": 3174,
         "translated_share": 0.9909
       }
     },
@@ -518,8 +518,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2901,
-        "translated_share": 0.89
+        "strings": 2903,
+        "translated_share": 0.8901
       }
     },
     {
@@ -535,8 +535,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3174,
-        "translated_share": 0.9956
+        "strings": 3176,
+        "translated_share": 0.9959
       }
     },
     {
@@ -552,8 +552,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2840,
-        "translated_share": 0.7676
+        "strings": 2842,
+        "translated_share": 0.7678
       }
     },
     {
@@ -739,7 +739,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9965
       }
     },
@@ -807,8 +807,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2994,
-        "translated_share": 0.8467
+        "strings": 2996,
+        "translated_share": 0.8468
       }
     },
     {
@@ -858,7 +858,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3111,
+        "strings": 3113,
         "translated_share": 0.9537
       }
     },
@@ -909,7 +909,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -977,8 +977,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2205,
-        "translated_share": 0.873
+        "strings": 2207,
+        "translated_share": 0.8731
       }
     },
     {
@@ -994,7 +994,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -1096,7 +1096,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3117,
+        "strings": 3119,
         "translated_share": 0.983
       }
     },
@@ -1232,7 +1232,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3172,
+        "strings": 3174,
         "translated_share": 0.9962
       }
     },
@@ -1368,8 +1368,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 1931,
-        "translated_share": 0.9182
+        "strings": 1933,
+        "translated_share": 0.9183
       }
     },
     {
@@ -1402,7 +1402,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -1436,8 +1436,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2983,
-        "translated_share": 0.8632
+        "strings": 2985,
+        "translated_share": 0.8633
       }
     },
     {
@@ -1538,7 +1538,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3171,
+        "strings": 3173,
         "translated_share": 0.9959
       }
     },
@@ -1555,8 +1555,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3089,
-        "translated_share": 0.9081
+        "strings": 3091,
+        "translated_share": 0.9078
       }
     },
     {
@@ -1572,8 +1572,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3005,
-        "translated_share": 0.9038
+        "strings": 3007,
+        "translated_share": 0.9039
       }
     },
     {
@@ -1657,8 +1657,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2915,
-        "translated_share": 0.8199
+        "strings": 2917,
+        "translated_share": 0.82
       }
     },
     {
@@ -1674,7 +1674,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3087,
+        "strings": 3089,
         "translated_share": 0.9213
       }
     },
@@ -1691,8 +1691,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2984,
-        "translated_share": 0.8914
+        "strings": 2986,
+        "translated_share": 0.8915
       }
     },
     {
@@ -1725,7 +1725,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9959
       }
     },
@@ -1776,7 +1776,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -1793,7 +1793,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2282,
+        "strings": 2284,
         "translated_share": 0.894
       }
     },
@@ -1878,7 +1878,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -1946,7 +1946,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -2116,7 +2116,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3172,
+        "strings": 3174,
         "translated_share": 0.9905
       }
     },
@@ -2133,7 +2133,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3025,
+        "strings": 3027,
         "translated_share": 0.9035
       }
     },
@@ -2150,7 +2150,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -2388,7 +2388,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3172,
+        "strings": 3174,
         "translated_share": 0.9905
       }
     },
@@ -2694,7 +2694,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -2711,7 +2711,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9962
       }
     },
@@ -2745,7 +2745,7 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 3173,
+        "strings": 3175,
         "translated_share": 0.9959
       }
     },
@@ -3068,8 +3068,8 @@
       "desktop": {
         "catalog": true,
         "registered": true,
-        "strings": 2593,
-        "translated_share": 0.914
+        "strings": 2498,
+        "translated_share": 0.9047
       }
     },
     {

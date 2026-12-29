@@ -1810,7 +1810,9 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
       failedLoad: 'Бэлгэвчүүдийг ачаалах үйлдэл амжилтгүй боллоо',
       emptyTitle: 'Боломжит бэлгэвч байхгүй',
       emptyDesc: 'Энэхүү backend дээр автоматжуулалтын бэлгэвч байхгүй байна.'
-    }
+    },
+    runOk: 'Тийм',
+    runFailed: 'Амжилтгүй'
   },
   sidebar: {
     projects: {
@@ -3396,7 +3398,7 @@ ${mode}-н үндсэн утгыг хадгалах бол хоосон орхи
     yoloArmed: 'YOLO энэ чатад илгээгдсэн',
     yoloOff: 'YOLO илгээгдээгүй',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} энэ сессэд`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Нэг л амьдрал',
     yoloToggleFailed: 'YOLO-г шилжүүлж чадсангүй',
     profileStatus: current =>
       `Профайл: ${current}. Өөр профайлд чат эхлэхэд /profile <name> эсвэл "Шинэ сесси" сонголчийг ашиглана уу.`,

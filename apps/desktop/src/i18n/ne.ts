@@ -1933,7 +1933,9 @@ export const ne = defineLocale({
     everyDayOfWeekAt: (day, time) => `प्रति ${day} मा ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `मासिक दिन ${dayOfMonth} मा ${time}`,
     everyHourAt: minute => `प्रति घण्टा :${minute} मा`,
-    actionsFor: title => `${title} को लागि कार्यहरू`
+    actionsFor: title => `${title} को लागि कार्यहरू`,
+    runOk: 'ठीक छ',
+    runFailed: 'असफल'
   },
   artifacts: {
     search: 'आर्टिफ्याक्टहरू खोज्नुहोस्...',
@@ -2202,7 +2204,7 @@ export const ne = defineLocale({
     themeSuggestions: 'डेस्कटप थिम सुझावहरू',
     noMatchingThemes: 'मिल्ने कुनै थिम भेटिएन।',
     themeTryPre: 'प्रयास गर्नुहोस्',
-    themeTryPost: '.',
+    themeTryPost: '।',
     attachLabel: 'संलग्न गर्नुहोस्',
     files: 'फाइलहरू…',
     folder: 'फोल्डर…',

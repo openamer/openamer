@@ -1923,7 +1923,9 @@ export const iu = defineLocale({
     everyDayOfWeekAt: (day, time) => `ᑕᒪᐃᓐᓂ ${day} ${time}ᒥ`,
     monthlyOnDayAt: (dayOfMonth, time) => `ᑕᖅᑭᑕᒫᑦ ᐅᓪᓗᖓᓂ ${dayOfMonth} ${time}ᒥ`,
     everyHourAt: minute => `ᐃᑲᕐᕋᑕᒫᑦ :${minute}`,
-    actionsFor: title => `ᐱᓕᕆᔾᔪᑏᑦ ${title}ᒧᑦ`
+    actionsFor: title => `ᐱᓕᕆᔾᔪᑏᑦ ${title}ᒧᑦ`,
+    runOk: 'ᐱᐅᓯᒋᐊᖅ',
+    runFailed: 'ᐱᒃᑯᑎᓚᐅᖅᓯᒪᔪᖅ'
   },
   artifacts: {
     search: 'Artefaktit qinirniq...',

@@ -1936,7 +1936,9 @@ Deja en blanco para mantener el predeterminado de ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Cada ${day} a las ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mensual el día ${dayOfMonth} a las ${time}`,
     everyHourAt: minute => `Cada hora a las :${minute}`,
-    actionsFor: title => `Acciones para ${title}`
+    actionsFor: title => `Acciones para ${title}`,
+    runOk: 'Waliki',
+    runFailed: 'Pantjata'
   },
   artifacts: {
     search: 'Artefactoaka qillqaña...',

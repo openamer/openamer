@@ -1929,7 +1929,9 @@ Kpeghee ya ka ọ nọrọ na ${mode} default.`,
     everyDayOfWeekAt: (day, time) => `K’asa ${day} na ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ọnwa na ụbọchị ${dayOfMonth} na ${time}`,
     everyHourAt: minute => `K’asa awa na :${minute}`,
-    actionsFor: title => `Omume maka ${title}`
+    actionsFor: title => `Omume maka ${title}`,
+    runOk: 'Ọ dị mma',
+    runFailed: 'Ọ dara'
   },
   artifacts: {
     search: 'Chọọ ihe arụpụtara...',

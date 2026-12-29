@@ -1911,7 +1911,9 @@ Biutaka ga me tiko na ${mode} default.`,
     everyDayOfWeekAt: (day, time) => `Siga vata ${day} ena ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Siga vata ena siga ${dayOfMonth} ena ${time}`,
     everyHourAt: minute => `Avei na auera ena :${minute}`,
-    actionsFor: title => `Na cakacaka vei ${title}`
+    actionsFor: title => `Na cakacaka vei ${title}`,
+    runOk: 'Sa vinaka',
+    runFailed: 'Sega ni rawati'
   },
   artifacts: {
     search: 'Dauka na vakabunibuni...',

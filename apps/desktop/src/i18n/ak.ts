@@ -1923,7 +1923,9 @@ Gya hɔ kwa na ${mode} default no nka hɔ.`,
     everyDayOfWeekAt: (day, time) => `${day} biara wɔ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Bosome biara da ${dayOfMonth} wɔ ${time}`,
     everyHourAt: minute => `Dɔnhwer biara wɔ :${minute}`,
-    actionsFor: title => `Nneyɛɛ a ɛfa ${title} ho`
+    actionsFor: title => `Nneyɛɛ a ɛfa ${title} ho`,
+    runOk: 'Yoo',
+    runFailed: 'Ammɔ yie'
   },
   artifacts: {
     search: 'Hwehwɛ artifacts...',
