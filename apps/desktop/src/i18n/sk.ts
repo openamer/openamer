@@ -1283,7 +1283,7 @@ export const sk = defineLocale({
     ageDays: days => `${days} d predtým`,
     durationSeconds: seconds => `${seconds} s`,
     durationMinutes: (minutes, seconds) => `${minutes} m ${seconds} s`,
-    tokens: value => `${value} tok`
+    tokens: value => `${value} token`
   },
   commandCenter: {
     close: 'Zavrieť centrum príkazov',
@@ -1949,7 +1949,7 @@ Nechajte prázdne, aby sa zachovalo predvolené ${mode}.`,
       emptyTitle: 'Nie sú dostupné žiadne šablóny',
       emptyDesc: 'Na tomto backende nie sú dostupné žiadne šablóny automatizácií.'
     },
-    runOk: 'OK',
+    runOk: 'Dobre',
     runFailed: 'Zlyhalo'
   },
   artifacts: {

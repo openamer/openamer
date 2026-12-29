@@ -1949,7 +1949,7 @@ Lassen et eidel fir den ${mode} Standard ze behalen.`,
       emptyTitle: 'Keng Plänen disponibel',
       emptyDesc: 'Keng Automatiséierungsplänen op dësem Backend disponibel.'
     },
-    runOk: 'OK',
+    runOk: 'Alles klar',
     runFailed: 'Feeler'
   },
   artifacts: {

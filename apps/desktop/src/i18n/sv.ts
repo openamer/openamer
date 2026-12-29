@@ -633,10 +633,10 @@ export const sv = defineLocale({
       remoteDesc: 'Anslut detta skrivbordsskal till en fjärr-OpenAmer-backend.',
       remoteAuthHint:
         'Värdbaserade gateways använder OAuth eller användarnamn och lösenord; egenhostade kan använda en sessionstoken.',
-      cloudTitle: 'OpenAmer Cloud',
+      cloudTitle: 'OpenAmer moln',
       cloudDesc:
         'Logga in en gång på OpenAmer Cloud och välj bland agenterna på ditt konto – ingen URL att klistra in.',
-      cloudSignInTitle: 'OpenAmer Cloud',
+      cloudSignInTitle: 'OpenAmer moln',
       cloudSignIn: 'Logga in på OpenAmer Cloud',
       cloudSignedIn: 'Inloggad på OpenAmer Cloud',
       cloudNeedsSignIn: 'Logga in på OpenAmer Cloud för att hitta agenterna på ditt konto.',
@@ -1944,7 +1944,7 @@ Lämna tomt för att behålla ${mode} som standard.`,
       emptyTitle: 'Inga mallar tillgängliga',
       emptyDesc: 'Det finns inga automatiseringsmallar på denna serverdel.'
     },
-    runOk: 'OK',
+    runOk: 'Okej',
     runFailed: 'Misslyckades'
   },
   artifacts: {
@@ -2107,8 +2107,8 @@ Lämna tomt för att behålla ${mode} som standard.`,
       untitledChat: id => `Chatt ${id}`,
       ageNow: 'nu',
       ageDay: 'd',
-      ageHour: 'h',
-      ageMin: 'm'
+      ageHour: 't',
+      ageMin: 'min'
     },
     dateDivider: {
       today: 'Tidigare i dag',

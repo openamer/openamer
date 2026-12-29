@@ -663,7 +663,7 @@ export const pl = defineLocale({
       cloudConnectedPill: 'Połączono',
       cloudConnectedTo: name => `Połączono z ${name}.`,
       cloudAgentProvisioning: 'Przygotowywanie…',
-      cloudStatusLabel: status => `Status: ${status}`,
+      cloudStatusLabel: status => `Stan: ${status}`,
       remoteUrlTitle: 'Zdalny URL',
       remoteUrlDesc:
         'Bazowy adres URL zaplecza zdalnego pulpitu nawigacyjnego. Prefiksy ścieżek są obsługiwane, na przykład /openamer.',
@@ -1948,7 +1948,7 @@ Pozostaw puste, aby zachować domyślne ${mode}.`,
       emptyTitle: 'Brak dostępnych szablonów',
       emptyDesc: 'Na tym backendzie nie ma dostępnych szablonów automatyzacji.'
     },
-    runOk: 'OK',
+    runOk: 'Dobrze',
     runFailed: 'Niepowodzenie'
   },
   artifacts: {

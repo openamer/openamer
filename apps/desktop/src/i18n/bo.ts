@@ -2500,7 +2500,7 @@ ${mode} ཡི་སོར་བཞག་རྒྱུན་འཁྱོངས་
           title: 'ལན་གྱི་མ་ལེབ་བཟོ་བཅོས།'
         },
         'define-boundaries': {
-          body: 'Remember these rules for this project: always [do this], never [do that]. Apply them without asking again.',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'བྱེད་དགོས་པ་དང་མ་བྱེད་དགོས་པ་གཏན་འགོག་གྱིས།'
         },
         'remember-context': {

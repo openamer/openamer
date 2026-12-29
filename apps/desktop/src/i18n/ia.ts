@@ -2178,7 +2178,9 @@ Lassa vacu pro conservar le default de ${mode}.`,
       failedLoad: 'Fallite cargar planos',
       emptyTitle: 'Nulle planos disponibile',
       emptyDesc: 'Nulle planos de automatisation es disponibile in iste backend.'
-    }
+    },
+    runOk: 'Bene',
+    runFailed: 'Fallite'
   },
   artifacts: {
     search: 'Recercar artefactos...',

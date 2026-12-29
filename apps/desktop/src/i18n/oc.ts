@@ -3280,7 +3280,7 @@ Daissatz void per gardar la valor per defaut de ${mode}.`,
       },
       prefixes: {
         browser: 'Navegador',
-        web: 'Web'
+        web: 'Ret'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,

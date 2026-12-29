@@ -1515,7 +1515,7 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       emptyTitle: 'Ingen blåkopiar tilgjengelege',
       emptyDesc: 'Ingen automatiseringsblåkopiar er tilgjengelege på denne bakenden.'
     },
-    runOk: 'OK',
+    runOk: 'Greitt',
     runFailed: 'Mislykka'
   },
   install: {

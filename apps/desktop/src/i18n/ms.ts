@@ -1948,7 +1948,7 @@ Biarkan kosong untuk mengekalkan lalai ${mode}.`,
       emptyTitle: 'Tiada cetak biru tersedia',
       emptyDesc: 'Tiada cetak biru automasi tersedia pada bahagian belakang ini.'
     },
-    runOk: 'OK',
+    runOk: 'Baik',
     runFailed: 'Gagal'
   },
   artifacts: {
