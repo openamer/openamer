@@ -44,9 +44,13 @@ def main() -> int:
     ensure_s = time.perf_counter() - t0
 
     rows = er.load_episodes()
+    # A mixed store is indexed at the query dim only (measured 2026-12-28:
+    # 852 x 384 + 6457 x 768). rank() skips the other rows by design, so the
+    # reference list is the same subset the index holds (#855).
+    rows = [r for r in rows if len(r.get("embedding") or ()) == dim]
     fails = 0
     if n != len(rows):
-        print(f"FAIL index rows {n} != store rows {len(rows)}")
+        print(f"FAIL index rows {n} != store rows of dim {dim} ({len(rows)})")
         fails += 1
 
     max_score_diff = 0.0
@@ -76,7 +80,7 @@ def main() -> int:
 
     # -- speed --------------------------------------------------------------
     def py_path(q):
-        return er.rank(q, er.load_episodes(), K)
+        return er.rank(q, rows, K)
 
     def nat_path(q):
         return er._native_rank(q, K)

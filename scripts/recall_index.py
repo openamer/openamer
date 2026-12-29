@@ -12,7 +12,7 @@ Layout under `memory/recall_index/`:
     meta.bin    n * 16 bytes: text_off u32, text_len u32, ts_off u32,
                 ts_len u16, kind_len u16        (offsets into blob.bin)
     blob.bin    per row: [text utf8][ts utf8][kind utf8]
-    state.json  {"version", "dim", "n", "store_size"}
+    state.json  {"version", "dim", "n", "store_size", "skipped"}
 
 The store is append-only, so `ensure()` only parses the bytes appended since the
 last build; a shrunk or corrupt index triggers a full rebuild.
@@ -39,6 +39,38 @@ BLOB = IDX / "blob.bin"
 STATE = IDX / "state.json"
 
 VERSION = 1
+
+
+def _query_dim() -> int:
+    """The dim `episode_recall._native_rank` embeds its query with.
+
+    The native ranker compares `embed(query)` against the index, so an index
+    in any other dim makes every native call return None. Imported lazily and
+    defensively — this module stays pure index I/O and must work without the
+    embeddings module available.
+    """
+    try:
+        import embeddings
+        return int(embeddings.EMBED_DIM)
+    except Exception:
+        return 0
+
+
+def _index_dim(rows: list[dict]) -> int:
+    """The dim to index: the query dim when the store carries it.
+
+    The first row used to win (`len(rows[0]["embedding"])`), so a mixed store
+    — measured 2026-12-28 on the live laptop: 7309 episodes = 852 x 384 +
+    6457 x 768, oldest rows 768 — built a 768-dim index that `_native_rank`
+    could never query, then crashed on the first 384-dim row (#855). Index
+    the dim `embed()` actually produces; `_append` skips foreign-dim rows.
+    """
+    qdim = _query_dim()
+    if qdim:
+        for row in rows:
+            if len(row["embedding"]) == qdim:
+                return qdim
+    return len(rows[0]["embedding"])
 
 
 def _iter_rows(start: int = 0):
@@ -73,11 +105,18 @@ def _iter_rows(start: int = 0):
 def _append(rows: list[dict], state: dict) -> None:
     dim = state["dim"]
     blob_off = BLOB.stat().st_size if BLOB.exists() else 0
+    appended = 0
+    skipped = 0
     with VEC.open("ab") as vf, META.open("ab") as mf, BLOB.open("ab") as bf:
         for row in rows:
             emb = row["embedding"]
             if len(emb) != dim:
-                raise ValueError(f"embedding dim {len(emb)} != index dim {dim}")
+                # A vector from another embedding space cannot be compared
+                # with the query. Raising here half-wrote the index and left
+                # a rebuild loop (#855); skip the row the same way rank()
+                # already does on the Python path.
+                skipped += 1
+                continue
             vf.write(struct.pack(f"<{dim}d", *emb))
             text = row.get("text", "").encode("utf-8")
             ts = row.get("ts", "").encode("utf-8")
@@ -91,7 +130,9 @@ def _append(rows: list[dict], state: dict) -> None:
             bf.write(kind)
             blob_off += len(kind)
             mf.write(struct.pack("<IIIHH", t_off, len(text), ts_off, len(ts), len(kind)))
-    state["n"] += len(rows)
+            appended += 1
+    state["n"] += appended
+    state["skipped"] = state.get("skipped", 0) + skipped
     state["store_size"] = EPISODES.stat().st_size
     STATE.write_text(json.dumps(state), encoding="utf-8")
 
@@ -104,10 +145,10 @@ def build() -> tuple[int, int]:
     rows, _ = _iter_rows(0)
     if not rows:
         raise SystemExit("episode store has no usable rows")
-    dim = len(rows[0]["embedding"])
+    dim = _index_dim(rows)
     for p in (VEC, META, BLOB):
         p.write_bytes(b"")
-    state = {"version": VERSION, "dim": dim, "n": 0, "store_size": 0}
+    state = {"version": VERSION, "dim": dim, "n": 0, "store_size": 0, "skipped": 0}
     STATE.write_text(json.dumps(state), encoding="utf-8")
     _append(rows, state)
     return state["n"], dim
@@ -145,6 +186,12 @@ def ensure() -> tuple[int, int]:
     if not first_ok:
         return build()
     if rows:
+        qdim = _query_dim()
+        if qdim and state["dim"] != qdim and any(
+                len(r["embedding"]) == qdim for r in rows):
+            # The query dim showed up in the newly appended rows while the
+            # index was built for another one — rebuild so it gets indexed.
+            return build()
         _append(rows, state)
     else:
         state["store_size"] = cur
