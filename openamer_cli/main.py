@@ -5898,6 +5898,71 @@ def _staged_desktop_updater_path() -> Path:
     return Path(home) / name
 
 
+
+_RELEASE_DOWNLOAD_BASE = "https://github.com/openamer/openamer/releases/download"
+
+
+def _release_tag_for_version(version: str) -> str:
+    """The ``vYYMMDD`` release tag for a ``YYYY.MM.DD`` version string."""
+    parts = version.strip().split(".")
+    if len(parts) != 3:
+        return ""
+    try:
+        year, month, day = (int(p) for p in parts)
+    except ValueError:
+        return ""
+
+    return f"v{year % 100:02d}{month:02d}{day:02d}"
+
+
+def _download_staged_desktop_updater(dest: Path) -> bool:
+    """Fetch the setup-window binary from this version's GitHub release.
+
+    The release publishes it as ``OpenAmer-Setup-<yymmdd>-win-x64.exe``. This
+    is the path for a machine without the Rust toolchain (a plain CLI install)
+    where the local cargo build cannot run - the staged updater only has to
+    exist, and the release copy is the same build the installer ships.
+    """
+    try:
+        from openamer_cli import __version__ as version
+    except Exception:
+        return False
+
+    tag = _release_tag_for_version(version)
+    if not tag:
+        return False
+
+    asset = f"OpenAmer-Setup-{tag[1:]}-win-x64.exe"
+    url = f"{_RELEASE_DOWNLOAD_BASE}/{tag}/{asset}"
+    tmp = dest.with_name(dest.name + ".download")
+    try:
+        import urllib.request
+
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with urllib.request.urlopen(url, timeout=120) as response, open(tmp, "wb") as handle:
+            while True:
+                chunk = response.read(1 << 16)
+                if not chunk:
+                    break
+                handle.write(chunk)
+        if tmp.stat().st_size < 1_000_000:
+            # A 404/HTML page is not a PE binary.
+            tmp.unlink(missing_ok=True)
+
+            return False
+        tmp.replace(dest)
+
+        return True
+    except Exception as exc:
+        logger.debug("Could not download the staged desktop updater from %s: %s", url, exc)
+        try:
+            tmp.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+        return False
+
+
 def _ensure_staged_desktop_updater(project_root: Path) -> None:
     """Stage OPENAMER_HOME/openamer-setup.exe when a Windows desktop build finds it missing.
 
@@ -5918,6 +5983,11 @@ def _ensure_staged_desktop_updater(project_root: Path) -> None:
 
     staged = _staged_desktop_updater_path()
     if staged.is_file():
+        return
+
+    if _download_staged_desktop_updater(staged):
+        print(f"✓ Staged desktop updater from the GitHub release: {staged} ({staged.stat().st_size} bytes)")
+
         return
 
     installer_dir = project_root / "apps" / "bootstrap-installer"

@@ -6,21 +6,34 @@ desktop (loader-swap / ``openamer desktop --build-only``) never runs the Tauri
 installer that copies itself into OPENAMER_HOME, so resolveUpdaterBinary()
 (a plain fileExists) returned null.
 
-``_ensure_staged_desktop_updater`` builds the setup window once and stages the
-copy; it must stay best-effort so a missing toolchain never fails a good build.
+``_ensure_staged_desktop_updater`` stages the setup window: the GitHub release
+copy first (works without a Rust toolchain), the local cargo build otherwise.
+It must stay best-effort so a missing toolchain never fails a good build.
 """
 
 from __future__ import annotations
 
+import io
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 
 def _cli_main():
     from openamer_cli import main as cli_main
 
     return cli_main
+
+
+@pytest.fixture(autouse=True)
+def _no_release_download(request, monkeypatch):
+    """Keep the stage helper offline; the download path has its own tests."""
+    if "download" in request.node.name:
+        return
+    cli = _cli_main()
+    monkeypatch.setattr(cli, "_download_staged_desktop_updater", lambda dest: False)
 
 
 def _fake_project(tmp_path: Path) -> Path:
@@ -39,6 +52,20 @@ def _windows_home(tmp_path: Path, monkeypatch) -> Path:
     monkeypatch.setenv("OPENAMER_HOME", str(home))
     monkeypatch.setattr(sys, "platform", "win32")
     return home
+
+
+class _FakeResponse:
+    def __init__(self, payload: bytes) -> None:
+        self._buf = io.BytesIO(payload)
+
+    def read(self, n: int = -1) -> bytes:
+        return self._buf.read(n)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
 
 
 def test_non_windows_is_a_noop(tmp_path, monkeypatch):
@@ -62,6 +89,63 @@ def test_existing_staged_binary_is_left_alone(tmp_path, monkeypatch):
     cli._ensure_staged_desktop_updater(_fake_project(tmp_path))
 
     assert calls == []
+
+
+def test_release_tag_from_version():
+    cli = _cli_main()
+
+    assert cli._release_tag_for_version("2026.12.29") == "v261229"
+    assert cli._release_tag_for_version("2027.01.05") == "v270105"
+    assert cli._release_tag_for_version("nonsense") == ""
+
+
+def test_download_stages_the_release_binary(tmp_path, monkeypatch):
+    cli = _cli_main()
+    import urllib.request
+
+    seen = {}
+
+    def fake_urlopen(url, timeout=0):
+        seen["url"] = url
+        return _FakeResponse(b"MZ" + b"\0" * 1_000_100)
+
+    monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
+    dest = tmp_path / "home" / "openamer-setup.exe"
+
+    assert cli._download_staged_desktop_updater(dest) is True
+    assert dest.is_file()
+    assert seen["url"].endswith("/releases/download/v261229/OpenAmer-Setup-261229-win-x64.exe")
+
+
+def test_download_rejects_a_tiny_error_page(tmp_path, monkeypatch):
+    cli = _cli_main()
+    import urllib.request
+
+    monkeypatch.setattr(
+        urllib.request, "urlopen", lambda url, timeout=0: _FakeResponse(b"<html>404</html>")
+    )
+    dest = tmp_path / "home" / "openamer-setup.exe"
+
+    assert cli._download_staged_desktop_updater(dest) is False
+    assert not dest.exists()
+
+
+def test_release_download_beats_the_cargo_build(tmp_path, monkeypatch):
+    cli = _cli_main()
+    home = _windows_home(tmp_path, monkeypatch)
+    project = _fake_project(tmp_path)
+    called = []
+    monkeypatch.setattr(cli.subprocess, "run", lambda *a, **k: called.append(a))
+    monkeypatch.setattr(
+        cli,
+        "_download_staged_desktop_updater",
+        lambda dest: (dest.write_bytes(b"MZ-gh"), True)[1],
+    )
+
+    cli._ensure_staged_desktop_updater(project)
+
+    assert (home / "openamer-setup.exe").read_bytes() == b"MZ-gh"
+    assert called == []
 
 
 def test_missing_cargo_warns_instead_of_raising(tmp_path, monkeypatch, capsys):
