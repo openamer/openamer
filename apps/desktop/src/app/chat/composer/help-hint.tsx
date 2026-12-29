@@ -59,7 +59,15 @@ function HintGroup({ children, title }: { children: ReactNode; title: string }) 
 }
 
 /** Slash command + one-line description. `mono` marks the command itself. */
-function CommandRow({ description, keyLabel, mono = false }: { description: string; keyLabel: string; mono?: boolean }) {
+function CommandRow({
+  description,
+  keyLabel,
+  mono = false
+}: {
+  description: string
+  keyLabel: string
+  mono?: boolean
+}) {
   return (
     <div className="flex min-w-0 items-baseline gap-2 rounded-md px-2.5 py-1 text-xs">
       <span
