@@ -2847,7 +2847,7 @@ export const zhHant = defineLocale({
       restart: '重新啟動',
       update: '更新',
       updateInProgress: '更新中',
-      commitsBehind: (count, branch) => `${count} 提交${count === 1 ? '提交' : '提交'} 落後於 ${branch}`,
+      commitsBehind: (count, branch) => `${count} 提交 落後於 ${branch}`,
       desktopVersion: version => `OpenAmer 桌面版 v${version}`,
       backendVersion: version => `後端 v${version}`,
       clientLabel: version => `用戶端 v${version}`,

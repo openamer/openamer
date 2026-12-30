@@ -103,6 +103,16 @@ def test_download_stages_the_release_binary(tmp_path, monkeypatch):
     cli = _cli_main()
     import urllib.request
 
+    from openamer_cli import __version__ as version
+
+    # The expected URL is derived from the package version instead of a literal
+    # date. The literal ("v261229") went stale the hour 2026.12.30 was bumped
+    # in and turned this test red on the daily release commit, which blocked
+    # the release pipeline for the whole day (CI run 52659779808, 2026-12-30).
+    year, month, day = (int(p) for p in version.split("."))
+    stamp = f"{year % 100:02d}{month:02d}{day:02d}"
+    expected = f"/releases/download/v{stamp}/OpenAmer-Setup-{stamp}-win-x64.exe"
+
     seen = {}
 
     def fake_urlopen(url, timeout=0):
@@ -114,7 +124,7 @@ def test_download_stages_the_release_binary(tmp_path, monkeypatch):
 
     assert cli._download_staged_desktop_updater(dest) is True
     assert dest.is_file()
-    assert seen["url"].endswith("/releases/download/v261229/OpenAmer-Setup-261229-win-x64.exe")
+    assert seen["url"].endswith(expected), seen["url"]
 
 
 def test_download_rejects_a_tiny_error_page(tmp_path, monkeypatch):
