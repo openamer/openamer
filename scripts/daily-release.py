@@ -17,6 +17,7 @@ Usage:
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -105,6 +106,151 @@ def release_action(tag_exists: bool, version_in_files: str, date_str: str) -> st
         return "create"
 
     return "noop" if version_in_files.strip() == date_str else "repair"
+
+
+def repoint_needed(
+    ci_state: str, tag_sha: str, main_sha: str, version_in_files: str, date_str: str
+) -> bool:
+    """Whether today's tag has to move onto main HEAD before anything is built.
+
+    Pure, so the rule is testable without git/gh.
+
+    Measured 2026-12-30: the daily release tagged its own bump commit
+    (ed2d10129), CI on that commit failed on two unrelated test failures, and
+    ``verify-release-source`` refused to upload — v261230 shipped with 0 assets.
+    The fix for the red tests landed on main 90 minutes later (#883), but the
+    tag never moved: ``release_action`` sees "tag exists, version matches" and
+    answers ``noop`` on every later run, so the gate stays red forever and the
+    release stays empty for good (v261228 was lost the same way).
+
+    The rule: only when this tag's commit cannot pass CI (``red``/``missing``)
+    and main HEAD is a DIFFERENT commit that already carries the same version
+    (so the tag still names today's build, not yesterday's) does the tag move.
+    ``pass`` never moves, ``pending`` never moves, an unreadable CI state
+    (``unknown``) never moves, and a main HEAD without today's version never
+    moves.
+    """
+    if ci_state not in ("red", "missing"):
+        return False
+    if not tag_sha or not main_sha or tag_sha.strip().lower() == main_sha.strip().lower():
+        return False
+    return version_in_files.strip() == date_str
+
+
+def _gh_json(*args: str) -> object | None:
+    """Run `gh api ...` and parse the JSON answer, or None on any failure."""
+    proc = subprocess.run(
+        ["gh", *args], cwd=REPO_ROOT, capture_output=True, text=True,
+        encoding="utf-8", errors="replace",
+    )
+    if proc.returncode != 0:
+        print(f"gh api {' '.join(args[:3])} failed: "
+              f"{(proc.stderr or proc.stdout).strip()[:300]}")
+        return None
+    try:
+        return json.loads(proc.stdout or "null")
+    except json.JSONDecodeError as exc:
+        print(f"gh api returned non-JSON: {exc}")
+        return None
+
+
+def _repo_slug() -> str:
+    return os.environ.get("GITHUB_REPOSITORY", "openamer/openamer")
+
+
+def resolve_tag_commit_api(repo: str, tag: str) -> str:
+    """Commit sha a tag names, dereferencing an annotated tag object."""
+    ref = _gh_json("api", f"repos/{repo}/git/ref/tags/{tag}")
+    if not isinstance(ref, dict):
+        return ""
+    obj = ref.get("object") or {}
+    sha = str(obj.get("sha") or "")
+    if obj.get("type") == "tag":
+        annotated = _gh_json("api", f"repos/{repo}/git/tags/{sha}")
+        if isinstance(annotated, dict):
+            inner = annotated.get("object") or {}
+            return str(inner.get("sha") or "")
+    return sha
+
+
+def ci_state_for_commit(repo: str, sha: str) -> str:
+    """This repository's CI verdict for one commit: pass/red/pending/missing.
+
+    Returns ``unknown`` when the runs cannot be read at all (no token, rate
+    limit, API hiccup) — the caller must not read that as "red".
+    """
+    from openamer_cli.release_provenance import evaluate_ci
+
+    payload = _gh_json(
+        "api",
+        f"repos/{repo}/actions/workflows/ci.yml/runs?head_sha={sha}&per_page=50",
+    )
+    if not isinstance(payload, dict):
+        return "unknown"
+    runs = payload.get("workflow_runs") or []
+    return evaluate_ci(runs, sha).state
+
+
+def repoint_tag_if_ci_red(tag: str) -> int:
+    """Move today's tag off a commit CI cannot pass, onto main HEAD.
+
+    Never touches the tag when its commit is green, still running, or when
+    main HEAD does not carry today's version (see repoint_needed). The tag is
+    re-created as an annotated tag object with the same message the release
+    wrote, then the ref is force-updated and read back.
+    """
+    repo = _repo_slug()
+    tag_sha = resolve_tag_commit_api(repo, tag)
+    if not tag_sha:
+        print(f"repoint: could not resolve {tag} to a commit; leaving it alone")
+        return 0
+
+    state = ci_state_for_commit(repo, tag_sha)
+    if state == "unknown":
+        print(f"repoint: CI state of {tag_sha[:9]} is unreadable; leaving {tag} alone")
+        return 0
+
+    if state == "pass":
+        print(f"repoint: {tag} on {tag_sha[:9]} already has green CI")
+        return 0
+
+    # origin/main is what every install will pull next; today's version must
+    # already be on it, otherwise moving the tag would ship the wrong build.
+    git("fetch", "origin", "main")
+    main_sha = git("rev-parse", "origin/main").stdout.strip()
+    if not repoint_needed(state, tag_sha, main_sha, current_version(), today_date_str()):
+        print(f"repoint: {tag} stays on {tag_sha[:9]} "
+              f"(CI {state}, main {main_sha[:9]}, version {current_version()})")
+        return 0
+
+    message = f"OpenAmer daily release v{tag[1:]}"
+    created = _gh_json(
+        "api", "-X", "POST", f"repos/{repo}/git/tags",
+        "-f", f"tag={tag}", "-f", f"message={message}",
+        "-f", f"object={main_sha}", "-f", "type=commit",
+    )
+    new_obj = str((created or {}).get("sha") or "") if isinstance(created, dict) else ""
+    if not new_obj:
+        print(f"repoint: could not create a tag object for {tag} -> {main_sha[:9]}")
+        return 1
+
+    patched = _gh_json(
+        "api", "-X", "PATCH", f"repos/{repo}/git/refs/tags/{tag}",
+        "-f", f"sha={new_obj}", "-F", "force=true",
+    )
+    if not isinstance(patched, dict) or not patched.get("object"):
+        print(f"repoint: could not move {tag} to {main_sha[:9]}")
+        return 1
+
+    # Read back: a tag that did not actually move must not look repaired.
+    readback = resolve_tag_commit_api(repo, tag)
+    if readback.strip().lower() != main_sha.strip().lower():
+        print(f"repoint: {tag} reads back as {readback[:9]}, expected {main_sha[:9]}")
+        return 1
+
+    print(f"repoint: {tag} moved {tag_sha[:9]} (CI {state}) -> {readback[:9]} "
+          f"(main HEAD, version {current_version()})")
+    return 0
 
 
 def repair_version_drift(tag: str, date_str: str) -> int:
@@ -334,6 +480,15 @@ def main() -> int:
 
     if action == "noop":
         print(f"Tag {tag} already exists and the version files say {date_str} — nothing to do.")
+
+        # Today's release exists, but that is not enough: its tag may sit on a
+        # commit CI rejected (measured 2026-12-30 — v261230 shipped 0 assets
+        # because verify-release-source refuses to build a red commit, and the
+        # idempotent no-op kept the tag there on every later run). Move it onto
+        # today's main HEAD when — and only when — that commit is a different
+        # one carrying the same version and the tag's commit cannot pass CI.
+        if args.publish:
+            return repoint_tag_if_ci_red(tag)
         return 0
 
     if not args.publish:
