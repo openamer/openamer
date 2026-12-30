@@ -1659,7 +1659,9 @@ export const my = defineLocale({
     everyDayOfWeekAt: (day, time) => `${day} တိုင်း ${time} တွင်`,
     monthlyOnDayAt: (dayOfMonth, time) => `လစဉ် ရက် ${dayOfMonth} ${time} တွင်`,
     everyHourAt: minute => `နာရီတိုင်း :${minute} တွင်`,
-    actionsFor: title => `${title} အတွက် လုပ်ဆောင်ချက်များ`
+    actionsFor: title => `${title} အတွက် လုပ်ဆောင်ချက်များ`,
+    runOk: 'အိုကေ',
+    runFailed: 'မအောင်မြင်ပါ'
   },
   artifacts: {
     search: 'အနုပ်အရာများကို ရှာဖွေရန်...',

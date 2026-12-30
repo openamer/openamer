@@ -530,7 +530,7 @@ export const ee = defineLocale({
         openamer: 'Glass neutrals kple OpenAmer blue accents',
         'openamer-2026': 'Greyvɔvɔ, dzesi si le didi me, pill composer — standard si ƒe 2026',
         slate: 'Slate blue si vɔvɔ — theme na developer-wo',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Wɔti kɔva ɖoɖo, obsidian viviti, dzesi blɔ ɖeka — 2027 ƒe dzidzenu'
       },
       themeSearchPlaceholder: 'Lolo wò theme-wo alo VS Code Marketplace…',
       themeMarketplaceTag: 'Efɔ nu tso VS Code Marketplace'
@@ -1927,7 +1927,9 @@ Jäta tühjaks, et hoida ${mode} vaikimisi.`,
     everyDayOfWeekAt: (day, time) => `Iga ${day} kell ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Kuus päeval ${dayOfMonth} kell ${time}`,
     everyHourAt: minute => `Iga tund :${minute}`,
-    actionsFor: title => `Tegevused ${title} jaoks`
+    actionsFor: title => `Tegevused ${title} jaoks`,
+    runOk: 'Ɛnɔ',
+    runFailed: 'Edo kpo'
   },
   artifacts: {
     search: 'Di nuwɔwɔwo...',

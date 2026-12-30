@@ -466,7 +466,7 @@ export const mg = defineLocale({
         openamer: 'Neutrale maitso kristaly misy fanamarihana manga OpenAmer',
         'openamer-2026': 'Volondavenona tsy miandany, hetsika saika mainty, mpandrafitra pilina — ny fenitra 2026',
         slate: "Manga slate mangatsiaka — lohahevitra ho an'ny mpamorona mifantoka",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Canvas taratasy misy sosona, mainty obsidiana, famantarana manga iray — ny fenitra 2027'
       },
       themeSearchPlaceholder: 'Karohy ny lohahevitrao na ny VS Code Marketplace…',
       themeMarketplaceTag: "Avy amin'ny VS Code Marketplace"
@@ -1946,7 +1946,9 @@ export const mg = defineLocale({
     failedUpdate: 'Tsy afaka nanavao asa Cron',
     failedTrigger: 'Tsy afaka nandefa asa Cron',
     failedDelete: 'Tsy afaka namafa asa Cron',
-    failedSave: 'Tsy afaka nitahiry asa Cron'
+    failedSave: 'Tsy afaka nitahiry asa Cron',
+    runOk: 'Eny',
+    runFailed: 'Tsy nahomby'
   },
   artifacts: {
     search: 'Hikaroka artifacts...',

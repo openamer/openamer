@@ -384,7 +384,7 @@ export const ht = defineLocale({
         openamer: 'Neutre vè ak aksan ble OpenAmer',
         'openamer-2026': 'Gri net, aksyon prèske nwa, konpozitè an fòm pil — estanda 2026 la',
         slate: 'Ble adwaz fre — tèm devlopè konsantre',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanva papye an kouch, nwa obsidyen, yon sèl siyal ble — estanda 2027 la'
       },
       themeSearchPlaceholder: 'Chèche nan tèm ou yo oswa nan VS Code Marketplace…',
       themeMarketplaceTag: 'Soti nan VS Code Marketplace'
@@ -1550,7 +1550,7 @@ export const ht = defineLocale({
         learn: 'Aprann',
         optimize: 'Rann pi efikas',
         personalize: 'Pèsonalize',
-        prepare: 'Prepare',
+        prepare: 'Pare',
         troubleshoot: 'Depanaj'
       },
       prompts: {
@@ -3203,7 +3203,9 @@ Lè ou kite li vid, rete ak default ${mode}.`,
       failedLoad: 'Echè kargantize plannen',
       emptyTitle: 'Pa gen plannen',
       emptyDesc: 'Pa gen plannen awtomat dispozib sou serveur sa a.'
-    }
+    },
+    runOk: 'Dakor',
+    runFailed: 'Echwe'
   },
   artifacts: {
     search: 'Chèche artefakt...',

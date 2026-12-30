@@ -1935,7 +1935,9 @@ export const as = defineLocale({
     everyDayOfWeekAt: (day, time) => `প্ৰতি ${day}ত ${time}ত`,
     monthlyOnDayAt: (dayOfMonth, time) => `মাসিক দিন ${dayOfMonth}ত ${time}ত`,
     everyHourAt: minute => `প্ৰতি ঘণ্টাত :${minute}ত`,
-    actionsFor: title => `${title}ৰ বাবে কাৰ্য্য`
+    actionsFor: title => `${title}ৰ বাবে কাৰ্য্য`,
+    runOk: 'ঠিক আছে',
+    runFailed: 'ব্যৰ্থ হৈছে'
   },
   artifacts: {
     search: 'আৰ্টিফেক্টসমূহ সন্ধান কৰক...',

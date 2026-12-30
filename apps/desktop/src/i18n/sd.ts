@@ -812,7 +812,9 @@ export const sd = defineLocale({
       failedLoad: 'بلُوپرنٽس لوڊ ڪرڻ ۾ ناڪام',
       emptyTitle: 'ڪوبه بلُوپرنٽ موجود ناهي',
       emptyDesc: 'هن بیک اينڊ تي ڪو خودڪار بلُوپرنٽ موجود ناهي.'
-    }
+    },
+    runOk: 'ٺيڪ',
+    runFailed: 'ناڪام'
   },
   artifacts: {
     refreshing: 'آرٽي فاڪٽس تازه ڪرڻ',
@@ -2515,7 +2517,7 @@ export const sd = defineLocale({
         openamer: 'شيشي جهڙا غيرجانبدار رنگ OpenAmer جي نيري رنگ سان',
         'openamer-2026': 'نیوٽرل گری، نیئر-بلیک ایکشنز، گولی شکل کمپوزر — 2026 جو معیار',
         slate: 'ٻریل بلو — ڊولپلائیئر لاءِ ڊوائیپر ٿیم',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'پرتون پرتون ڪاغذڪينواس، اوبسڊين اونداهو، هڪ نيرو اشارو — 2027 جو معيار'
       },
       themeSearchPlaceholder: 'پنهنجو ٿیم يا VS Code Marketplace ڳوليو…',
       themeMarketplaceTag: 'VS Code Marketplace مان'

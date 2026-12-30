@@ -878,7 +878,7 @@ export const bs = defineLocale({
       moaDesc:
         'Konfiguriraj imenovane presete koji se pojavljuju kao modeli pod providerom Mixture of Agents. Agregator je aktivni model — pokreće svaki korak petlje alata, a većina troška izvršavanja naplaćuje se njegovom provideru.',
       staleAux: (count, names, provider) =>
-        `${count} pomoćni ${count === 1 ? 'task' : 'zadaci'} (${names}) i dalje se izvršava na ${provider}, a ne na vašem glavnom modelu.`,
+        `${count} pomoćni ${count === 1 ? 'task' : 'zadaci'} (${names}) se još uvijek izvršava na ${provider}, a ne na vašem glavnom modelu.`,
       otherProviders: 'drugi providere',
       setDefault: 'Postavi kao zadano',
       addPreset: 'Dodaj preset',
@@ -1940,7 +1940,9 @@ Ostavite prazno za zadržavanje ${mode} podrazumijevanog.`,
       failedLoad: 'Učitavanje šablona nije uspjelo',
       emptyTitle: 'Nema dostupnih šablona',
       emptyDesc: 'Na ovom backendu nema dostupnih šablona automatizacije.'
-    }
+    },
+    runOk: 'U redu',
+    runFailed: 'Neuspješno'
   },
   artifacts: {
     search: 'Pretraži artefakte...',
@@ -2101,8 +2103,8 @@ Ostavite prazno za zadržavanje ${mode} podrazumijevanog.`,
       untitledPlaceholder: 'Sesija bez naslova',
       untitledChat: id => `Razgovor ${id}`,
       ageNow: 'sada',
-      ageDay: 'd',
-      ageHour: 'h',
+      ageDay: 'dan',
+      ageHour: 'sat',
       ageMin: 'min'
     },
     dateDivider: {

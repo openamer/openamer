@@ -475,7 +475,8 @@ export const oc = defineLocale({
         mono: 'Escala de griss — minimalista e concentrada',
         openamer: 'Neutres de veire amb accents blaus OpenAmer',
         'openamer-2026': 'Griss neutres, accions quasi negras, compositor en pilula — la norma de 2026',
-        slate: 'Blau ardesia fre — tema de desvelopador concentrada'
+        slate: 'Blau ardesia fre — tema de desvelopador concentrada',
+        'openamer-2027': "Tela de papièr superpausat, fosc obsidiana, un senhal blau — l'estandard de 2027"
       },
       themeSearchPlaceholder: 'Cercatz vos tèmas o la Marketplace de VS Code…',
       themeMarketplaceTag: 'De la Marketplace de VS Code'
@@ -2053,7 +2054,9 @@ Daissatz void per gardar la valor per defaut de ${mode}.`,
       failedLoad: 'Falla de carregament dels plans',
       emptyTitle: 'Nen plans disponibles',
       emptyDesc: "Nen plans d'automatisation son disponibles sur aquest backend."
-    }
+    },
+    runOk: "D'acòrdi",
+    runFailed: 'Falhit'
   },
   artifacts: {
     search: 'Cercar artifacts...',
@@ -2082,7 +2085,7 @@ Daissatz void per gardar la valor per defaut de ${mode}.`,
     colLocationLink: 'URL',
     colLocationFile: 'Camin',
     colLocationDefault: 'Emplaçament',
-    colSession: 'Session',
+    colSession: 'Sessió',
     kindImage: 'imatge',
     kindFile: 'fichièr',
     kindLink: 'vincul',
@@ -3277,7 +3280,7 @@ Daissatz void per gardar la valor per defaut de ${mode}.`,
       },
       prefixes: {
         browser: 'Navegador',
-        web: 'Web'
+        web: 'Ret'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,

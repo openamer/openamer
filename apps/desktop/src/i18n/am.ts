@@ -1905,7 +1905,9 @@ export const am = defineLocale({
     everyDayOfWeekAt: (day, time) => `በየ ${day} በ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `በየወሩ በ ${dayOfMonth} ቀን በ ${time}`,
     everyHourAt: minute => `በየሰዓቱ በ :${minute}`,
-    actionsFor: title => `ለ ${title} የሚሆኑ ተግባራት`
+    actionsFor: title => `ለ ${title} የሚሆኑ ተግባራት`,
+    runOk: 'እሺ',
+    runFailed: 'አልተሳካም'
   },
   artifacts: {
     search: 'አርቲፋክቶችን ፈልግ...',

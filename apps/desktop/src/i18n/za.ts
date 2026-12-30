@@ -1563,7 +1563,9 @@ export const za = defineLocale({
       failedLoad: 'Load blueprints failed',
       emptyTitle: 'Miz blueprints available',
       emptyDesc: 'Backend nih miz automation blueprints available'
-    }
+    },
+    runOk: 'Ndei',
+    runFailed: 'Mbouj baenz'
   },
   sidebar: {
     groupAriaUngrouped: 'Ciuq dieghong faen cuz hoihvah',

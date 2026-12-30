@@ -3029,7 +3029,9 @@ La stå tom for å beholde ${mode}-standarden.`,
       failedLoad: 'Malene kunne ikke lastes',
       emptyTitle: 'Ingen maler tilgjengelig',
       emptyDesc: 'Ingen automatiseringsmaler er tilgjengelige på denne backend-en.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Feilet'
   },
   artifacts: {
     search: 'Søk artefakter...',

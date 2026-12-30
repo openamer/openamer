@@ -371,7 +371,8 @@ export const hz = defineLocale({
         openamer: 'Ounene onene okutereka OpenAmer',
         'openamer-2026': 'Oputi hokutanga, amisebenzi atiihile, omusungi wamaphilisi — ingekho ye 2026',
         slate: 'Oputi okutanga hokulenga — mfungu yomunhu lowulikilidhi',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Okandanda kombapira ndjozondondo, omururu wemanya romuriro, otjisignale otjimbururura imwe — otjipungu tja 2027'
       },
       themeSearchPlaceholder: 'Eka emafini akho kana i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka i-VS Code Marketplace'
@@ -1576,7 +1577,9 @@ Sala ovahe ku landa ${mode} yomurongo.`,
       failedLoad: 'Ehohwe okuva Blueprint.',
       emptyTitle: 'Ehohwe Blueprint ehohwe.',
       emptyDesc: 'Ehohwe Automation Blueprint ehohwe ehohwe ehohwe backend.'
-    }
+    },
+    runOk: 'Okey',
+    runFailed: 'Kwa hina'
   },
   artifacts: {
     search: 'Tinda zokumbo...',

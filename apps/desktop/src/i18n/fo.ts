@@ -1859,7 +1859,9 @@ Lát hetta vera tómt fyri at halda ${mode} standardstillingini.`,
       failedLoad: 'Innlesing av bláprøntum miseydnaðist',
       emptyTitle: 'Ongi bláprønt tøk',
       emptyDesc: 'Ongi bláprønt til sjálvvirkni eru tøk á hesum bakenda.'
-    }
+    },
+    runOk: 'Í lagi',
+    runFailed: 'Miseydnaðist'
   },
   sidebar: {
     groupAriaUngrouped: 'Gruppera økurnar eftir arbeiðsrum',

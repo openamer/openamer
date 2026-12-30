@@ -405,7 +405,7 @@ export const to = defineLocale({
         openamer: 'Neutrals ʻo e glasī — ʻo e ʻula ʻo e OpenAmer',
         'openamer-2026': 'Ngā ʻotā mālō, ngā tau pō tata, kau fakatatau — e standard 2026',
         slate: 'Pō blu lolo — e theme fokotuʻa ʻo e ʻatakite',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': "Kanivasi pepa faka'apa'apa, 'ōpisiani po'uli, faka'ilonga pulū 'e taha — ko e tu'unga 2027"
       },
       themeSearchPlaceholder: 'Rapu ʻo e themes ʻo koe pe ko e VS Code Marketplace…',
       themeMarketplaceTag: 'Mei e VS Code Marketplace'
@@ -1754,7 +1754,9 @@ Tuku ke ʻono ke hoko ʻa e ${mode} default.`,
     customScheduleLabel: 'Polokalama custom',
     customPlaceholder: '0 9 * * * pe ko e ʻaho faka-ngāue ki he 9am',
     customHint: 'Cron expression, pe ko ha fuakava hangē ko e "heti hola" pe "ʻaho faka-ngāue ki he 9am".',
-    optional: "Koe 'ikai lava"
+    optional: "Koe 'ikai lava",
+    runOk: 'Sai',
+    runFailed: "Na'e 'ikai ke lava"
   },
   artifacts: {
     search: 'Sērisi ʻe ngā artifact...',

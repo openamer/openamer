@@ -535,7 +535,7 @@ export const mi = defineLocale({
         openamer: 'Ngā tae kōata māota me ngā whakarei puru OpenAmer',
         'openamer-2026': 'Kōwhai makariri, mahi pōuri, kaiwhakawhana pill — te paerewa 2026',
         slate: 'Kikorangi pōhatu cool — te kauputu hurihuri a te kaiwhakawhana',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kānape pepa whakapaparanga, pōuri matā, kotahi tohu kikorangi — te paerewa 2027'
       },
       themeSearchPlaceholder: 'Rapu i ā koutou kauputu hurihuri, i te VS Code Marketplace rānei…',
       themeMarketplaceTag: 'Nō te VS Code Marketplace'
@@ -845,7 +845,7 @@ export const mi = defineLocale({
       moaDesc:
         'Whakaputa i ngā preset ingoa hei tauira i raro i te kaiwhakawhana Mixture of Agents. Ko te kōtāpoti te tauira e mahi ana - ka rere ia huringi o te kaiwhakawhana, ā ka utua ki tōna kaiwhakawhana te nuinga o te utu.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} tūmahi āwhina${count === 1 ? '' : 's'} (${names}) ka whakahaere tonu i runga i ${provider}, ehara i tō tauira matua.`,
       otherProviders: 'ētahi atu kaiwhakawhana',
       setDefault: 'Whakatakotoria',
       addPreset: 'Tāpiri preset',
@@ -1954,7 +1954,9 @@ Waiho kia pātea hei pupuri i te taunoa o ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Ia ${day} i te ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ia marama i te rā ${dayOfMonth} i te ${time}`,
     everyHourAt: minute => `Ia hāora i te :${minute}`,
-    actionsFor: title => `Ngā mahi mō ${title}`
+    actionsFor: title => `Ngā mahi mō ${title}`,
+    runOk: 'ĀE',
+    runFailed: 'I rahua'
   },
   artifacts: {
     search: 'Rapua ngā whakaputanga...',

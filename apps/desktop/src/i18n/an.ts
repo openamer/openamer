@@ -1950,7 +1950,9 @@ Dejar en blanco para mantener el valor por defecto ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Cada ${day} a las ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mensual el día ${dayOfMonth} a las ${time}`,
     everyHourAt: minute => `Cada hora a las :${minute}`,
-    actionsFor: title => `Accions pa ${title}`
+    actionsFor: title => `Accions pa ${title}`,
+    runOk: 'Correcto',
+    runFailed: 'Fallo'
   },
   artifacts: {
     search: 'Buscar artefactos...',

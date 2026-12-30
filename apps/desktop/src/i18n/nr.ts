@@ -520,7 +520,8 @@ export const nr = defineLocale({
         openamer: 'Akwotshwa okumaphutha ngamaphuzu aluhlaza we-OpenAmer',
         'openamer-2026': 'Iya-grey ezindleni, izenzo ezisedu kufinye, umhleli wepill — isilinganiso sika-2026',
         slate: 'I-blue eluhlaza okweslathe — ithema yomhleli ohloniphayo',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Iphepha elinezingqimba lendawo yokudweba, ubumnyama obufana ne-obsidian, isignali eyodwa eluhlaza okwesibhakabhaka — izinga lika-2027'
       },
       themeSearchPlaceholder: 'Sesha ithema yakho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka e-VS Code Marketplace'
@@ -1827,7 +1828,9 @@ Shiya ingxenye engenalutho ukuze ugcine okwesikhashana ${mode}.`,
     failedLoad: 'Kwehlulekile ukulayisha imisebenzi ye-cron',
     failedUpdate: 'Kwehlulekile ukubuyekeza umsebenzi we-cron',
     failedTrigger: 'Kwehlulekile ukuqalisa umsebenzi we-cron',
-    failedDelete: 'Kwehlulekile ukususa umsebenzi we-cron'
+    failedDelete: 'Kwehlulekile ukususa umsebenzi we-cron',
+    runOk: 'Kulungile',
+    runFailed: 'Kwehlulekile'
   },
   artifacts: {
     search: 'Sesha ama-artifact...',

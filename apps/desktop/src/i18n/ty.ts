@@ -536,7 +536,7 @@ export const ty = defineLocale({
         openamer: 'Ngā ʻula tiare māʻomi me ngā makatea ura OpenAmer',
         'openamer-2026': 'Gris neutre, actions quasi noires, composeur en pilules — la norme 2026',
         slate: 'Bleu ardoise froid — thème développeur ciblé',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': "Papa pepa pa'apa'a, toki pouri, ho'e tohu ninamu — te faito 2027"
       },
       themeSearchPlaceholder: 'Recherchez vos thèmes ou le VS Code Marketplace…',
       themeMarketplaceTag: 'Depuis le VS Code Marketplace'
@@ -1957,7 +1957,9 @@ Vaiiho 'ore nō te fa'a'ohipa i te fa'ata'ara'a mātauhia a ${mode}.`,
     customHint: 'Hōʻē pēʻē cron, a i te mau parau pēʻē "i te mau ura" a i te "mau rā mahi i te 9am".',
     optional: 'E hōʻē',
     promptRequired: 'E mea tāmāha te prompt.',
-    promptScheduleRequired: 'E mea tāmāha te prompt e te rāpū.'
+    promptScheduleRequired: 'E mea tāmāha te prompt e te rāpū.',
+    runOk: "Maita'i",
+    runFailed: 'Ua hape'
   },
   artifacts: {
     search: "A hi'o i te mau artifacts...",
@@ -2294,7 +2296,7 @@ Vaiiho 'ore nō te fa'a'ohipa i te fa'ata'ara'a mātauhia a ${mode}.`,
         ask: 'Oruru',
         assist: 'Aroha',
         followUp: "Horo'a",
-        code: 'Code',
+        code: 'Tāpura',
         create: 'Hana',
         edit: "Fa'atere",
         learn: "A'o",

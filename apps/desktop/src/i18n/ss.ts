@@ -539,7 +539,8 @@ export const ss = defineLocale({
         openamer: 'Akwemahlanga okukhanyayo ngokukhahlwa okwesibhakabhaka se-OpenAmer',
         'openamer-2026': 'Grey eziphambene, tintfo emnyama, umhlanyisi we-pill — isilinganiso se-2026',
         slate: 'Blue ye-slate epholile — itheme yomsebenzisi eqagile',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'I-canvas yephepha elinezingqimba, kumnyama kwe-obsidian, isignali eyodwa eluhlaza okwesibhakabhaka — izinga lika-2027'
       },
       themeSearchPlaceholder: 'Themba izitheme zakho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Ku-VS Code Marketplace'
@@ -1953,7 +1954,9 @@ Shiya kungenalutho ukuze ugcine ${mode} okujwayelekile.`,
       failedLoad: 'Kungakufaki tuhluhlwane',
       emptyTitle: 'Akukhona tuhluhlwane loluya',
       emptyDesc: 'Akukhona tuhluhlwane zezokusebenza ngani lapha kweli backend.'
-    }
+    },
+    runOk: 'Kulungile',
+    runFailed: 'Kwehlulekile'
   },
   artifacts: {
     search: 'Hlola iartefacts...',

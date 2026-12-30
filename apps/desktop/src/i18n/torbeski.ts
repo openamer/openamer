@@ -1300,7 +1300,7 @@ export const torbeski = defineLocale({
     ageDays: days => `pred ${days}d`,
     durationSeconds: seconds => `${seconds}с`,
     durationMinutes: (minutes, seconds) => `${minutes}m ${seconds}s`,
-    tokens: value => `${value} tok`
+    tokens: value => `${value} žeton`
   },
   commandCenter: {
     close: 'Zatvori komanden centar',
@@ -1963,7 +1963,9 @@ Ostavi prazno za da se zadrži standardnoto ${mode}.`,
       failedLoad: 'Ne uspea včituvanjeto na šablonite',
       emptyTitle: 'Nema dostapni šabloni',
       emptyDesc: 'Na ovoj bekend nema dostapni šabloni za avtomatizacija.'
-    }
+    },
+    runOk: 'Dobro',
+    runFailed: 'Propalo'
   },
   artifacts: {
     search: 'Traži artefakti...',
@@ -3419,7 +3421,7 @@ Ostavi prazno za da se zadrži standardnoto ${mode}.`,
     warningLine: message => `upozorenje: ${message}`,
     yoloArmed: 'YOLO naoružan za ovaj čat',
     yoloOff: 'YOLO isključen',
-    yoloSystem: active => `YOLO ${active ? 'upaljeno' : 'ugaseno'} za ovu sesiju`,
+    yoloSystem: active => `YOLO ${active ? 'uključeno' : 'isključeno'} za ovu sesiju`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'YOLO nije mogao da se promeni',
     profileStatus: current => `Profil: ${current}. Koristi /profile <ime> ili "Nova sesija" za chat vo drug profil.`,

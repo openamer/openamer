@@ -2377,7 +2377,7 @@ export const ka = defineLocale({
     yoloArmed: 'YOLO ამ ჩატისთვის მზადაა',
     yoloOff: 'YOLO გამორთულია',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ამ სესიისთვის`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'მხოლოდ ერთხელ ვცხოვრობთ',
     profileStatus: current =>
       `პროფილი: ${current}. გამოიყენე /profile <name> ან „ახალი სესიის“ ამრჩევი სხვა პროფილში ჩატის დასაწყებად.`,
     noProfileNamed: (target, available) => `პროფილი სახელით "${target}" არ არის. ხელმისაწვდომი: ${available}`,
@@ -3192,7 +3192,9 @@ export const ka = defineLocale({
       failedLoad: 'შაბლონები ვერ ჩაიტვირთა',
       emptyTitle: 'შაბლონები არ არის',
       emptyDesc: 'ამ ბექენდზე ავტომატიზაციის შაბლონები არ არის.'
-    }
+    },
+    runOk: 'კარგი',
+    runFailed: 'ვერ მოხერხდა'
   },
   install: {
     stageStates: {

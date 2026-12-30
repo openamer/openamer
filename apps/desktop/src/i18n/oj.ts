@@ -2944,7 +2944,9 @@ Booni' gaawiin gegoo ji-ganawendamang ${mode} default.`,
       failedLoad: 'Gaawiin gii-bidoodesinoon blueprints',
       emptyTitle: 'Gaawiin blueprints aabidesinoon',
       emptyDesc: 'Gaawiin automation blueprints aabidesinoon iwidi onowe backend.'
-    }
+    },
+    runOk: 'Mii go',
+    runFailed: 'Giiwanise'
   },
   artifacts: {
     search: 'Nandodan artifacts...',

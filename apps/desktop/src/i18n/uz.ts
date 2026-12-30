@@ -1406,7 +1406,9 @@ export const uz = defineLocale({
     monthlyOnDayAt: (dayOfMonth, time) => `Har oyning ${dayOfMonth}-kuni ${time} da`,
     everyHourAt: minute => `Har soat :${minute} da`,
     actionsFor: title => `${title} uchun amallar`,
-    modelLabel: 'Model'
+    modelLabel: 'Model',
+    runOk: 'Yaxshi',
+    runFailed: 'Amalga oshmadi'
   },
   profiles: {
     soulSaved: 'SOUL.md saqlandi',
@@ -1873,8 +1875,8 @@ ${mode} standartini saqlash uchun bo'sh qoldiring.`,
       max: 'Maksimal',
       updateFailed: 'Model varianti yangilanmadi',
       fastFailed: 'Tez rejim yangilanmadi',
-      minimal: 'Minimal',
-      ultra: 'Ultra'
+      minimal: 'Eng kam',
+      ultra: "O'ta yuqori"
     },
     gatewayMenu: {
       gateway: 'Kirish nuqtasi',
@@ -1920,7 +1922,7 @@ ${mode} standartini saqlash uchun bo'sh qoldiring.`,
     noProjectOpen: 'Loyiha ochilmagan',
     noDiffs: "Farqlar yo'q",
     unreadableTitle: "O'qib bo'lmaydi",
-    terminal: 'Terminal',
+    terminal: 'Buyruq satri',
     folderTip: cwd => `${cwd} — jildni o‘zgartirish uchun bosing`,
     couldNotPreview: path => `${path} ni ko‘rib bo‘lmadi`,
     unreadableBody: error => `Bu jildni o‘qib bo‘lmadi (${error}).`,

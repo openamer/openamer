@@ -1949,7 +1949,9 @@ Utzi hutsik ${mode} lehenestekoa mantentzeko.`,
     everyDayOfWeekAt: (day, time) => ` \`${day}\`ro every ${time}-(r)an`,
     monthlyOnDayAt: (dayOfMonth, time) => `Hilabeteko ${dayOfMonth}. egunean ${time}-(r)an`,
     everyHourAt: minute => `Oraren bakoitzean :${minute}-(r)an`,
-    actionsFor: title => `${title} rakuen ekintzak`
+    actionsFor: title => `${title} rakuen ekintzak`,
+    runOk: 'Ados',
+    runFailed: 'Huts egin du'
   },
   artifacts: {
     search: 'Bilatu artefaktuak...',

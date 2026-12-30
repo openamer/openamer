@@ -537,7 +537,7 @@ export const sw = defineLocale({
         openamer: 'Rangi za kioo zisizo na rangi zenye msisitizo wa bluu wa OpenAmer',
         'openamer-2026': 'Grei zuri, hatua karibu nyeusi, mtayarishaji wa kiji — kiwango cha 2026',
         slate: 'Blu ya slate baridi — mandhari ya msanidi inayolenga',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Turubai ya karatasi yenye tabaka, giza la obsidian, ishara moja ya bluu — kiwango cha 2027'
       },
       themeSearchPlaceholder: 'Tafuta mandhari zako au VS Code Marketplace…',
       themeMarketplaceTag: 'Kutoka VS Code Marketplace'
@@ -886,7 +886,7 @@ export const sw = defineLocale({
       moaDesc:
         'Panga preseti zenye majina zinazoonekana kama modeli chini ya mtoa wa Mixture of Agents. Mkusanyiko ndio modeli inayotumika - inafanya kila hatua ya mzunguko wa zana na sehemu kubwa ya gharama ya uendeshaji hubebwa kwa mtoa wake.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} kazi saidizi${count === 1 ? '' : 's'} (${names}) bado inaendeshwa kwenye ${provider}, si model yako kuu.`,
       otherProviders: 'watoa wengine',
       setDefault: 'Weka chaguo-msingi',
       addPreset: 'Ongeza preseti',
@@ -1947,7 +1947,9 @@ acha wazi ili kubaki na ya kawaida ya ${mode}.`,
       failedLoad: 'Imeshindwa kupakia mipangilio',
       emptyTitle: 'Hakuna mipangilio inayopatikana',
       emptyDesc: 'Hakuna mipangilio ya ufanisi inayopatikana kwenye backend hii.'
-    }
+    },
+    runOk: 'Sawa',
+    runFailed: 'Imeshindikana'
   },
   artifacts: {
     search: 'Tafuta vitu...',

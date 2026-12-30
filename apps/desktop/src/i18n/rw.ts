@@ -516,7 +516,8 @@ export const rw = defineLocale({
         openamer: "Amabara y'ikirahuri adafite ibara hamwe n'amabara y'ubururu ya OpenAmer",
         'openamer-2026': "Igrayo z'ibuye, ibintu biri kuwegerayo, mpangiro pill — ikigeragezo cya 2026",
         slate: "Ibururu y'uburakari bw'icyuma — ishimire igatandukanye ku mushyirizaji",
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          "Ubuso bw'impapuro zikarishye, umukara w'obsidian, ikimenyetso kimwe cy'ubururu — urugero rwa 2027"
       },
       themeSearchPlaceholder: 'Shakisha imishusho yawe cyangwa iya VS Code Marketplace…',
       themeMarketplaceTag: 'Kuva kuri VS Code Marketplace'
@@ -834,7 +835,7 @@ export const rw = defineLocale({
       moaDesc:
         "Hindura ibisanzwe bishingiye kugira ngo bigaragare nk'imodeli munsi y'um provider wa Mixture of Agents. Ibyakanyamaso ni icyo gukora — igena gukora buri gahunda y'ikoresho ry'ibikoresho, n'igiciro cyinshi cy'igihe gishyikirizwa provider ye.",
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} umurimo w'inyongera${count === 1 ? '' : 's'} (${names}) uracyakoreshwa kuri ${provider}, si moderi yawe y'ibanze.`,
       otherProviders: 'abandi provider',
       setDefault: 'Shyiraho ibisanzwe',
       addPreset: 'Ongero ibisanzwe',
@@ -1949,7 +1950,9 @@ Ireke icuze kugira ngo ugume ${mode} isanzwe.`,
     everyDayOfWeekAt: (day, time) => `Buri ${day} saa ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Buri kwezi ku munsi ${dayOfMonth} saa ${time}`,
     everyHourAt: minute => `Buri saha saa :${minute}`,
-    actionsFor: title => `Ibikorwa bya ${title}`
+    actionsFor: title => `Ibikorwa bya ${title}`,
+    runOk: 'Yego',
+    runFailed: 'Byanze'
   },
   artifacts: {
     search: 'Shakisha ibyakozwe...',

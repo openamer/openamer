@@ -1941,7 +1941,9 @@ Tiga hatarĩ kĩndũ nĩguo ũtũũrie ${mode} ũrĩa ũrĩ o kũuma kĩambĩrĩ
       failedLoad: 'Kudhirowa kuyithirira mifumo',
       emptyTitle: 'Hakuna mifumo iripo',
       emptyDesc: 'Hakuna automation mifumo iripo kwa backend iyi.'
-    }
+    },
+    runOk: 'Sawa',
+    runFailed: 'Kũrĩtũka'
   },
   artifacts: {
     search: 'Tafuta zinyorisi...',

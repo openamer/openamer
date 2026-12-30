@@ -3130,7 +3130,9 @@ Barshi a fili don adana ${mode} na asali.`,
       failedLoad: 'Kuskuren karanta blueprints',
       emptyTitle: 'Ba a blueprints ba',
       emptyDesc: 'Ba a automation blueprints ba a wannan backend.'
-    }
+    },
+    runOk: 'Awo',
+    runFailed: 'Kəskə'
   },
   statusStack: {
     agents: 'Ajintay',

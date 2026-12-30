@@ -669,7 +669,7 @@ export const ik = defineLocale({
         openamer: 'Glass neutral-kaq OpenAmer blue accent-kaq-uni',
         'openamer-2026': 'Neutral greys, near-black actions, pill composer — 2026 quliqiaq',
         slate: 'Cool slate blue — developer theme',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Atuġaqtuq aglaun qaliq, qilalugaq taaqtuq, atausiq suŋaaqtuq nalunaiyaq — 2027-m ilituqaa'
       },
       themeSearchPlaceholder: 'Themes-ik qavaniq VS Code Marketplace-mik...',
       themeMarketplaceTag: 'VS Code Marketplace-mik'
@@ -2335,7 +2335,9 @@ Blank aullaq ${mode} default-mun.`,
       failedLoad: 'Bluprintit tusaaġsimaitchut',
       emptyTitle: 'Bluprintit atuġnaitchut',
       emptyDesc: 'Avtomatikkaq bluprintit atuġnaitchut una backend-mi.'
-    }
+    },
+    runOk: 'Naagaa',
+    runFailed: 'Piqpasigñiqtuq'
   },
   artifacts: {
     search: 'Savaġaat nayumniaġit...',

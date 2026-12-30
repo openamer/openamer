@@ -1901,7 +1901,9 @@ export const mk = defineLocale({
     everyDayOfWeekAt: (day, time) => `Секој ${day} во ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Месечно на ${dayOfMonth}. во ${time}`,
     everyHourAt: minute => `Секој час во :${minute}`,
-    actionsFor: title => `Дејства за ${title}`
+    actionsFor: title => `Дејства за ${title}`,
+    runOk: 'Во ред',
+    runFailed: 'Неуспешно'
   },
   artifacts: {
     search: 'Пребарај артефакти...',

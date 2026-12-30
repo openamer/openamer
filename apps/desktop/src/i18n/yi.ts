@@ -1958,7 +1958,9 @@ export const yi = defineLocale({
       failedLoad: 'דורכגעפֿאַלן צו לאָדן בלויזדרוקן',
       emptyTitle: 'קיין בלויזדרוקן פֿאַראַן',
       emptyDesc: 'קיין אויטאָמאַציע־בלויזדרוקן פֿאַראַן אויף דעם סערווירער.'
-    }
+    },
+    runOk: 'אָקיי',
+    runFailed: 'דורכגעפֿאַלן'
   },
   artifacts: {
     search: 'זוכן אַרטעפֿאַקטן...',
@@ -2923,7 +2925,7 @@ export const yi = defineLocale({
       update: 'דערהײַנטיקן',
       updateInProgress: 'דערהײַנטיקונג לויפֿט',
       commitsBehind: (count, branch) => `${count} commit${count === 1 ? '' : 's'} הינטער ${branch}`,
-      desktopVersion: version => `OpenAmer Desktop v${version}`,
+      desktopVersion: version => `OpenAmer דעסקעט v${version}`,
       backendVersion: version => `סערווירער v${version}`,
       clientLabel: version => `קליענט v${version}`,
       connectionSsh: host => `SSH: ${host}`,
@@ -3422,7 +3424,7 @@ export const yi = defineLocale({
     yoloArmed: 'YOLO געשאַרפֿט פֿאַר דעם שמועס',
     yoloOff: 'YOLO אָפּ',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} פֿאַר דער סעסיע`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'יולאָ',
     yoloToggleFailed: 'נישט געקענט טוישן YOLO',
     profileStatus: current =>
       `פּראָפֿיל: ${current}. באַנוצט /profile <name> אָדער די "נײַע סעסיע"־אויסוואַל צו אָנהייבן אַ שמועס אין אַן אַנדער פּראָפֿיל.`,

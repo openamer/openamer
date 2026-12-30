@@ -2832,7 +2832,9 @@ export const he = defineLocale({
       failedLoad: 'טעינת התבניות נכשלה',
       emptyTitle: 'אין תבניות זמינות',
       emptyDesc: 'אין תבניות אוטומציה זמינות בקצה העורפי הזה.'
-    }
+    },
+    runOk: 'אישור',
+    runFailed: 'נכשל'
   },
   statusStack: {
     agents: 'סוכנים',

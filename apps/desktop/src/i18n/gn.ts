@@ -1745,7 +1745,9 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
       failedLoad: 'No se pudieron cargar los planos',
       emptyTitle: 'No hay planos disponibles',
       emptyDesc: 'No hay planos de automatización disponibles en este servidor.'
-    }
+    },
+    runOk: 'Oĩma',
+    runFailed: 'Ndoikói'
   },
   artifacts: {
     refreshing: 'Arra refreshena',
@@ -3395,7 +3397,7 @@ Eheja vakáre OpenAmer default ${mode} g̃uarã.`,
     yoloArmed: "YOLO oñembosako'i ko ñemongetápe",
     yoloOff: 'YOLO oñembotymby',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} ko tembiapope`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Reikove peteĩ jey',
     yoloToggleFailed: 'Ndoikatúi oñembohasa YOLO',
     profileStatus: current =>
       `Perfil: ${current}. Eipuru /profile <téra> térã pe jeporavo "Sesión pyahu" eñepyrũ hag̃ua ñemongeta ambue perfilpe.`,

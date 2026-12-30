@@ -1965,7 +1965,9 @@ Ostavi prazno da se zadrži ${mode} osnovno.`,
       failedLoad: 'Neuspešno učitavanje šablona',
       emptyTitle: 'Nema dostupnih šablona.',
       emptyDesc: 'Na ovom pozadinskom sistemu nema dostupnih šablona za automatizaciju.'
-    }
+    },
+    runOk: 'Dobro',
+    runFailed: 'Neuspešno'
   },
   artifacts: {
     search: 'Traži artefakte...',

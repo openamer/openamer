@@ -2552,7 +2552,9 @@ Lass vaku por behalt ${mode} standik.`,
       failedLoad: 'Fälik lade plans',
       emptyTitle: 'Nul plans döpik',
       emptyDesc: 'Nul automat-plans döpik on dis bakend.'
-    }
+    },
+    runOk: 'Si',
+    runFailed: 'No eplöpon'
   },
   artifacts: {
     search: 'Sük artefakts...',

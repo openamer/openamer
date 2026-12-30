@@ -1011,7 +1011,7 @@ export const kv = defineLocale({
       moaDesc:
         'Настройте именованные пресеты, которые отображаются как модели в провайдере Mixture of Agents. Агрегатор — это действующая модель: он выполняет каждый шаг цикла инструментов, и большая часть стоимости запуска выставляется его провайдеру.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} отсӧг удж${count === 1 ? '' : 's'} (${names}) на уджалӧ ${provider} вылын, а тэнад шӧр модель вылын абу.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1874,7 +1874,9 @@ export const kv = defineLocale({
     failedLoad: 'Cron задачи загрузитны не удaлocь',
     failedUpdate: 'Cron задачу обноветны не удaлocь',
     failedTrigger: 'Cron задачу запуститны не удaлocь',
-    failedDelete: 'Cron задачу удалитны не удaлocь'
+    failedDelete: 'Cron задачу удалитны не удaлocь',
+    runOk: 'ӦК',
+    runFailed: 'Артмытӧм'
   },
   artifacts: {
     refreshing: 'Артефактъяс выльмӧдӧм',
@@ -3327,7 +3329,7 @@ export const kv = defineLocale({
     yoloArmed: 'YOLO готов сій чат лы',
     yoloOff: 'YOLO офф',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} туж сессис`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'ЙОЛО',
     yoloToggleFailed: 'Ом смоглыны YOLO переключыны',
     profileStatus: current =>
       `Профиль: ${current}. Мӧд профильын чат заводитны /profile <ним> либӧ "Выль сессия" бӧрйысьӧмӧн вӧдитчӧй.`,

@@ -532,7 +532,7 @@ export const si = defineLocale({
         openamer: 'වීදුරු අනිත්තර පැහැය සමඟ OpenAmer නිල් උපලෙස්',
         'openamer-2026': 'මධ්‍යම අළු අනුර්ණ, කළුපැත්ත ක්‍රියා, pill composer — 2026 ප්‍රමිතිය',
         slate: 'සීතල තල නිල් — අවධානය යොමු කරන ඩිවලෝපර් තේමාව',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ස්තර කළ කඩදාසි කැන්වසය, ඔබ්සිඩියන් අඳුර, එක් නිල් සංඥාවක් — 2027 සම්මතය'
       },
       themeSearchPlaceholder: 'ඔබගේ තේමා හෝ VS Code Marketplace සොයන්න…',
       themeMarketplaceTag: 'VS Code Marketplace එකින්'
@@ -1877,7 +1877,9 @@ ${mode} පෙරනිමිය තබා ගැනීමට හිස්ව �
     everyDayOfWeekAt: (day, time) => `සෑම ${day} දිනකම ${time} ට`,
     monthlyOnDayAt: (dayOfMonth, time) => `මාසිකව ${dayOfMonth} වන දින ${time} ට`,
     everyHourAt: minute => `සෑම පැයකම :${minute} ට`,
-    actionsFor: title => `${title} සඳහා ක්‍රියාකාරකම්`
+    actionsFor: title => `${title} සඳහා ක්‍රියාකාරකම්`,
+    runOk: 'හරි',
+    runFailed: 'අසාර්ථක විය'
   },
   artifacts: {
     search: 'ආටිෆැක්ට් සොයන්න...',

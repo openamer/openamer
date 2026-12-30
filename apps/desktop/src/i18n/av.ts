@@ -1940,7 +1940,9 @@ Lascia vuoto per mantenere il predefinito di ${mode}.`,
     everyDayOfWeekAt: (day, time) => `Ogni ${day} alle ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mensile il giorno ${dayOfMonth} alle ${time}`,
     everyHourAt: minute => `Ogni ora alle :${minute}`,
-    actionsFor: title => `Azioni per ${title}`
+    actionsFor: title => `Azioni per ${title}`,
+    runOk: 'ХІай',
+    runFailed: 'Хвезаби'
   },
   artifacts: {
     search: 'Артефактал жаге...',

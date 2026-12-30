@@ -1955,7 +1955,9 @@ Laat dit leeg om de ${mode}-standaard te behouden.`,
       failedLoad: 'Kan blauwdrukken niet laden',
       emptyTitle: 'Geen blauwdrukken beschikbaar',
       emptyDesc: 'Er zijn geen automatiseringsblauwdrukken beschikbaar op deze backend.'
-    }
+    },
+    runOk: 'Oké',
+    runFailed: 'Mislukt'
   },
   artifacts: {
     search: 'Artefacten zoeken...',

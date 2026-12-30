@@ -624,7 +624,7 @@ export const or = defineLocale({
         openamer: 'OpenAmer ନୀଳ ଆକ୍ସେଣ୍ଟ ସହ ଗ୍ଲାସ୍ ନ୍ୟୁଟ୍ରାଲ୍',
         'openamer-2026': 'ନ୍ୟୁଟ୍ରାଲ ଧୂସର, ପ୍ରାୟ-କଳା କ୍ରିୟା, ପିଲ୍ କମ୍ପୋଜର — 2026 ମାନକ',
         slate: 'ଥଣ୍ଡା ସ୍ଲେଟ୍ ନୀଳ — ଫୋକସ୍ ଡେଭଲପର ଥିମ୍',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ସ୍ତରୀୟ କାଗଜ କାନଭାସ, ଅବସିଡିଆନ୍ ଅନ୍ଧାର, ଏକ ନୀଳ ସଙ୍କେତ — ୨୦୨୭ ମାନକ'
       },
       themeSearchPlaceholder: 'ଆପଣଙ୍କ ଥିମ୍ କିମ୍ବା ଭିଏସ୍ କୋଡ୍ ମାର୍କେଟପ୍ଲେସ୍ ଖୋଜନ୍ତୁ…',
       themeMarketplaceTag: 'ଭିଏସ୍ କୋଡ୍ ମାର୍କେଟପ୍ଲେସରୁ'
@@ -1725,7 +1725,9 @@ export const or = defineLocale({
     everyDayOfWeekAt: (day, time) => `ପ୍ରତି ${day} ${time} ସମୟରେ`,
     monthlyOnDayAt: (dayOfMonth, time) => `ମାସିକ ${dayOfMonth} ତାରିଖ ${time} ସମୟରେ`,
     everyHourAt: minute => `ପ୍ରତି ଘଣ୍ଟାରେ :${minute}`,
-    actionsFor: title => `${title} ର କାର୍ଯ୍ୟ`
+    actionsFor: title => `${title} ର କାର୍ଯ୍ୟ`,
+    runOk: 'ଠିକ୍',
+    runFailed: 'ବିଫଳ'
   },
   artifacts: {
     search: 'ଆର୍ଟିଫ୍ୟାକ୍ଟଗୁଡ଼ିକ ଖୋଜନ୍ତୁ...',

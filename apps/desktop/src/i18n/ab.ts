@@ -2018,7 +2018,9 @@ export const ab = defineLocale({
     everyDayOfWeekAt: (day, time) => `Аҧс ${day} аҧсу ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Аҧс ахҩны аҧсу ${dayOfMonth} аҧсу ${time}`,
     everyHourAt: minute => `Аҧс аҩра аҧсу :${minute}`,
-    actionsFor: title => `Аҳаҧра ${title} аҧсу`
+    actionsFor: title => `Аҳаҧра ${title} аҧсу`,
+    runOk: 'Ааи',
+    runFailed: 'Ауадаҩхеит'
   },
   artifacts: {
     search: 'Аартефакт аҳаҧшра...',

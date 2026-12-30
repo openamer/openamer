@@ -1932,7 +1932,9 @@ export const sa = defineLocale({
     everyDayOfWeekAt: (day, time) => `प्रत्येकं ${day} ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `मासिकं दिने ${dayOfMonth} ${time}`,
     everyHourAt: minute => `प्रत्येकं घण्टायां :${minute}`,
-    actionsFor: title => `${title} कृत्याणि`
+    actionsFor: title => `${title} कृत्याणि`,
+    runOk: 'ठीकम्',
+    runFailed: 'विफलम्'
   },
   artifacts: {
     search: 'उत्पाद खोजें...',

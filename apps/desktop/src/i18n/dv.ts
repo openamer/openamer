@@ -541,7 +541,7 @@ export const dv = defineLocale({
         openamer: 'ގްލާސް ނިއުޓްރަލްސް، OpenAmer ނޫ އެކްސެންޓްތަކާއެކު',
         'openamer-2026': 'ނިއުޓްރަލް ރީ and ގްރޭ، ކަހަލަ ކറുނު އެކްޝަންތައް، ޕިލް ކޮމްޕޯޒަރ — 2026 ގެ စਟޭންޑާޑް',
         slate: 'ކޫލް and ސްލޭޓް ބްލޫ — ޑިވެލޮޕަރސްގެ ތީމް',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'ލޭޔަރްޑް ޕޭޕަރް ކަންވަސް، އޮބްސިޑިއަން ދައްކަށް، އެކާ ބުލު ސިގްނަލް — 2027 ސްޓެންޑަދް'
       },
       themeSearchPlaceholder: 'ތިޔަބޭނުންކުރާ ތީމްތަކުން ނުވަތަ VS Code Marketplace އިން ހޯދާ...',
       themeMarketplaceTag: 'VS Code Marketplace އިން'
@@ -892,10 +892,10 @@ export const dv = defineLocale({
         }
       },
       moaDesc:
-        'Configure named presets that appear as models under the Mixture of Agents provider. The aggregator is the acting model - it runs every step of the tool loop and most of the run cost is billed to its provider.',
+        'ނާމެއް ޕްރިސެޓްސް ކޮންފިގަރްވަރުން އެކު މިކްސްޓަރް އޮފް އެޖެންޓްސް ޕްރޮވައިޑަރް ތަކުރުގެ މޮޑެލްސްގެ ދެއްވީ އެދެގެއްވެ. އެގްގަރެޓަރް އެކްޓިންގް މޮޑެލް އެކު — އިއް ޓޫލް ލޫޕްގެ ވަހަން އަދި ނަން އަހަރުގެއްވެ ރަން ކޮސްޓް އެގްގަރެޓަރްގެ ޕްރޮވައިޑަރްތަކު ބިލްކުލްކުރަން.',
       staleAux: (count, names, provider) =>
         `${count} އެހިލީ ޓާސްކް${count === 1 ? '' : 's'} (${names}) އަދިވެސް ހިނގަނީ ${provider} ގައި، ތިޔަބޭނުންކުރާ މައި މޮޑެލްގައި ނޫނެވެ.`,
-      otherProviders: 'other providers',
+      otherProviders: 'އަންނަ ޕްރޮވައިޑަރުން',
       setDefault: 'ޑިފޯލްޓް ސެޓްކުރޭ',
       addPreset: 'ޕްރިސެޓް އިތުރުކުރޭ',
       addReference: 'ރެފަރެންސް މޮޑެލް އިތުރުކުރޭ',
@@ -1054,10 +1054,10 @@ export const dv = defineLocale({
       apiKey: 'API ކީރު',
       useForNewChats: 'ނައި ޗަޓްތަށް ބުންދު',
       discover: 'މޮޑެލްތައް ހޯދާލާ',
-      newEndpoint: 'New endpoint'
+      newEndpoint: 'ނަވް އެންޑްޕޯއިންޓް'
     },
     computerUse: {
-      checking: 'Checking Computer Use status…',
+      checking: 'ކޮމްޕިއްޔޫޓަރް އިސްތިމާލް ސްޓޭޓަސް ޖާންވަރުން…',
       installHint: 'މި މެޝިނަށް ބޭނުންވާ cua-driver ބެކްއެންޑް ތިރީގައި އިންސްޓޯލް ކުރޭ.',
       screenRecording: 'ސްކްރީން ރެކޯޑިންގ',
       driverHealth: 'ޑްރައިވަރުގެ ހާލަތު',
@@ -1086,7 +1086,7 @@ export const dv = defineLocale({
       thresholdAria: 'އޮޓޯ-ރީފިލް ތިރި',
       reloadTo: 'ރީލޯޑް ކުރަން',
       reloadToAria: 'އޮޓޯ-ރީފިލް ރީލޯޑް ކުރަންޖެހޭ އަދަދު',
-      turnOffQuestion: 'Turn off auto-refill?',
+      turnOffQuestion: 'އޮޓޯ-ރީފިލް އޮފް ކުރަން vē does?',
       turnOff: 'ޕިޓް ކުރޭ',
       disable: 'ނިއްވާ',
       openVerification: 'ވެރިފިކޭޝަން ޞަފްޙާ ހުޅުވާ',
@@ -1966,7 +1966,9 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
       failedLoad: 'ބްލޫޕްރިންޓްތައް ލޯޑްކުރަން ނުކުރެވުނު',
       emptyTitle: 'ބްލޫޕްރިންޓްތައް ނެތް',
       emptyDesc: 'މި ބެކްއެންޑްގައި އޮޓޮމޭޝަން ބްލޫޕްރިންޓްތައް ލިބެން ނެތް.'
-    }
+    },
+    runOk: ' ٹھިކަ',
+    runFailed: 'ނުސଫަލުވިއެވެ'
   },
   artifacts: {
     search: 'އާޓިފެކްޓްތައް ހޯދާ...',
@@ -2322,118 +2324,118 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'compare-history': {
           body: '[projects or approaches] [time range] ދަނަން ބަވުން އެކުރްކަން ބާރާރު، އަނަނަން އެއްނަނެއިން ސަރިނަން ބަވުން އެކުރްކަން ބާރާރު.',
-          title: 'Compare past performance'
+          title: 'ގަތްކުރި ކinerja އަލުން ބަލާ'
         },
         'summarize-differences': {
           body: 'Summarize the key differences between [tool 1] and [tool 2] for [use case] in a table: capability, cost, effort, risk.',
-          title: 'Summarize tool differences'
+          title: 'ޓޫލްތަކުގެ ތަފާތުތައް ހުލަސާ ކުރޭ'
         },
         'root-cause': {
-          body: 'Analyze [symptom] and separate root cause from side effect. For each hypothesis name the check that would falsify it.',
-          title: 'Separate cause from symptom'
+          body: '[symptom] އެނަލައިޒްކޮށް އަސްލު ސަބަބާއި ސައިޑް އިފެކްޓް ވަކިކުރޭ. ކޮންމެ ހައިޕޮތިސިސްއަކަށް އެއީ ખોއްވާކަން and ސާބިތުކުރާނެ ޗެކް ނަންޖަހާލާ.',
+          title: 'ސަބަބާއި އަސަރު ވަކިކުރޭ'
         },
         'measure-claim': {
           body: 'My claim is [claim]. Define the exact measurement that would prove or disprove it, then run it and report the number.',
-          title: 'Turn a claim into a measurement'
+          title: 'ޑިކްލެއިމެއް މިންގަނޑަކަށް ބަދަލުކުރޭ'
         },
         'clarify-scope': {
-          body: 'Before you implement [task], ask me the five questions whose answers would most change the design.',
-          title: 'Clarify before building'
+          body: '[task] އަމަލީކުރުމުގެ ކުރިން، ޑިޒައިން ބަދަލުކުރާނެ އެންމެ މުހިންމު ޖަވާބުތައްရޭނެ ފަސް ސުވާލެއް އަހާ',
+          title: 'ހަދަން ފެށުމުގެ ކުރިން ސާފުކުރޭ'
         },
         'challenge-assumptions': {
-          body: 'List every assumption this plan makes about [area]. Mark which ones are verified and which are guesses.',
-          title: 'Expose hidden assumptions'
+          body: '[area] އާ ބެހޭގޮތުން މި ޕްލޭންގައި ހުރި ހުރިހާ އެސަމްޕްޝަނެއް ލިސްޓް ކުރޭ. ކޮންތަކެތި ވަރިފައިކުރެވިފައި ހުރި and ކޮންތަކެތި ހީކުރެވޭކަން ފާހަގަކުރޭ.',
+          title: ' ފެހިނުވާ އެސຳޕްޝަންތައް ހާމަކުރޭ'
         },
         'whats-missing': {
           body: 'What is missing here to call [goal] done? Name gaps in evidence, tests, docs and error handling separately.',
-          title: 'What is still missing'
+          title: 'ރަނގަޅުކުރަން އަދިވެސް ހުރި 것ތައް'
         },
         'decision-record': {
-          body: 'Write a short decision record for [decision]: context, options considered, choice, consequences, and what would reverse it.',
-          title: 'Write a decision record'
+          body: '[decision] އަށް ކުރު ޑިސިޝަން ރެކޯޑެއް ލިޔޭ: ކޮންޓެކްސްޓް، cân consideración ކުރި އޮޕްޝަންތައް، ఎކުތީ، ނަތީޖާ، and އެއީ ރިވާސް ކުރާނެ ގޮތް.',
+          title: 'ޑިސިޝަން ރެކޯޑެއް ލިޔޭ'
         },
         'second-opinion': {
-          body: 'Act as a skeptical reviewer of [plan or code]. Where would you bet it breaks first, and what is the cheapest guard against that?',
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
           title: 'Get a second opinion'
         },
         'plan-my-day': {
-          body: 'Sort the open work in this project by impact and pick the three things I should do today, with the reason for each.',
-          title: 'Plan my day'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'މަގޭ ދުވަސް ޕްލޭން ކުރޭ'
         },
         'summarize-thread': {
-          body: 'Summarize this conversation: decisions made, open questions, and what happens next. Keep it under 150 words.',
-          title: 'Summarize this thread'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'މި ސްރެޑް ހުލަސާ ކުރޭ'
         },
         'draft-reply': {
-          body: 'Draft a reply to [message] in my voice: short, factual, no filler. Name the one thing I still need from them.',
-          title: 'Draft a reply'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ރިޕްލަޔެއް ޑްރާފްޓް ކުރޭ'
         },
         checklist: {
-          body: 'Turn [goal] into an ordered checklist with a verification step per item, so nothing can be marked done without evidence.',
-          title: 'Turn this into a checklist'
+          body: '[goal] އަކީ އޯޑަރކުރެވިފައި ހުރި ޗެކްލިސްޓަކަށް ބަދަލުކުރޭ، ކޮންމެ އައިޓަމަކަށްވެސް ވަރިފިކޭޝަން ފިޔަވަހެއް ހިމަނާ، އެގޮތުން އެވިޑެންސް ނެތި އެއްޗެއް ފުރިހަމަކުރިކަމަށް މާކް ނުކުރެވޭ.',
+          title: 'މިއީ ޗެކްލިސްޓަކަށް ބަދަލުކުރޭ'
         },
         'meeting-notes': {
-          body: 'Turn these notes into action items with owner and next step, then list what is still undecided.',
-          title: 'Notes into actions'
+          body: 'މި ނޯޓްތައް އޯނަރ and ނެކްސްޓް ސްޓެޕް ހިމަނާ އެކްޝަން އައިޓަމްތަކަށް ބަދަލުކުރޭ، އަދި އަދިވެސް ނުނިމި ހުރި 것ތައް ލިސްޓް ކުރޭ.',
+          title: 'ނޯޓްތަކުން އެކްޝަން އައިޓަމްތަކަށް'
         },
         'resume-work': {
           body: 'Read the current state of this project and tell me exactly where we stopped, what is verified, and the single next step.',
-          title: 'Resume where we stopped'
+          title: 'ހުއްތި 곳ުން ފެށޭ'
         },
         'find-open-todos': {
-          body: 'Search this project for TODO, FIXME and half-finished code paths, then rank them by risk if left alone.',
-          title: 'Find open ends'
+          body: 'މި ޕްރޮޖެކްޓުން TODO, FIXME and ބައިދިމާކުރެވިފައިވާ ކޯޑް ޕޭތްތައް ހޯދާ، އަދި އެއީ ހުއްޓާލައިފި ނަމަ އަންނާ ރިސްކަށް ބަލާލައި ރޭންކް ކުރޭ.',
+          title: 'ހުޅުވާލާފައިވާ ތަންތަން ހޯލާ'
         },
         'recap-session': {
-          body: 'Recap the last session on [topic]: what changed on disk, what was only claimed, and what still needs proof.',
-          title: 'Recap the last session'
+          body: '[topic] އާ ގުޅިގެން އެންމެ ފަހު ސެޝަން ރެކެޕް ކުރޭ: ޑިސްކްގައި ބަދަލުވި ތަކެތި، ދައުވާކުރި ތަކެތި، އަދި އަދި ސާބިތުކުރަންޖެހޭ ތަކެތި.',
+          title: 'ފަހު ސެޝަން ރެކެޕް ކުރޭ'
         },
         'catch-up-changes': {
-          body: 'Show me what changed in this repo since [date or commit] and separate behaviour changes from refactors and formatting.',
-          title: 'Catch up on changes'
+          body: '[date or commit] އިން ފެށިގެން މި ރިޕޯގައި ބަދަލުވި ތަކެތި ދައްކާ، އަދި ބަހަވްޔަރ ބަދަލުތަކާއި ރީފެކްޓަރ އަދި ފޯމެޓިންގ ވަކިކުރޭ.',
+          title: 'ބަދަލުތަކަށް އަޕްޑޭޓްވާ'
         },
         'restore-context': {
-          body: 'Rebuild my context for [task] from the repo and the notes: what it does, how it is tested, and where it usually breaks.',
-          title: 'Restore my context'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'މަގޭ ކޮންޓެކްސްޓް ރިސްޓޯ ކުރޭ'
         },
         'code-review': {
-          body: 'Review the current change for regressions, dropped edge cases and missing tests. Report findings by severity, with the file and line.',
-          title: 'Code review'
+          body: 'މިހާރުގެ ބަދަލުތަކުގައި ރިގްރެޝަން، ލިބިގެންދިމާވި އެޖް ކޭސްތަކާއި މަދުވި ޓެސްޓްތައް ރިވިއު ކުރޭ. ފައިލާއި ލައިން ނަންވާލައި، ސިቨރިޓީއާ ހިމާލާ ރިޕޯޓް ކުރޭ.',
+          title: 'ކޯޑު ރިވިއު'
         },
         'implementation-plan': {
-          body: 'Write a short implementation plan before touching code: files, order of changes, risks, and how each step is verified.',
-          title: 'Implementation plan'
+          body: 'ކޯޑަށް އަތުލުމުގެ ކުރިން ކުރު އިންޕްލިމެންޓޭޝަން ޕްލޭންއެއް ލިޔޭ: ފައިލްތައް، ބަދަލުކުރާ ތަރުތީބު، ރިސްކްތަކާއި، ކޮންމެ ހಂತެއް ވެރިފައިކުރާނެ ގޮތް.',
+          title: 'އިންޕްލިމެންޓޭޝަން ޕްލޭން'
         },
         'explain-this': {
-          body: 'Explain how this works and point me to the key files: entry point, data flow, and the non-obvious part.',
-          title: 'Explain this code'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'write-tests': {
-          body: 'Write the tests this change is missing, including one that fails before the fix. Run them and show the output.',
-          title: 'Write the missing tests'
+          body: 'މި ބަދަލުގައި މަދުވި ޓެސްޓްތައް ލިޔޭ، ފިކްކުރުމުގެ ކުރިން ފެއިލްވާ ޓެސްޓެއް ހިމަނައިގެން. އެކަން ހިންގާပြီး އައުޓްޕުޓް ދައްކާ',
+          title: 'މަދުވި ޓެސްޓްތައް ލިޔޭ'
         },
         'find-bug': {
-          body: 'Find why [symptom] happens. Form one hypothesis at a time, prove or kill it with a measurement, and only then change code.',
-          title: 'Find the bug'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ބަގް ހޯލާ'
         },
         'tighten-diff': {
-          body: 'Reduce this change to the smallest diff that solves the problem. List what you would leave out and why.',
-          title: 'Keep the diff small'
+          body: 'މި ބަދަލުތައް، މައްސަލަ ހައްލުކުރާ އެންމެ ކުޑަ ޑިފްއަކަށް လഘުކުރޭ. ކޮންކަން ނުހިމަނާނެކަން އަދި ސަބަބު ލިސްޓް ކުރޭ.',
+          title: 'ޑިފް ކުޑަކުރޭ'
         },
         'scaffold-feature': {
-          body: 'Scaffold [feature] end to end: data model, entry point, tests and docs. Name every file you create.',
-          title: 'Scaffold a feature'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'Recover a broken state'
         },
         'write-readme': {
-          body: 'Write a README for this project: what it does, how to run it, how to verify it works, and the known limits.',
-          title: 'Write the README'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'README ލިޔޭ'
         },
         'api-endpoint': {
-          body: 'Add an endpoint for [resource]: route, validation, error cases and a test per case. Follow the existing patterns.',
-          title: 'Add an endpoint'
+          body: '[resource] އަށް އެންޑްޕޮއިންޓެއް އިތުރުކުރޭ: ރޫޓް، ቫލިޑޭޝަން، އެރަރ ކޭސް and ކޮންމެ ކޭސަކަށް ޓެސްޓެއް. ހުރި ޕެޓަރަންތަކަށް އަމަލް ކުރޭ.',
+          title: 'އެންޑްޕޮއިންޓެއް އިތުރުކުރޭ'
         },
         'ui-component': {
-          body: 'Build [component] with the existing primitives: states for loading, empty, error and full, plus keyboard access.',
+          body: 'ހުރި ޕްރިމިޓިވްސްތަކުން [component] ބިލްޑް ކުރޭ: ލޯޑިންގ، އެމްޕްޓީ، އެރަރ and ފੁੱލް ސްޓޭޓްތައް، އަދި ކީބޯޑް އެކްސެސް.',
           title: 'ޔޫއައި ކޮމްޕޯނެންޓެއް ބިނާކުރޭ'
         },
         'sample-data': {
@@ -2458,14 +2460,14 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'format-pass': {
           body: '[path] ގައި ފޯމެޓަރ ވަކި ކޮމިޓެކްގެ ގޮތުގައި ދައުރުކުރޭ، ދެން އަންނަ ޙަޤީޤީ ބަދަލު ކިޔަން ފަސޭހަވާނެގޮތަށް. ޑިފް އެއީ ހަމައެކަނި ފޯމެޓިންގކަން ސާބިތުކުރޭ.',
-          title: 'Formatter-only pass'
+          title: 'ފޯމެޓަރ-އޯންލީ ޕާސް'
         },
         'tour-codebase': {
-          body: 'Give me a reading tour of this codebase: the five files that explain most of it, in the right order, with one sentence each.',
-          title: 'Tour the codebase'
+          body: 'This state is broken: [symptom]. Determine what is still intact, back it up, then repair with one verifiable step at a time.',
+          title: 'ކޯޑްބޭސް ޓޫރް'
         },
         'teach-concept': {
-          body: 'Teach me [concept] starting from what I already know about [related thing], with one worked example and one trap.',
+          body: '[related thing] އާ ބެހޭގޮތުން އަހަރެމެން ދަންނަވާ ކަންތައްތަކުން ފެށިގެން [concept] އުނގަންނާ، އެކި ވަރކްޑް އެގްޒާމްޕަލެއް and އެކި ޓްރެޕެއް ހިމަނާ.',
           title: 'މަގްޒޫލް ހަދާލާ'
         },
         'trace-dataflow': {
@@ -2514,19 +2516,19 @@ ${mode} ޑިފޯލްޓް ދެމެހެއްޓުމަށް ހުސްކޮށް ދޫކޮ�
         },
         'remember-context': {
           body: 'މިއް ދައުން ޕްރީކްޓް ކޮންޓެޕް ކޮޓްކަން: [fact]. އެއް އަށް ދައުން ސެޝިއްން ބަން، ނުވައިނުން.',
-          title: 'Remember this context'
+          title: 'މި ކޮންޓެކްސްޓް ހަނދާނަގަންނާ'
         },
         'explain-my-style': {
           body: 'Read my last messages and describe my working style in five points, then tell me what you should change to fit it.',
-          title: 'Read my style'
+          title: 'ސްޓައިލް ކިޔެވޭ'
         },
         'release-checklist': {
           body: 'Write the release checklist for [version]: what is verified, what ships, what is announced, and the rollback trigger.',
-          title: 'Release checklist'
+          title: 'ރިލީޒް ޗެކްލިސްޓް'
         },
         'migration-plan': {
-          body: 'Write the migration plan for [change]: order of steps, what runs twice safely, and how to verify each stage.',
-          title: 'Migration plan'
+          body: '[change] އަށް މައިގްރޭޝަން ޕްލޭން ލިޔޭ: ފިޔަވަޅުތަކުގެ އޯޑަރ، ސޭފްކޮށް ދެފަހަރު ހިންގޭ 것ތައް، and ކޮންމެ ސްޓޭޖެއް ވަރިފައިކުރާނެ ގޮތް.',
+          title: 'މައިގްރޭޝަން ޕްލޭން'
         },
         'test-plan': {
           body: '[feature] މަށް ޓިސްޓް ޕްލެއން ލިޔަރުން: މަށްނެތި ކަވާއިން، އެއް ޓިސްޓް، އަށް ފަހައި ލިޔަރުން ޓިސްޓް.',

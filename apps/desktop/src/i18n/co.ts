@@ -538,7 +538,7 @@ export const co = defineLocale({
         openamer: 'Neutri in vetru cù accenti blu OpenAmer',
         'openamer-2026': 'Grigi neutri, azioni quasi nere, compositore à pillule — u standard 2026',
         slate: 'Blu ardesia frescu — tema di sviluppu focalizatu',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Telu di carta à strati, neru obsidianu, un signalu blu — u standard di u 2027'
       },
       themeSearchPlaceholder: 'Cerca i tuoi temi o u VS Code Marketplace…',
       themeMarketplaceTag: 'Da u VS Code Marketplace'
@@ -1955,7 +1955,9 @@ Lasciate vodu per guardà u predefinitu ${mode}.`,
       failedLoad: 'Fiascu à caricà i prughjetti',
       emptyTitle: 'Nisciunu prughjettu dispunibule',
       emptyDesc: "Nisciunu prughjettu d'automazione dispunibule nant'à stu servore."
-    }
+    },
+    runOk: 'Va bè',
+    runFailed: 'Fiascatu'
   },
   artifacts: {
     search: 'Circà artefatti...',
@@ -2117,7 +2119,7 @@ Lasciate vodu per guardà u predefinitu ${mode}.`,
       untitledChat: id => `Conversazione ${id}`,
       ageNow: 'avà',
       ageDay: 'g',
-      ageHour: 'h',
+      ageHour: 'ora',
       ageMin: 'min'
     },
     dateDivider: {
@@ -2829,7 +2831,7 @@ Lasciate vodu per guardà u predefinitu ${mode}.`,
     copy: 'Cupià',
     defaultModel: 'Mudellu predefinitu',
     freeTier: 'Livellu gratuitu',
-    pro: 'Pro',
+    pro: 'Pru',
     free: 'Gratuitu',
     price: (input, output) => `${input} in / ${output} fora per Mtok`,
     change: 'Cambià',
@@ -2845,7 +2847,7 @@ Lasciate vodu per guardà u predefinitu ${mode}.`,
     addProvider: 'Aghjunghje un furnidore',
     loadFailed: 'Ùn hè micca pussutu caricà i mudelli',
     noAuthenticatedProviders: 'Nisciunu furnidore autenticatu.',
-    pro: 'Pro',
+    pro: 'Pru',
     proNeedsSubscription: 'I mudelli Pro necessitanu un abbonamentu OpenAmer pagatu.',
     free: 'Gratuitu',
     freeTier: 'Livellu gratuitu',

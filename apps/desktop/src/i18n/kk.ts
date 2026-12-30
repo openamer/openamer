@@ -1947,7 +1947,9 @@ ${mode} әдепкі мәнін сақтау үшін бос қалдырыңы�
     everyDayOfWeekAt: (day, time) => `Әр ${day} сағат ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ай сайын ${dayOfMonth}-күні сағат ${time}`,
     everyHourAt: minute => `Әр сағаттың ${minute} минутында`,
-    actionsFor: title => `${title} әрекеттері`
+    actionsFor: title => `${title} әрекеттері`,
+    runOk: 'Жарайды',
+    runFailed: 'Сәтсіз'
   },
   artifacts: {
     search: 'Артефакттарды іздеу...',

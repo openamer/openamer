@@ -1927,7 +1927,9 @@ ${mode} 기본값을 유지하려면 비워 두세요.`,
       failedLoad: '블루프린트를 로드하지 못했습니다',
       emptyTitle: '사용 가능한 블루프린트 없음',
       emptyDesc: '이 백엔드에서 사용 가능한 자동화 블루프린트가 없습니다.'
-    }
+    },
+    runOk: '확인',
+    runFailed: '실패'
   },
   artifacts: {
     search: '아티팩트 검색...',

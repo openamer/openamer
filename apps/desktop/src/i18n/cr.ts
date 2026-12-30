@@ -1947,7 +1947,9 @@ export const cr = defineLocale({
     everyDayOfWeekAt: (day, time) => `ᑕᐦᑐ ${day} ᐁᑯ ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `ᑕᐦᑐᐲᓯᒼ ᑮᓯᑳᐤ ${dayOfMonth} ᐁᑯ ${time}`,
     everyHourAt: minute => `ᑕᐦᑐᑎᐸᐦᐃᑲᐣ ᐁᑯ :${minute}`,
-    actionsFor: title => `ᐃᑑᑕᒧᐏᓇ ᐅᐦᒋ ${title}`
+    actionsFor: title => `ᐃᑑᑕᒧᐏᓇ ᐅᐦᒋ ${title}`,
+    runOk: 'Miyo',
+    runFailed: 'Namôya kwayask'
   },
   artifacts: {
     search: 'Nānātam kā-ocihtāniwahk...',

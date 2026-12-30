@@ -191,7 +191,8 @@ export const sn = defineLocale({
         openamer: 'Neutrals yeglasi ine zvinowedzeredza zve OpenAmer blue',
         'openamer-2026': 'Grey dzisina ruvara, zviito zvakada kusviba, composer yepiritsi — mwero wa2026',
         slate: 'Bhuruu yeslate inotonhorera — theme yemugadziri akatarisisa',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Kanivhasi yemapepa akaturikidzana, rima rakasviba seobsidian, chiratidzo chimwe chebhuruu — chiyero cha2027'
       },
       themeSearchPlaceholder: 'Tsvaga ma theme ako kana VS Code Marketplace…',
       themeMarketplaceTag: 'Kubva kuVS Code Marketplace'
@@ -2942,7 +2943,9 @@ Siya pasina kuti uchengete zvakagara zviripo zve${mode}.`,
       failedLoad: 'Kutadza kurodha zvirongwa',
       emptyTitle: 'Hapana mapurani aripo',
       emptyDesc: 'Hapana mapurani eotomatiki aripo pane iyi backend.'
-    }
+    },
+    runOk: 'Zvakanaka',
+    runFailed: 'Zvakundikana'
   },
   artifacts: {
     search: 'Tsvaga zvinoburitswa...',

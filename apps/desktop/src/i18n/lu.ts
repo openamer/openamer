@@ -1340,7 +1340,9 @@ export const lu = defineLocale({
     actionsFor: title => `Mingilo ya ${title}`,
     failedUpdate: 'Kufilwa kushintulula mudimo wa kikondo',
     failedTrigger: 'Kufilwa kutendeka mudimo wa kikondo',
-    failedDelete: 'Kufilwa kufuta mudimo wa kikondo'
+    failedDelete: 'Kufilwa kufuta mudimo wa kikondo',
+    runOk: 'Eyo',
+    runFailed: 'Kulema'
   },
   artifacts: {
     search: 'Tafuta vitu...',

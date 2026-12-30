@@ -890,7 +890,7 @@ export const ga = defineLocale({
       moaDesc:
         'Cumraigh réamhshocraithe ainmneacha a thagann mar mhodail faoi sholáthraí Mixture of Agents. Is é an tiomsaitheoir an mhódil atá ag gníomhú - ritheann sé gach céim den lúb uirlise agus tá an chost is mó den rith á billeáiltear dá sholáthraí.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'tasg' : 'tascaí'} (${names}) fós á rith ar ${provider}, ní ar do phríomh-mhúnla.`,
+        `${count} auxiliary ${count === 1 ? 'tasg' : 'tascaí'} (${names}) still run on ${provider}, not your main model.`,
       otherProviders: 'soláthraití eile',
       setDefault: 'Socraigh mar réamhshocrú',
       addPreset: 'Cuir réamhshocrú leis',
@@ -1961,7 +1961,9 @@ Fág bán é chun réamhshocrú ${mode} a choinneáil.`,
       failedLoad: 'Níorbh fhéidir gormchlónna a lódáil',
       emptyTitle: 'Níl aon ghormchló ar fáil',
       emptyDesc: 'Níl aon ghormchló uathoibrithe ar fáil ar an gcúlpháirt seo.'
-    }
+    },
+    runOk: 'Ceart go leor',
+    runFailed: 'Theip'
   },
   artifacts: {
     search: 'Cuardaigh déantáin...',

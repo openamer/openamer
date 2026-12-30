@@ -217,7 +217,9 @@ export const ps = defineLocale({
     tabs: {
       jobs: 'کارونه',
       blueprints: 'بلو پرینټونه'
-    }
+    },
+    runOk: 'سمه ده',
+    runFailed: 'ناکام شو'
   },
   keybinds: {
     actions: {

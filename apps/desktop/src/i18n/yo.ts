@@ -1656,7 +1656,9 @@ export const yo = defineLocale({
       failedLoad: 'Kò lè gbé àkúnṣe',
       emptyTitle: 'Kò sí àkúnṣe péye',
       emptyDesc: 'Kò sí àkúnṣe ìtẹ́lẹ̀-ṣíṣe péye ní backend yìí.'
-    }
+    },
+    runOk: 'Ó dára',
+    runFailed: 'Kùnà'
   },
   profiles: {
     refreshing: 'Ń sọ àwọn profáìlì di tuntun',

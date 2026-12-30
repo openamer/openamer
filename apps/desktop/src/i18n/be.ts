@@ -1944,7 +1944,9 @@ export const be = defineLocale({
       failedLoad: 'Не ўдалося загрузіць шаблоны',
       emptyTitle: 'Няма даступных шаблонаў',
       emptyDesc: 'На гэтым бэкендзе няма даступных шаблонаў аўтаматызацыі.'
-    }
+    },
+    runOk: 'ОК',
+    runFailed: 'Памылка'
   },
   artifacts: {
     search: 'Пошук артэфактаў...',

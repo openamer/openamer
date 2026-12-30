@@ -714,7 +714,8 @@ export const tl = defineLocale({
         openamer: 'Glass neutral na may asul na accent ng OpenAmer',
         'openamer-2026': 'Neutral na grey, halos-black na mga aksyon, pill composer — ang pamantayan ng 2026',
         slate: 'Cool na slate blue — tema para sa nakatuon na developer',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'Patong-patong na papel na canvas, madilim na obsidian, isang asul na signal — ang pamantayan ng 2027'
       },
       themeSearchPlaceholder: 'Maghanap ng iyong mga tema o sa VS Code Marketplace…',
       themeMarketplaceTag: 'Mula sa VS Code Marketplace'
@@ -2708,7 +2709,9 @@ Iwanang blangko para panatilihin ang default na ${mode}.`,
       failedLoad: 'Nabigong ma-load ang mga blueprint',
       emptyTitle: 'Walang available na blueprint',
       emptyDesc: 'Walang available na automation blueprint sa backend na ito.'
-    }
+    },
+    runOk: 'Tama',
+    runFailed: 'Nabigo'
   },
   artifacts: {
     search: 'Maghanap ng artifact...',

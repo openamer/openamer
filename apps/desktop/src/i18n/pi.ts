@@ -2080,7 +2080,9 @@ export const pi = defineLocale({
     triggered: 'Cron ejecutado',
     deleted: 'Cron eliminado',
     created: 'Cron creado',
-    updated: 'Cron actualizado'
+    updated: 'Cron actualizado',
+    runOk: 'Sādhu',
+    runFailed: 'Asiddhaṃ'
   },
   artifacts: {
     search: 'Esetha nimmāni...',

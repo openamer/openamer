@@ -1426,7 +1426,7 @@ export const no = defineLocale({
     loadingStatus: 'Laster inn status...',
     recentLogs: 'Nylige logger',
     noLogs: 'Ingen logger lastet inn ennå.',
-    days: count => `${count}d`,
+    days: count => `${count}nnonse`,
     statSessions: 'Økter',
     statApiCalls: 'API-kall',
     statTokens: 'Tokens inn/ut',
@@ -1943,7 +1943,9 @@ La stå tom for å beholde ${mode}-standarden.`,
       failedLoad: 'Kunne ikke laste inn maler',
       emptyTitle: 'Ingen maler tilgjengelig',
       emptyDesc: 'Ingen automatiseringsmaler er tilgjengelig på denne backend-en.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Mislyktes'
   },
   artifacts: {
     search: 'Søk etter artefakter...',
@@ -2830,7 +2832,7 @@ La stå tom for å beholde ${mode}-standarden.`,
     addProvider: 'Legg til leverandør',
     loadFailed: 'Kunne ikke laste inn modeller',
     noAuthenticatedProviders: 'Ingen autentiserte leverandører.',
-    pro: 'Pro',
+    pro: 'Proff',
     proNeedsSubscription: 'Pro-modeller krever et betalt OpenAmer-abonnement.',
     free: 'Gratis',
     freeTier: 'Gratisnivå',

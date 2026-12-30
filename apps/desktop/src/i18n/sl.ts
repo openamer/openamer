@@ -1945,7 +1945,9 @@ Pustite prazno za ohranitev privzete vrednosti ${mode}.`,
       failedLoad: 'Predlog ni bilo mogoče naložiti',
       emptyTitle: 'Ni razpoložljivih predlog',
       emptyDesc: 'Na tem zaledju ni razpoložljivih predlog avtomatizacij.'
-    }
+    },
+    runOk: 'V redu',
+    runFailed: 'Neuspešno'
   },
   artifacts: {
     search: 'Iskanje artefaktov ...',

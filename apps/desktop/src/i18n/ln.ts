@@ -1914,7 +1914,7 @@ export const ln = defineLocale({
     yoloArmed: 'YOLO etyami mpo na chat oyo',
     yoloOff: 'YOLO ezipami',
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} mpo na session oyo`,
-    yoloTitle: 'YOLO',
+    yoloTitle: 'Bomoi mbala moko',
     yoloToggleFailed: 'Ekoki te kobongola YOLO',
     profileStatus: current =>
       `Profil: ${current}. Salela /profile <name> to esaleli ya kopona "Session ya sika" mpo na kobanda lisolo na profil mosusu.`,
@@ -2853,7 +2853,9 @@ Ostavite prazno kako biste zadržali ${mode} zadano.`,
       failedLoad: 'Kokɔtisa maplani elongi te',
       emptyTitle: 'Maplani ezali te',
       emptyDesc: 'Maplani ya misala ya yango moko ezali te na sistɛmi oyo ya nsima.'
-    }
+    },
+    runOk: 'Malamu',
+    runFailed: 'Ekweyi'
   },
   artifacts: {
     search: 'Luka biloko...',

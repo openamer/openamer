@@ -983,7 +983,7 @@ export const cu = defineLocale({
       moaDesc:
         'Настройте именованныи пресеты, которыи появляются как модели у провайдера Mixture of Agents. Агрегатор есть действующая модель — он исполняет каждый шаг цикла инструментов, и большая часть стоимости запуска выставляется его провайдеру.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} вспомогательная задача${count === 1 ? '' : 's'} (${names}) по-прежнему исполняется на ${provider}, а не на вашей основной модели.`,
       otherProviders: 'другие провайдеры',
       setDefault: 'Сделать по умолчанию',
       addPreset: 'Добавить пресет',
@@ -1873,7 +1873,9 @@ export const cu = defineLocale({
     failedLoad: 'Не удалось загрузить задачи cron',
     failedUpdate: 'Не удалось обновить задачу cron',
     failedTrigger: 'Не удалось запустить задачу cron',
-    failedDelete: 'Не удалось удалить задачу cron'
+    failedDelete: 'Не удалось удалить задачу cron',
+    runOk: 'Добро',
+    runFailed: 'Неуспѣхъ'
   },
   artifacts: {
     search: 'Ищи артефакты...',

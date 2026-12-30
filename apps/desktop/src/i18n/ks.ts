@@ -1869,7 +1869,9 @@ ${mode} डिफॉल्ट रखने के लिए खाली छो�
       failedLoad: 'بیپ لینز لوڈ کرنے میں ناکامی',
       emptyTitle: 'کوئی بیپ لین دستیاب نہیں',
       emptyDesc: 'اس بیک اینڈ پر کوئی آٹومیشن بیپ لین دستیاب نہیں'
-    }
+    },
+    runOk: 'ٹھیک ہے',
+    runFailed: 'ناکام'
   },
   artifacts: {
     refreshing: 'آرٹیفیکٹس تازہ کرن',
@@ -2242,7 +2244,7 @@ ${mode} डिफॉल्ट रखने के लिए खाली छो�
     themeSuggestions: 'ڈیسک ٹاپ تھیم کے تجاویز',
     noMatchingThemes: 'کوئی مطابقت تھیم نہیں',
     themeTryPre: 'کوشش',
-    themeTryPost: '.',
+    themeTryPost: '۔',
     attachLabel: 'بڑکھن',
     files: 'فائلیں...',
     folder: 'فولڈر...',

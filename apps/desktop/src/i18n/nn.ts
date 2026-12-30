@@ -1514,7 +1514,9 @@ Lat feltet stå tomt for å behalda standarden for ${mode}.`,
       failedLoad: 'Kunne ikkje laste blåkopiar',
       emptyTitle: 'Ingen blåkopiar tilgjengelege',
       emptyDesc: 'Ingen automatiseringsblåkopiar er tilgjengelege på denne bakenden.'
-    }
+    },
+    runOk: 'Greitt',
+    runFailed: 'Mislykka'
   },
   install: {
     incompleteTokenTest: 'Skriv inn ein sessions token før du testar dette grensesnittet.',

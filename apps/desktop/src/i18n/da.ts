@@ -879,7 +879,7 @@ export const da = defineLocale({
       moaDesc:
         'Konfigurer navngivne forudindstillinger, der vises som modeller under Mixture of Agents-provideren. Aggregatoren er den handlende model – den kører hvert trin i værktøjsløkken, og størstedelen af kørselens omkostninger faktureres til dens provider.',
       staleAux: (count, names, provider) =>
-        `${count} ${count === 1 ? 'opgave' : 'opgaver'} (${names}) kører stadig på ${provider}, ikke din hovedmodel.`,
+        `${count} ${count === 1 ? 'opgave' : 'opgaver'} (${names}) kører stadig på ${provider}, ikke din primære model.`,
       otherProviders: 'andre providere',
       setDefault: 'Angiv som standard',
       addPreset: 'Tilføj forudindstilling',
@@ -1940,7 +1940,9 @@ Lad stå tomt for at beholde ${mode} standarden.`,
       failedLoad: 'Kunne ikke indlæse skabeloner',
       emptyTitle: 'Ingen skabeloner tilgængelige',
       emptyDesc: 'Ingen automatiseringsskabeloner er tilgængelige på denne backend.'
-    }
+    },
+    runOk: 'OK',
+    runFailed: 'Mislykkedes'
   },
   artifacts: {
     search: 'Søg artefakter...',

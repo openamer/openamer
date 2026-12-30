@@ -532,7 +532,7 @@ export const wo = defineLocale({
         openamer: 'Neutres verre ak accents bleu OpenAmer',
         'openamer-2026': 'Gris neutral, aksyon near-black, konpozitè pil — estanda 2026',
         slate: 'Bleu ardoise frèt — thèm devlopèr konsantre',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanevaas bu papye bu ñu boole, ñuul bu obsidiyen, benn màndarg bu bulu — standard bu 2027'
       },
       themeSearchPlaceholder: 'Recherchi toz thèm ou oswa VS Code Marketplace…',
       themeMarketplaceTag: 'Ji VS Code Marketplace'
@@ -2914,7 +2914,9 @@ Bàyyil mu neen ngir wéy di jëfandikoo ${mode} bu ñu def ci njëlbéen.`,
       failedLoad: 'Lu mënul charger blueprints yi',
       emptyTitle: 'Amul blueprint',
       emptyDesc: 'Amul automation blueprints ci backend bi.'
-    }
+    },
+    runOk: 'Wàll',
+    runFailed: 'Jeex na'
   },
   artifacts: {
     search: 'Sëttal artifacts...',

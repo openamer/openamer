@@ -714,7 +714,7 @@ export const ha = defineLocale({
         openamer: 'Tsaka-tsakin gilashi da launukan shuɗi na OpenAmer',
         'openamer-2026': "Kasuwanin jimayi, ayyuka mai kusan duwa, mai tsara kwaya — ƙa'ida ta 2026",
         slate: 'Bule mai sanyi na slate — jimayi mai mayar da hankali ga masu haɓawa',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': "Zanen takarda mai yadudduka, duhun obsidian, sigina shuɗi ɗaya — ma'aunin 2027"
       },
       themeSearchPlaceholder: 'Nemo jimayinka ko VS Code Marketplace…',
       themeMarketplaceTag: 'Daga VS Code Marketplace'
@@ -1672,7 +1672,9 @@ Barin fanko don adana ${mode} tsoho.`,
     tabs: {
       jobs: 'Ayyuka',
       blueprints: 'Zane-zane'
-    }
+    },
+    runOk: 'To',
+    runFailed: 'Ya gaza'
   },
   artifacts: {
     search: 'Nemo abubuwa...',

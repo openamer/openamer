@@ -489,7 +489,7 @@ export const jv = defineLocale({
         openamer: 'Netral kaca karo aksen biru OpenAmer',
         'openamer-2026': 'Werna abu-abu netral, aksi meh ireng, komposer pil — standar 2026',
         slate: 'Biru slate adhem — tema pangembang fokus',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kanvas kertas berlapis, peteng obsidian, siji sinyal biru — standar 2027'
       },
       themeSearchPlaceholder: 'Golek tema sampeyan utawa VS Code Marketplace…',
       themeMarketplaceTag: 'Saka VS Code Marketplace'
@@ -3059,7 +3059,9 @@ Kosongake kanggo njaga standar ${mode}.`,
       failedLoad: 'Gagal ngemot cithakan',
       emptyTitle: 'Ora ana cithakan',
       emptyDesc: 'Ora ana cithakan otomatisasi ing backend iki.'
-    }
+    },
+    runOk: 'Oke',
+    runFailed: 'Gagal'
   },
   onboarding: {
     headerTitle: 'Ayo nyiyapake OpenAmer Agent',

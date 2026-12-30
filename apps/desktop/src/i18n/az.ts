@@ -531,7 +531,7 @@ export const az = defineLocale({
         openamer: 'Şüşəvari neytral tonlar, OpenAmer mavi vurğuları ilə',
         'openamer-2026': 'Neytral bozlar, demək olar ki, qara əməliyyatlar, həbvari kompozitor — 2026 standartı',
         slate: 'Sərin şifer mavisi — fokuslanmış tərtibatçı teması',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Qat-qat kağız kanvas, obsidian qaranlığı, bir mavi siqnal — 2027 standartı'
       },
       themeSearchPlaceholder: 'Temalarınızda və ya VS Code Marketplace-də axtarın…',
       themeMarketplaceTag: 'VS Code Marketplace-dən'
@@ -1943,7 +1943,9 @@ ${mode} standartını saxlamaq üçün boş qoy.`,
     monthlyOnDayAt: (dayOfMonth, time) => `Hər ay ${dayOfMonth}-də ${time}-da`,
     everyHourAt: minute => `Hər saat :${minute}-da`,
     actionsFor: title => `${title} üçün əməliyyatlar`,
-    modelLabel: 'Model'
+    modelLabel: 'Model',
+    runOk: 'Tamam',
+    runFailed: 'Uğursuz'
   },
   artifacts: {
     search: 'Artefaktları axtar...',

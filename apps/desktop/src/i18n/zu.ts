@@ -483,7 +483,8 @@ export const zu = defineLocale({
         'openamer-2026':
           'Areyi ezithile ngokwezinyathelo, izenzo ezimnyama kakhulu, umhleli weziphuthu — isilinganiso sika-2026',
         slate: 'Iblue elihlaza elimfushane — ithema yomphakathi ohlonipheka',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027':
+          'I-canvas yephepha elinezingqimba, umnyama we-obsidian, isignali eyodwa eluhlaza okwesibhakabhaka — izinga lika-2027'
       },
       themeSearchPlaceholder: 'Sesha izithema zakho noma i-VS Code Marketplace…',
       themeMarketplaceTag: 'Kusuka ku-VS Code Marketplace'
@@ -1390,7 +1391,7 @@ export const zu = defineLocale({
     promptRequired: 'Isicelo siyadingeka.',
     promptScheduleRequired: 'Isicelo nesikhathi ziyadingeka.',
     scheduleRequired: 'Isikhathi siyadingeka.',
-    scriptOnlyEditHint: 'Script-only job (no AI prompt). Job id:',
+    scriptOnlyEditHint: 'Umsebenzi weskripthi kuphela (akukho umyalezo we-AI). I-ID yomsebenzi:',
     saveChanges: 'Gcina izinguquko',
     createAction: 'Dala i-cron',
     tabs: {
@@ -1501,7 +1502,9 @@ export const zu = defineLocale({
     everyDayOfWeekAt: (day, time) => `Njalo ${day} ngo ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Njalo ngenyanga ngosuku ${dayOfMonth} ngo ${time}`,
     everyHourAt: minute => `Njalo ngehora ngo :${minute}`,
-    actionsFor: title => `Izenzo ze ${title}`
+    actionsFor: title => `Izenzo ze ${title}`,
+    runOk: 'Kulungile',
+    runFailed: 'Kwehlulekile'
   },
   artifacts: {
     search: 'Cwaninga izinto...',

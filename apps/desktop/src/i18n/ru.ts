@@ -1945,7 +1945,9 @@ export const ru = defineLocale({
       failedLoad: 'Не удалось загрузить шаблоны',
       emptyTitle: 'Нет доступных шаблонов',
       emptyDesc: 'На этом бэкенде нет доступных шаблонов автоматизации.'
-    }
+    },
+    runOk: 'ОК',
+    runFailed: 'Не удалось'
   },
   artifacts: {
     search: 'Поиск артефактов...',
@@ -1970,7 +1972,7 @@ export const ru = defineLocale({
     colTitleLink: 'Заголовок ссылки',
     colTitleFile: 'Название',
     colTitleDefault: 'Заголовок / название',
-    colLocationLink: 'URL',
+    colLocationLink: 'Ссылка',
     colLocationFile: 'Путь',
     colLocationDefault: 'Расположение',
     colSession: 'Сеанс',

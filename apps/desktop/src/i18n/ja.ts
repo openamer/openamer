@@ -1951,7 +1951,9 @@ export const ja = defineLocale({
       failedLoad: 'ブレーンプリントの読み込みに失敗しました',
       emptyTitle: '利用できるブレーンプリントはありません',
       emptyDesc: 'このバックエンドで利用できる自動化ブレーンプリントはありません。'
-    }
+    },
+    runOk: '了解',
+    runFailed: '失敗しました'
   },
   artifacts: {
     search: 'アーティファクトを検索...',

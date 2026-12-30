@@ -1941,7 +1941,9 @@ Skildu autt til að halda sjálfgefnu stillingunni ${mode}.`,
     customHint: 'Cron-segð eða setningar eins og „á klukkustundar fresti“ eða „á virkum dögum kl. 9“.',
     optional: 'Valfrjálst',
     promptRequired: 'Prompt er nauðsynlegt.',
-    promptScheduleRequired: 'Prompt og tímasetning eru nauðsynleg.'
+    promptScheduleRequired: 'Prompt og tímasetning eru nauðsynleg.',
+    runOk: 'Í lagi',
+    runFailed: 'Mistókst'
   },
   artifacts: {
     search: 'Leita í hleðslueyðum...',

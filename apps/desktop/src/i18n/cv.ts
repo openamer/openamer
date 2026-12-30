@@ -602,7 +602,9 @@ Deixa en blanc per mantenir el ${mode} per defecte.`,
       failedLoad: 'Чертĕжĕсĕ кайташмаш',
       emptyTitle: 'Чертĕжĕсĕ юк',
       emptyDesc: 'Ман бэкенд-ра автоматизация чертĕжĕсĕ юк.'
-    }
+    },
+    runOk: 'Ӑнӑҫ',
+    runFailed: 'Ӑнӑҫмарӗ'
   },
   zones: {
     showHeader: 'Кăрăк кăтарт',

@@ -538,7 +538,7 @@ export const gd = defineLocale({
         openamer: 'Neutraleach glainne le cinnte gorm OpenAmer',
         'openamer-2026': 'Liath neodrach, gnìomhan faisg air dubh, sgrìobhaiche pill — an inbhe 2026',
         slate: 'Gorm sglèata fionnar — cuspair luchd-leasachaidh le fòcas',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Canabhas pàipeir le sreathan, dorcha obsidian, aon chomharra gorm — inbhe 2027'
       },
       themeSearchPlaceholder: 'Lorg do chuspairean no VS Code Marketplace…',
       themeMarketplaceTag: 'Bhon VS Code Marketplace'
@@ -1975,7 +1975,9 @@ Fàg falamh airson a chumail a' bhun-roghainn ${mode}`,
     everyDayOfWeekAt: (day, time) => `Gach ${day} aig ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Mìosach air latha ${dayOfMonth} aig ${time}`,
     everyHourAt: minute => `Gach uair aig :${minute}`,
-    actionsFor: title => `Gnìomhan airson ${title}`
+    actionsFor: title => `Gnìomhan airson ${title}`,
+    runOk: 'Ceart',
+    runFailed: "Dh'fhàillig"
   },
   artifacts: {
     search: 'Lorg tàcaran...',

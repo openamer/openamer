@@ -1688,7 +1688,9 @@ Accu ɗum meho ngam reende goowaaɗo ${mode}.`,
     pauseTitle: 'Dartinde',
     triggerNow: 'Fuɗɗin jooni',
     edit: 'Waylu cron',
-    deleteTitle: 'Momtu gol cron?'
+    deleteTitle: 'Momtu gol cron?',
+    runOk: 'Moƴƴi',
+    runFailed: 'Ronkii'
   },
   composer: {
     urlPlaceholder: 'https://example.com/post',

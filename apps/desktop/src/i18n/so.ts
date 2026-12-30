@@ -175,7 +175,7 @@ export const so = defineLocale({
         openamer: 'Dhalo dhexdhexaad ah oo leh qurxino buluug ah OpenAmer',
         'openamer-2026': 'Caddooyin aan mid ahayn, tallaabooyin oo aad u dhow, qoray qaab leh — heerka 2026',
         slate: 'Buleen slate oo qabow — qaabka horumarka ee diiran',
-        'openamer-2027': 'Layered paper canvas, obsidian dark, one blue signal — the 2027 standard'
+        'openamer-2027': 'Kawaanka warqad lakabaysan, madow obsidian, hal calaamad buluug ah — halbeegga 2027'
       },
       themeSearchPlaceholder: 'Raadi qaababadaada ama VS Code Marketplace…',
       themeMarketplaceTag: 'Ka soo VS Code Marketplace'
@@ -574,7 +574,7 @@ export const so = defineLocale({
       moaDesc:
         'Deji preset-yada magaca leh ee qaab ahaan loo arko oo ka hoos qaabka Mixture of Agents. Waa aggregator-ka model-ka shaqaynaya - wuxuu yeelaa tallaabo kasta oo wareegga qalabka iyo qaybta ugu badan ee kharashadka rundiilka lagu bixiyaa bixiyaha sa.',
       staleAux: (count, names, provider) =>
-        `${count} auxiliary task${count === 1 ? '' : 's'} (${names}) still run on ${provider}, not your main model.`,
+        `${count} hawl caawinaad${count === 1 ? '' : 's'} (${names}) weli waxay ku shaqaysaa ${provider}, ma aha moodelkaaga ugu weyn.`,
       otherProviders: 'bixiyayaasha kale',
       setDefault: 'Sii caadi ah',
       addPreset: 'Ku dar preset',
@@ -1756,7 +1756,9 @@ Ka tag madhan si aad u sii haysato ${mode} caadiga ah.`,
     everyDayOfWeekAt: (day, time) => `${day} kasta ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Bil kasta maalinta ${dayOfMonth} ${time}`,
     everyHourAt: minute => `Saacad kasta :${minute}`,
-    actionsFor: title => `Ficilada ${title}`
+    actionsFor: title => `Ficilada ${title}`,
+    runOk: 'Hagaag',
+    runFailed: 'Guuldarraystay'
   },
   artifacts: {
     refreshing: 'Cusboonaysiinta',
