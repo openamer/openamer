@@ -162,7 +162,7 @@ export function OverlayNav({ footer, groups }: { footer?: ReactNode; groups: Ove
 
   const toggle = (id: string) =>
     setToggled(previous => {
-      const current = previous[id] ?? (id === activeParentId)
+      const current = previous[id] ?? id === activeParentId
 
       return { ...previous, [id]: !current }
     })

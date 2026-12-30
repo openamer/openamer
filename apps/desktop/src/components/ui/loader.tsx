@@ -451,8 +451,7 @@ function tracePath(pointAt: PointAt, detailScale: number, steps: number) {
 // The shapes breathe: two thirds of the amplitude comes from a slow sine so the
 // outline is never at rest.
 function pulseScale(elapsed: number, timing: CurveTiming, phaseOffset: number) {
-  const pulse =
-    ((elapsed + phaseOffset * timing.pulseDurationMs) % timing.pulseDurationMs) / timing.pulseDurationMs
+  const pulse = ((elapsed + phaseOffset * timing.pulseDurationMs) % timing.pulseDurationMs) / timing.pulseDurationMs
 
   return 0.52 + ((Math.sin(pulse * TWO_PI + 0.55) + 1) / 2) * 0.48
 }
