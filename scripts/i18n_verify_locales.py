@@ -107,6 +107,30 @@ def repeated_stem(path: Path) -> list[str]:
     return hits
 
 
+# --- doubled plural noun: prose word repeated by its own ternary ------------
+# Same rule and same regex as
+# tests/ci/test_desktop_i18n_catalog_files.py::test_no_catalog_emits_the_plural_noun_twice.
+# Measured 2026-12-30: the rolling i18n publish wrote 10 such strings into
+# eo, hi (7), zh-hant and zh. CI went red on the daily-release commit, the
+# release gate refused to upload anything, and v261230 shipped with 0 assets.
+# Holding the locale back here means the string never reaches a branch.
+_DOUBLED_PLURAL = re.compile(
+    r"(?<![\w$])(?P<word>[^\s${}'\"`]{2,})"
+    r"(?=\$\{[^{}]*===\s*1\s*\?\s*['\"](?P=word)['\"])"
+)
+
+
+def doubled_plural(path: Path) -> list[str]:
+    """Offenders in one catalog file: a noun emitted as prose and again in the ternary."""
+    hits: list[str] = []
+    for lineno, line in enumerate(
+        path.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+    ):
+        if _DOUBLED_PLURAL.search(line):
+            hits.append(f"{lineno}: {line.strip()[:100]}")
+    return hits
+
+
 def extract(locale: str) -> dict:
     out = REPO / "tmp" / f"i18n_verify_{locale}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -273,6 +297,7 @@ def verify(locale: str, en: dict) -> dict:
         "total_strings": len(translatable),
         "parse_errors": parse_errors(locale),
         "dup_stem": repeated_stem(I18N / f"{locale}.ts"),
+        "doubled_plural": doubled_plural(I18N / f"{locale}.ts"),
         "wrong_script": wrong_script(locale, prose_text, en_text),
         # A fallback-only locale (see scripts/i18n_policy.py) is supposed to
         # hold the English source. Any value that differs was invented by a
@@ -323,6 +348,7 @@ def main() -> int:
             continue
         ok = (not r["missing_sections"] and not r["extra"] and not r["broken_placeholders"]
               and not r["brand"] and not r["parse_errors"] and not r["dup_stem"]
+              and not r["doubled_plural"]
               and not r["fabricated"])
         if not ok:
             bad += 1
@@ -330,7 +356,8 @@ def main() -> int:
               f"{r['untranslated']:>6} {len(r['missing_sections']):>7} "
               f"{len(r['broken_placeholders']):>6} {len(r['brand']):>6} {len(r['parse_errors']):>9} "
               f"{len(r['dup_stem']):>7}")
-        for key in ("missing_sections", "extra", "broken_placeholders", "dup_stem"):
+        for key in ("missing_sections", "extra", "broken_placeholders", "dup_stem",
+                    "doubled_plural"):
             if r[key]:
                 print(f"    {key}: {r[key][:6]}")
         if r["brand"]:

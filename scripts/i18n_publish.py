@@ -85,6 +85,8 @@ def problems_of(row: dict) -> list[str]:
         problems.append("brand")
     if row.get("dup_stem"):
         problems.append(f"{len(row['dup_stem'])} repeated stem")
+    if row.get("doubled_plural"):
+        problems.append(f"{len(row['doubled_plural'])} doubled plural noun")
     if row.get("missing_sections"):
         problems.append(f"{len(row['missing_sections'])} missing")
     if row.get("extra"):
