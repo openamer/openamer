@@ -26,6 +26,9 @@ permissions:
   # arrive through a PR), so the release job opens a PR and tries to merge it.
   # Without this scope `gh pr create` fails and the release never happens.
   pull-requests: write
+  # daily-release.py reads this repository's own CI runs to see whether today's
+  # tag sits on a commit CI rejected, and moves the tag onto main HEAD if so.
+  actions: read
 
 jobs:
   daily-release:
@@ -66,6 +69,12 @@ jobs:
           # is idempotent (no-op if today's tag already exists), so compute
           # the tag the same way it does.
           TAG="v$(date -u +%y%m%d)"
+          # The script may have moved a tag whose commit cannot pass CI onto
+          # today's main HEAD (measured 2026-12-30: v261230 stayed on a red
+          # commit and shipped 0 assets). Re-read the tag from the remote first,
+          # otherwise `sha` would still name the old commit and the installer
+          # jobs would check out the very revision the gate just rejected.
+          git fetch --force --tags origin
           # Resolve the commit the tag actually names (annotated tag -> commit,
           # hence ^{commit}). Downstream jobs need a commit, not a tag name:
           # "the artifact was built from the release commit" can only be checked
