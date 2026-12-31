@@ -108,24 +108,90 @@ def sign_announcement(home: Optional[Path] = None, *,
 
 REPO_BASE = "https://raw.githubusercontent.com/openamer/openamer/main/directory/a2a"
 
+# Registry announcements are static files (committed to a repo or uploaded to a
+# dataset). The 300 s freshness window that guards *live* exchanges would make
+# a registry file unusable minutes after signing, so registry reads allow a
+# month-wide window instead (the same order as the 30 d insight TTL in
+# meshlearn.py).
+REGISTRY_TOLERANCE = 30 * 24 * 3600
+
+
+def _status_reason(code: int) -> str:
+    """Human-readable meaning of a registry HTTP status, so a caller can tell
+    401 (needs a token) from 404 (no such node — or the wrong base URL)."""
+    if code == 401:
+        return ("HTTP 401 — the registry requires a token for this path "
+                "(pass --token or set A2A_REGISTRY_TOKEN)")
+    if code == 403:
+        return "HTTP 403 — the token is not allowed to read this path"
+    if code == 404:
+        return "HTTP 404 — no announcement for this fingerprint at that URL"
+    if code == 429:
+        return "HTTP 429 — rate limited by the registry"
+    return f"HTTP {code}"
+
+
+@dataclass
+class FetchResult:
+    """Outcome of one registry fetch.
+
+    ``announcement`` is set only when the payload arrived, parsed and verified.
+    Otherwise ``status`` is the HTTP status the registry answered with (``None``
+    when no response arrived) and ``reason`` says what went wrong — a private
+    registry without a token answers 401, which is not "this node is unknown".
+    """
+
+    announcement: Optional[Announcement] = None
+    status: Optional[int] = None
+    reason: str = ""
+
+    @property
+    def ok(self) -> bool:
+        return self.announcement is not None
+
+
+def fetch_announcement_result(fingerprint: str, repo_base: str = REPO_BASE,
+                              timeout: float = 20.0,
+                              token: Optional[str] = None,
+                              tolerance: int = REGISTRY_TOLERANCE) -> FetchResult:
+    """Fetch + verify an announcement and report *why* when it cannot be used.
+
+    ``token`` is sent as ``Authorization: Bearer <token>`` so a private registry
+    (e.g. a Hugging Face dataset) is readable; without it that same URL answers
+    401, which a None-only return value cannot tell apart from a missing node.
+    """
+    url = f"{repo_base.rstrip('/')}/{fingerprint}.json"
+    headers = {"Authorization": f"Bearer {token}"} if token else {}
+    try:
+        with request.urlopen(request.Request(url, headers=headers), timeout=timeout) as r:
+            raw = r.read().decode("utf-8")
+    except error.HTTPError as e:
+        return FetchResult(status=e.code, reason=_status_reason(e.code))
+    except Exception as e:
+        return FetchResult(reason=f"{type(e).__name__}: {e}")
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        return FetchResult(status=200, reason="HTTP 200 but the body is not JSON")
+    if not isinstance(data, dict):
+        return FetchResult(status=200, reason="HTTP 200 but the body is not an announcement object")
+    try:
+        ann = Announcement.from_dict(data)
+    except TypeError:
+        return FetchResult(status=200, reason="the body has no announcement fields")
+    if not ann.verify(tolerance=tolerance):
+        return FetchResult(status=200, reason="signature or timestamp verification failed")
+    return FetchResult(announcement=ann, status=200, reason="ok")
+
 
 def fetch_announcement(fingerprint: str, repo_base: str = REPO_BASE,
-                       timeout: float = 20.0) -> Optional[Announcement]:
+                       timeout: float = 20.0, token: Optional[str] = None,
+                       tolerance: int = REGISTRY_TOLERANCE) -> Optional[Announcement]:
     """Fetch + verify a signed announcement by its fingerprint from the GitHub
     registry directory (read-only, public — no token needed)."""
-    url = f"{repo_base.rstrip('/')}/{fingerprint}.json"
-    try:
-        with request.urlopen(request.Request(url), timeout=timeout) as r:
-            raw = r.read().decode("utf-8")
-            data = json.loads(raw)
-    except error.HTTPError:
-        return None
-    except Exception:
-        return None
-    ann = Announcement.from_dict(data)
-    if ann.verify() and ann.ts > 0:
-        return ann
-    return None
+    return fetch_announcement_result(
+        fingerprint, repo_base=repo_base, timeout=timeout,
+        token=token, tolerance=tolerance).announcement
 
 
 def local_announcements_dir(home: Optional[Path] = None) -> Path:
