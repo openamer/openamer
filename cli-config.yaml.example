@@ -1634,3 +1634,19 @@ updates:
 #     - network_request                 # HTTP requests (web_search, etc.)
 #     - code_execution                  # execute_code tool
 #     - plugin_install                  # plugin_manage install
+
+
+# =============================================================================
+# Team registry (optional) — a shared node directory for a private team
+# =============================================================================
+# A registry is a Hugging Face dataset (private by default) whose root holds
+# one signed JSON per node: <fingerprint>.json. `openamer a2a announce`
+# publishes to registry_repo when no --registry flag is given, and
+# `openamer a2a directory <fingerprint> --repo <base>` reads a node back.
+# The token comes from --token, $A2A_REGISTRY_TOKEN or $HF_TOKEN.
+#
+# team:
+#   enabled: false                      # default: off
+#   registry_repo: ""                   # Hugging Face dataset id, e.g. "owner/team-registry"
+#   node_name: ""                       # optional label for this node in the team
+#   role: ""                            # optional role label (denken | vision | werkzeug | training)

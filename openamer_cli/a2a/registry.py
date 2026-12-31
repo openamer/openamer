@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
 from dataclasses import dataclass, asdict, field
 from pathlib import Path
@@ -208,3 +209,101 @@ def save_announcement(ann: Announcement, home: Optional[Path] = None) -> Path:
     out = d / f"{ann.fingerprint}.json"
     out.write_text(json.dumps(ann.to_dict(), indent=2), encoding="utf-8")
     return out
+
+
+# --- publishing to a registry ------------------------------------------------
+
+_HF_DATASET_URL_RE = re.compile(
+    r"^https?://huggingface\.co/datasets/([^/]+/[^/]+)"
+    r"(?:/(?:resolve|tree)/([^/]+))?/?$")
+_HF_DATASET_ID_RE = re.compile(
+    r"^[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*$")
+_HF_DATASETS_BASE = "https://huggingface.co/datasets/{repo_id}/resolve/{rev}"
+
+
+def registry_base(value: str) -> str:
+    """Normalise a registry reference to the base URL ``fetch_announcement``
+    reads (``<base>/<fingerprint>.json``).
+
+    Accepts a full URL — the ``.../resolve/<rev>`` download base as well as the
+    dataset page URL — and the bare ``owner/dataset`` id of a Hugging Face
+    dataset. Anything else is returned stripped of trailing slashes.
+    """
+    value = (value or "").strip().rstrip("/")
+    if value.startswith(("http://", "https://")):
+        m = _HF_DATASET_URL_RE.match(value)
+        if m:  # dataset page or tree URL -> the resolve base of that revision
+            return _HF_DATASETS_BASE.format(
+                repo_id=m.group(1), rev=m.group(2) or "main")
+        return value
+    if _HF_DATASET_ID_RE.match(value):
+        return _HF_DATASETS_BASE.format(repo_id=value, rev="main")
+    return value
+
+
+def announcement_url(repo_base: str, fingerprint: str) -> str:
+    """The URL a node's announcement occupies in a registry."""
+    return f"{repo_base.rstrip('/')}/{fingerprint}.json"
+
+
+def hf_dataset_target(repo_base: str) -> Optional[tuple]:
+    """``(repo_id, revision)`` when ``repo_base`` is a Hugging Face dataset
+    URL, else ``None``. That is the only kind of registry this module can
+    write to: the dataset is a git repository behind the Hub API."""
+    m = re.match(
+        r"^https?://huggingface\.co/datasets/([^/]+/[^/]+)"
+        r"(?:/resolve/([^/]+))?/?$", (repo_base or "").strip())
+    if not m:
+        return None
+    return m.group(1), (m.group(2) or "main")
+
+
+@dataclass
+class PublishResult:
+    """Outcome of an upload attempt: ``ok`` plus the URL and, on failure, why."""
+
+    ok: bool
+    url: str
+    reason: str = ""
+
+
+def publish_announcement(ann: Announcement, repo_base: str,
+                         token: Optional[str] = None) -> PublishResult:
+    """Upload a signed announcement to a Hugging Face dataset registry.
+
+    ``<fingerprint>.json`` lands at the dataset root — exactly the URL
+    ``fetch_announcement(fingerprint, repo_base=..., token=...)`` reads back.
+    Needs the optional ``huggingface_hub`` package and a token with write
+    access; any other registry base (e.g. the public GitHub directory) is
+    committed by hand from the staged file.
+    """
+    url = announcement_url(repo_base, ann.fingerprint)
+    target = hf_dataset_target(repo_base)
+    if target is None:
+        return PublishResult(
+            False, url,
+            "not a Hugging Face dataset URL — commit the staged file by hand")
+    if not token:
+        return PublishResult(
+            False, url,
+            "no token — pass --token or set A2A_REGISTRY_TOKEN / HF_TOKEN")
+    try:
+        from huggingface_hub import HfApi
+    except ImportError:
+        return PublishResult(
+            False, url,
+            "huggingface_hub is not installed (`pip install huggingface_hub`)")
+    repo_id, revision = target
+    try:
+        HfApi(token=token).upload_file(
+            path_or_fileobj=json.dumps(ann.to_dict(), indent=2).encode("utf-8"),
+            path_in_repo=f"{ann.fingerprint}.json",
+            repo_id=repo_id,
+            repo_type="dataset",
+            revision=revision,
+            commit_message=f"a2a announcement {ann.fingerprint}",
+        )
+    except Exception as exc:  # the Hub raises a whole family of exception types
+        return PublishResult(
+            False, url, f"upload failed: {type(exc).__name__}: {exc}")
+    return PublishResult(True, url, "uploaded")

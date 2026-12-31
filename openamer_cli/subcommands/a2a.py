@@ -248,6 +248,17 @@ def _cmd_delegate(args) -> int:
     })
 
 
+def _team_registry_from_config() -> str:
+    """``team.registry_repo`` from config.yaml (empty string when unset)."""
+    try:
+        from openamer_cli.config import load_config_readonly
+        cfg = load_config_readonly() or {}
+        team = cfg.get("team") or {}
+        return str(team.get("registry_repo") or "").strip()
+    except Exception:
+        return ""
+
+
 def _cmd_announce(args) -> int:
     """Create + sign this node's announcement and stage it for publication."""
     ann = registry.sign_announcement(
@@ -261,8 +272,26 @@ def _cmd_announce(args) -> int:
     print(f"  endpoints   : {', '.join(ann.endpoints) or '(none)'}")
     print(f"  capabilities: {', '.join(ann.capabilities) or '(none)'}")
     print(f"  staged      : {out}")
-    print("To publish on GitHub, commit this file to directory/a2a/ in")
-    print("  github.com/openamer/openamer.")
+    ref = (getattr(args, "registry", None) or _team_registry_from_config()).strip()
+    if not ref:
+        print("To publish on GitHub, commit this file to directory/a2a/ in")
+        print("  github.com/openamer/openamer.")
+        return 0
+
+    base = registry.registry_base(ref)
+    print(f"  registry    : {base}")
+    print(f"  target      : {registry.announcement_url(base, ann.fingerprint)}")
+    token = (getattr(args, "token", None)
+             or os.environ.get("A2A_REGISTRY_TOKEN")
+             or os.environ.get("HF_TOKEN")
+             or None)
+    res = registry.publish_announcement(ann, base, token=token)
+    if res.ok:
+        print(f"  published   : {res.url}")
+        return 0
+    print(f"  not uploaded: {res.reason}")
+    print("Commit the staged file to the registry by hand as:")
+    print(f"  {ann.fingerprint}.json  ->  {base}/")
     return 0
 
 
@@ -720,10 +749,16 @@ def build_a2a_parser(subparsers) -> None:
     v.add_argument("sender_pubkey", nargs="?", help="sender public key hex")
     v.set_defaults(func=_cmd_verify)
 
-    an = sub.add_parser("announce", help="Create + sign this node's announcement, stage for GitHub")
+    an = sub.add_parser("announce", help="Create + sign this node's announcement, stage it for a registry")
     an.add_argument("--name", default=None)
     an.add_argument("--endpoints", nargs="*", default=None)
     an.add_argument("--capabilities", nargs="*", default=None)
+    an.add_argument("--registry", default=None,
+                    help="registry to publish to: an https base URL or a Hugging Face "
+                         "dataset id (default: team.registry_repo in config.yaml)")
+    an.add_argument("--token", default=None,
+                    help="bearer token for a private registry "
+                         "(default: $A2A_REGISTRY_TOKEN or $HF_TOKEN)")
     an.set_defaults(func=_cmd_announce)
 
     sf = sub.add_parser("self", help="Print this node's signed announcement (JSON)")

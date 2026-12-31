@@ -110,6 +110,13 @@ openamer a2a announce --name VM --endpoints https://x:9000 --capabilities task.s
 openamer a2a directory <fingerprint>          # fetch + verify a node from the mesh
 ```
 
+A private team can point the same mechanism at a Hugging Face dataset instead:
+`openamer a2a announce --registry owner/team-registry` (or `team.registry_repo`
+in `config.yaml`) uploads the signed `<fingerprint>.json` to the dataset when a
+token with write access is available, and
+`openamer a2a directory <fingerprint> --repo https://huggingface.co/datasets/owner/team-registry`
+reads it back with the same token (`--token`, `$A2A_REGISTRY_TOKEN` or `$HF_TOKEN`).
+
 ## 6. The self-learning loop (the organism learns)
 
 This is the core "superintelligence-capable" step: a node turns a hard-won
