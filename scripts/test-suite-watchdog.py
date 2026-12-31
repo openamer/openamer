@@ -317,6 +317,22 @@ def _sum_summaries(out):
     return f, p, x
 
 
+def _no_tests_ran(out):
+    """True only when the RUNNER itself printed its empty-collection banner.
+
+    The marker has to sit at the start of a line. The suite contains tests for
+    the runner, and their FAILURES output quotes the same sentence indented
+    (``E         === NO TESTS RAN``). A plain substring check over the whole
+    output therefore matched those quoted lines and turned a fully green
+    18_467-test night into "incomplete" (measured 2026-12-31 04:42).
+    """
+    for line in out.splitlines():
+        stripped = line.lstrip()
+        if line is stripped and stripped.startswith("===") and "NO TESTS RAN" in stripped:
+            return True
+    return False
+
+
 # The runner marks a failing file as "✗ tests\path\file.py"; the same glyph also
 # appears as the running counter ("✗ 2]"), so match the path explicitly.
 FAILING_FILE_RE = re.compile(r"✗\s+(tests[\\/][^\s(]+\.py)")
@@ -839,7 +855,7 @@ def main() -> int:
     if not have:
         n_files = n_passed = n_failed = None
     status = ("timeout" if timed_out else "incomplete" if not have or no_verdict
-              or "NO TESTS RAN" in out else "green" if n_failed == 0
+              or _no_tests_ran(out) else "green" if n_failed == 0
               and proc.returncode == 0 else "red")
     # A suite that measures a tree being edited reports the editor's
     # half-written state as a regression. Measured 2026-12-13: the 12:00-13:39
@@ -999,7 +1015,7 @@ def _recheck_failing_files(counts, env, limit=8):
         if not text.strip() and log.is_file():
             text = log.read_text(encoding="utf-8", errors="replace")
         _files, _passed, failed = _sum_summaries(text)
-        verdicts[path] = failed == 0 and "NO TESTS RAN" not in text
+        verdicts[path] = failed == 0 and not _no_tests_ran(text)
     return verdicts
 
 
