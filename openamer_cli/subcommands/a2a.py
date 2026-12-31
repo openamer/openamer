@@ -271,10 +271,20 @@ def _cmd_directory(args) -> int:
     if not args.fingerprint:
         print("Usage: openamer a2a directory <fingerprint>")
         return 2
-    ann = registry.fetch_announcement(args.fingerprint, repo_base=args.repo or registry.REPO_BASE)
-    if ann is None:
+    token = (getattr(args, "token", None)
+             or os.environ.get("A2A_REGISTRY_TOKEN")
+             or os.environ.get("HF_TOKEN")
+             or None)
+    res = registry.fetch_announcement_result(
+        args.fingerprint,
+        repo_base=args.repo or registry.REPO_BASE,
+        token=token,
+    )
+    if res.announcement is None:
         print(f"No verified announcement for {args.fingerprint} in the registry.")
+        print(f"  reason: {res.reason}")
         return 1
+    ann = res.announcement
     print(f"node: {ann.name}")
     print(f"  fingerprint : {ann.fingerprint}")
     print(f"  public key  : {ann.public_key}")
@@ -725,6 +735,9 @@ def build_a2a_parser(subparsers) -> None:
     dc = sub.add_parser("directory", help="Fetch + verify a node from the GitHub mesh directory")
     dc.add_argument("fingerprint", nargs="?", help="node fingerprint")
     dc.add_argument("--repo", default=None, help="registry base URL")
+    dc.add_argument("--token", default=None,
+                    help="bearer token for a private registry "
+                         "(default: $A2A_REGISTRY_TOKEN or $HF_TOKEN)")
     dc.set_defaults(func=_cmd_directory)
 
     aq = sub.add_parser("ask", help="Ask a trusted peer a question (A2A routing)")
