@@ -62,11 +62,19 @@ def _trajectory_file() -> Path:
 
 
 def _load_existing(path: Path) -> set[str]:
-    """Return a set of (session_id, turn) fingerprints already in the dataset."""
+    """Return a set of (session_id, turn) fingerprints already in the dataset.
+
+    The file is appended by a daemon and can carry a torn UTF-8 sequence from an
+    interrupted write (measured 2026-12-31: line 7936 of daemon-trajectories.jsonl
+    raised UnicodeDecodeError at byte 206286847 and killed the whole
+    ``session_to_brain.py --dry-run`` check). Decode with errors="replace" so one
+    corrupt line cannot stop the run; that line still fails json.loads and is
+    skipped by the handler below.
+    """
     existing: set[str] = set()
     if not path.exists():
         return existing
-    with open(path, encoding="utf-8") as f:
+    with open(path, encoding="utf-8", errors="replace") as f:
         for line in f:
             line = line.strip()
             if not line:
