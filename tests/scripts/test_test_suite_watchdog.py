@@ -285,6 +285,22 @@ def test_zero_collected_is_not_green(wd, monkeypatch, tmp_path):
     assert "GREEN" not in log.read_text(encoding="utf-8")
 
 
+def test_quoted_no_tests_ran_line_in_failure_output_stays_green(wd, monkeypatch, tmp_path):
+    """The runner's banner quoted inside a FAILURES block is not the runner's verdict.
+
+    Measured 2026-12-31 04:42: the suite tests its own runner, so pytest prints
+    the banner indented under FAILURES. A substring check over the whole output
+    marked a fully green 18_467-test night "incomplete".
+    """
+    output = LIVE_GREEN + (
+        "\n=================================== FAILURES ===================================\n"
+        "E         === NO TESTS RAN - 0 collected across 1 file. This is NOT a pass. ===\n"
+    )
+    rc, _state, log = _run_main(wd, monkeypatch, tmp_path, output, returncode=0)
+    assert rc == 0
+    assert "GREEN" in log.read_text(encoding="utf-8")
+
+
 def test_failure_attribution_accepts_posix_paths(wd):
     assert wd._summarize_failures("✗ tests/tools/test_mcp_stability.py (19✓ 1✗, 2s)") == ["tests/tools/test_mcp_stability.py  (1 failing)"]
 
