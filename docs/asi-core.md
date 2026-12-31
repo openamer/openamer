@@ -2,7 +2,9 @@
 
 > **Correction, measured 2026-12-22.** Four claims on this page do not survive measurement: the heartbeat state file `memory/asi_heartbeat.json` holds **14** subsystems (not 10); the cron fleet is **175 jobs, 100 enabled** (the heartbeat did not replace 84); the capability audit `capability_inventory.json` reports **26 of 28** working — 1 partial, 0 broken, 1 blocked (not 16/16 proven); and the A2A transport is a **single-node prototype** whose peer set is empty (not a global mesh). The page below is otherwise kept as written on 2026-09-25.
 
-**5 native model tools · one heartbeat over 14 subsystems · 26/28 capabilities working (audit 2026-12-22) · CLI · single-node A2A prototype**
+> **Re-measured 2026-12-31.** `capability_inventory.json` (generated 2026-12-30) reports **25 of 28** working — 2 partial, 0 broken, 1 blocked (`a2a_peers`); `cron/jobs.json` holds **179** jobs, **107** enabled; the local tool server `:8081` reports **12** in-process tools; `tools/asi_core.py` registers **5** `asi_*` model tools; `tools/asi/heartbeat.py` registers **14** subsystems in `_init_subsystems`. The status line and the File Reference table below carry these numbers; the 2026-12-22 blockquote stays as a dated record.
+
+**5 native model tools · one heartbeat over 14 subsystems · 25/28 capabilities working (audit 2026-12-30) · CLI · single-node A2A prototype**
 
 ---
 
@@ -40,7 +42,7 @@ OpenAmer ASI Core is an integrated superintelligence subsystem that runs in-proc
 
 ## ASI Heartbeat
 
-The heartbeat is one loop that ticks **14** subsystems (`memory/asi_heartbeat.json`, measured 2026-12-20) every 5 minutes and executes each subsystem when its cadence is due. The cron fleet still runs alongside it: **175 jobs, 100 enabled**.
+The heartbeat is one loop that ticks **14** subsystems (`memory/asi_heartbeat.json`, measured 2026-12-20) every 5 minutes and executes each subsystem when its cadence is due. The cron fleet still runs alongside it: **179 jobs, 107 enabled** (measured 2026-12-31).
 
 | Subsystem | Cadence | Function |
 |---|---|---|
@@ -143,9 +145,9 @@ openamer asi status
 
 | File | Purpose |
 |---|---|
-| `tools/asi_core.py` | Tool registration (5 tools) |
+| `tools/asi_core.py` | Tool registration (5 `asi_*` tools) |
 | `tools/asi/__init__.py` | Subsystem module imports |
-| `tools/asi/heartbeat.py` | Heartbeat with 10 subsystems |
+| `tools/asi/heartbeat.py` | Heartbeat with 14 subsystems |
 | `tools/asi/{a2a,darwin,swarm,self_model,…}.py` | Subsystem modules |
 | `scripts/asi_heartbeat.py` | Cron entry point |
 | `scripts/a2a_server.py` | A2A mesh protocol server |
