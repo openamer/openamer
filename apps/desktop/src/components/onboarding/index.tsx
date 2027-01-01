@@ -37,6 +37,7 @@ import {
   ProviderRow,
   sortProviders
 } from './providers'
+import { DesktopTeamPanel } from './team-panel'
 
 export {
   FeaturedProviderRow,
@@ -207,6 +208,9 @@ export function DesktopOnboardingOverlay({
   // behind), THEN finalize so the unmount lands after the fade — mirrors the
   // connecting overlay's exit choreography instead of cutting instantly.
   const [leaving, setLeaving] = useState(false)
+  // Optional team step (#522): flipped on from the confirm screen; the panel
+  // replaces the flow panel until Back / Done.
+  const [teamOpen, setTeamOpen] = useState(false)
 
   const finalizeOnboarding = () => {
     if (leaving) {
@@ -296,9 +300,12 @@ export function DesktopOnboardingOverlay({
   // check (configured === false) before showing the picker.
   const ready = onboarding.manual || (enabled && onboarding.configured === false)
   const showPicker = flow.status === 'idle' || flow.status === 'success'
+  // The optional team step (#522) only exists on the confirm screen — it is
+  // opened from there and never replaces the picker.
+  const showTeam = ready && teamOpen && !showPicker
   // The final "you're in" screen drops the card chrome and floats centered on
   // the surface — same bare, cinematic treatment as the connecting overlay.
-  const bare = ready && !showPicker && flow.status === 'confirming_model'
+  const bare = ready && !showPicker && !showTeam && flow.status === 'confirming_model'
 
   return (
     <div
@@ -338,10 +345,18 @@ export function DesktopOnboardingOverlay({
         <div className="grid gap-3 p-5">
           {reason ? <ReasonNotice reason={reason} /> : null}
           {ready ? (
-            showPicker ? (
+            showTeam ? (
+              <DesktopTeamPanel onBack={() => setTeamOpen(false)} onSaved={() => setTeamOpen(false)} />
+            ) : showPicker ? (
               <Picker ctx={ctx} />
             ) : (
-              <FlowPanel ctx={ctx} flow={flow} leaving={leaving} onBegin={finalizeOnboarding} />
+              <FlowPanel
+                ctx={ctx}
+                flow={flow}
+                leaving={leaving}
+                onBegin={finalizeOnboarding}
+                onOpenTeam={() => setTeamOpen(true)}
+              />
             )
           ) : (
             <Preparing boot={boot} />

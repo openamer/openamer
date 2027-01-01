@@ -2722,7 +2722,30 @@ export const en: Translations = {
     price: (input, output) => `${input} in / ${output} out per Mtok`,
     change: 'Change',
     startChatting: 'Begin',
-    docs: provider => `${provider} docs`
+    docs: provider => `${provider} docs`,
+    teamLink: 'Connect a team (Hugging Face) — optional',
+    team: {
+      title: 'Connect a team (Hugging Face) — optional',
+      description:
+        'A team registry is a private Hugging Face dataset where every node publishes a signed announcement. Optional — a single machine works without it.',
+      registryLabel: 'Registry dataset',
+      registryPlaceholder: 'owner/team-registry',
+      registryHint: 'A Hugging Face dataset id (owner/name) or a dataset URL.',
+      invalidRegistry: 'Enter a Hugging Face dataset id (owner/name) or a dataset URL.',
+      nodeNameLabel: 'Node name',
+      nodeNamePlaceholder: 'my-laptop',
+      roleLabel: 'Role',
+      roleNone: 'No role',
+      tokenLabel: 'Hugging Face token',
+      tokenOptional: 'optional',
+      tokenPlaceholder: 'hf_…',
+      tokenHint: 'Saved to the local .env as HF_TOKEN — never into config.yaml.',
+      tokenAlreadySet: 'HF_TOKEN is already set — leave empty to reuse it.',
+      connect: 'Connect team',
+      saveFailed: 'Could not save the team config.',
+      savedTitle: 'Team registry connected',
+      savedHint: 'Publish this node with: openamer a2a announce'
+    }
   },
 
   modelPicker: {
