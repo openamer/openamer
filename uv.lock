@@ -3026,7 +3026,7 @@ wheels = [
 
 [[package]]
 name = "openamer-agent"
-version = "2026.12.31"
+version = "2027.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "certifi" },
