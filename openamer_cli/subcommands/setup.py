@@ -18,12 +18,12 @@ def build_setup_parser(subparsers, *, cmd_setup: Callable) -> None:
         "setup",
         help="Interactive setup wizard",
         description="Configure OpenAmer Agent with an interactive wizard. "
-        "Run a specific section: openamer setup model|tts|terminal|gateway|tools|agent",
+        "Run a specific section: openamer setup model|tts|terminal|gateway|tools|agent|team",
     )
     setup_parser.add_argument(
         "section",
         nargs="?",
-        choices=["model", "tts", "terminal", "gateway", "tools", "agent"],
+        choices=["model", "tts", "terminal", "gateway", "tools", "agent", "team"],
         default=None,
         help="Run a specific setup section instead of the full wizard",
     )

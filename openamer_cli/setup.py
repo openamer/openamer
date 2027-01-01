@@ -2620,6 +2620,172 @@ def _offer_openclaw_migration(openamer_home: Path) -> bool:
 
 
 # =============================================================================
+# Team registry (optional) — a shared node directory on Hugging Face
+# =============================================================================
+
+_TEAM_ROLES = ["denken", "vision", "werkzeug", "training"]
+
+
+def _valid_team_registry(value: str) -> bool:
+    """True for a Hugging Face dataset id (``owner/name``) or dataset URL."""
+    value = (value or "").strip()
+    if not value:
+        return False
+    from openamer_cli.a2a.registry import hf_dataset_target
+
+    if hf_dataset_target(value):
+        return True
+    return bool(
+        re.match(r"^[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*$", value)
+    )
+
+
+def _team_registry_check(repo: str, token: str) -> None:
+    """Best-effort live check: is the token valid, does the dataset exist?
+
+    Never raises: a failed check prints a warning and the wizard continues —
+    the config block is already written and nothing is created without an
+    explicit yes.
+    """
+    try:
+        from huggingface_hub import HfApi
+    except ImportError:
+        print_warning(
+            "huggingface_hub is not installed — skipped the live check "
+            "(pip install huggingface_hub)."
+        )
+        return
+
+    try:
+        api = HfApi(token=token)
+        me = api.whoami()
+    except Exception as exc:
+        print_warning(f"Hugging Face token check failed: {type(exc).__name__}: {exc}")
+        return
+
+    user = me.get("name") if isinstance(me, dict) else None
+    print_success(f"Token accepted — Hugging Face user: {user or '(unknown)'}")
+
+    try:
+        api.repo_info(repo_id=repo, repo_type="dataset")
+    except Exception:
+        if not prompt_yes_no(
+            f"Dataset '{repo}' was not found — create it as a private dataset now?",
+            default=True,
+        ):
+            print_info(
+                f"Create the dataset at https://huggingface.co/datasets/{repo} "
+                "and run 'openamer a2a announce'."
+            )
+            return
+        try:
+            api.create_repo(
+                repo_id=repo, repo_type="dataset", private=True, exist_ok=True
+            )
+        except Exception as exc:
+            print_warning(f"Could not create {repo}: {type(exc).__name__}: {exc}")
+        else:
+            print_success(f"Created private dataset {repo}.")
+    else:
+        print_success(f"Registry dataset found: {repo}")
+
+
+def setup_team(config: dict):
+    """Optional: connect this node to a shared team registry (Hugging Face).
+
+    Writes the ``team:`` block read by ``openamer a2a announce`` — its
+    ``registry_repo`` is the default ``--registry``. Off by default and
+    opt-in only: nothing is created on Hugging Face without an explicit yes.
+    The token comes from ``HF_TOKEN`` / ``A2A_REGISTRY_TOKEN`` (reused when
+    present) or is asked for with hidden input and saved to the local .env —
+    never into config.yaml and never printed back.
+    """
+    print_header("Team (Hugging Face)")
+    print_info("  A team registry is a private Hugging Face dataset where every")
+    print_info("  node publishes a signed announcement (openamer a2a announce).")
+    print_info("  Optional — a single machine works without it.")
+    print()
+
+    team = config.get("team") if isinstance(config.get("team"), dict) else {}
+    current_enabled = bool(team.get("enabled"))
+
+    if not prompt_yes_no(
+        "Connect this node to a team registry (Hugging Face)?",
+        default=current_enabled,
+    ):
+        team_cfg = config.setdefault("team", {})
+        team_cfg["enabled"] = False
+        print_info("Team registry disabled — existing settings kept.")
+        return
+
+    current_repo = str(team.get("registry_repo") or "").strip()
+    repo = prompt("Registry dataset (owner/name)", current_repo).strip()
+    if repo and not _valid_team_registry(repo):
+        print_warning(
+            f"'{repo}' is not a Hugging Face dataset id (owner/name) — "
+            f"keeping '{current_repo or 'none'}'"
+        )
+        repo = current_repo
+    if not repo:
+        print_warning("No registry dataset given — nothing to connect.")
+        return
+
+    import socket
+
+    current_name = str(team.get("node_name") or "").strip() or socket.gethostname()
+    node_name = prompt("Node name", current_name).strip() or current_name
+
+    roles = _TEAM_ROLES + ["(none)"]
+    current_role = str(team.get("role") or "").strip()
+    role_idx = (
+        _TEAM_ROLES.index(current_role)
+        if current_role in _TEAM_ROLES
+        else len(roles) - 1
+    )
+    role_idx = prompt_choice("Node role", roles, default=role_idx)
+    role = _TEAM_ROLES[role_idx] if 0 <= role_idx < len(_TEAM_ROLES) else ""
+
+    token = get_env_value("HF_TOKEN") or get_env_value("A2A_REGISTRY_TOKEN") or ""
+    token_from_env = bool(token)
+    if token_from_env:
+        print_success("Using the existing Hugging Face token (HF_TOKEN).")
+    else:
+        entered = prompt(
+            "Hugging Face token (hidden, empty to skip)", "", password=True
+        ).strip()
+        if entered:
+            token = entered
+        else:
+            print_warning(
+                "No token given — the config is written; 'a2a announce' needs "
+                "HF_TOKEN to upload."
+            )
+
+    config["team"] = {
+        "enabled": True,
+        "registry_repo": repo,
+        "node_name": node_name,
+        "role": role,
+    }
+    print_success(
+        f"Team config set: registry={repo} node={node_name} role={role or '(none)'}"
+    )
+    print_info(f"Next: openamer a2a announce   (publishes to {repo})")
+
+    if not token:
+        return
+
+    if not token_from_env:
+        try:
+            save_env_value("HF_TOKEN", token)
+            print_info("Token saved to the local .env as HF_TOKEN.")
+        except Exception as exc:
+            print_warning(f"Could not save HF_TOKEN to .env: {exc}")
+
+    _team_registry_check(repo, token)
+
+
+# =============================================================================
 # Main Wizard Orchestrator
 # =============================================================================
 
@@ -2630,6 +2796,7 @@ SETUP_SECTIONS = [
     ("gateway", "Messaging Platforms (Gateway)", setup_gateway),
     ("tools", "Tools", setup_tools),
     ("agent", "Agent Settings", setup_agent_settings),
+    ("team", "Team (Hugging Face)", setup_team),
 ]
 
 
@@ -2870,7 +3037,7 @@ def run_setup_wizard(args):
         print_info("Press Enter to keep it, or type a new value to change it.")
         print_info("")
         print_info("Tip: jump straight to a section with 'openamer setup model|terminal|")
-        print_info("     gateway|tools|agent', or fill only missing items with --quick.")
+        print_info("     gateway|tools|agent|team', or fill only missing items with --quick.")
         # Fall through to the "Full Setup — run all sections" block below.
         # --reconfigure is now the default on existing installs; the flag
         # is preserved for backwards compatibility but is a no-op here.
@@ -2942,6 +3109,11 @@ def run_setup_wizard(args):
     # Section 5: Tools
     if not (migration_ran and _skip_configured_section(config, "tools", "Tools")):
         setup_tools(config, first_install=not is_existing)
+
+    # Section 6: Team registry — optional, offered on a first install only.
+    # Returning users who already decided keep their `team:` block untouched.
+    if not is_existing:
+        setup_team(config)
 
     # Save and show summary
     save_config(config)

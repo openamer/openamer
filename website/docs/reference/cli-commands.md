@@ -286,7 +286,7 @@ the full guide, supported languages, and configuration knobs.
 ## `openamer setup`
 
 ```bash
-openamer setup [model|tts|terminal|gateway|tools|agent] [--non-interactive] [--reset] [--quick] [--reconfigure] [--portal]
+openamer setup [model|tts|terminal|gateway|tools|agent|team] [--non-interactive] [--reset] [--quick] [--reconfigure] [--portal]
 ```
 
 **Easiest path:** `openamer setup --portal` — OAuth into your hosted provider and opt into the [Tool Gateway](../user-guide/features/tool-gateway.md) in one shot.
@@ -304,6 +304,7 @@ Jump into one section instead of the full wizard:
 | `gateway` | Messaging platform setup. |
 | `tools` | Enable/disable tools per platform. |
 | `agent` | Agent behavior settings. |
+| `team` | Optional: connect this node to a shared team registry (a private Hugging Face dataset — writes the `team:` block read by `openamer a2a announce`). |
 
 Options:
 

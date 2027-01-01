@@ -40,7 +40,7 @@ openamer chat [flags]
 ### Configuration
 
 ```
-openamer setup [section]      Wizard (model|tts|terminal|gateway|tools|agent)
+openamer setup [section]      Wizard (model|tts|terminal|gateway|tools|agent|team)
 openamer model                Interactive model/provider picker
 openamer fallback [add|remove|list]  Fallback provider chain
 openamer config [show|edit|get|set|unset|path|env-path|check|migrate]
