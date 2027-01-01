@@ -29,18 +29,14 @@ describe('linuxPackageDownloadUrl', () => {
 describe('linuxPackageInstallArgs', () => {
   it('reinstalls a deb with dpkg -i and an rpm with rpm -U', () => {
     expect(linuxPackageInstallArgs('deb', '/tmp/x.deb')).toEqual(['dpkg', '-i', '/tmp/x.deb'])
-    expect(linuxPackageInstallArgs('rpm', '/tmp/x.rpm')).toEqual([
-      'rpm',
-      '-U',
-      '--replacepkgs',
-      '/tmp/x.rpm'
-    ])
+    expect(linuxPackageInstallArgs('rpm', '/tmp/x.rpm')).toEqual(['rpm', '-U', '--replacepkgs', '/tmp/x.rpm'])
   })
 })
 
 describe('detectLinuxPackageKind', () => {
   it('asks dpkg-query first and falls back to rpm', () => {
     const calls: string[] = []
+
     const run = (command: string) => {
       calls.push(command)
 

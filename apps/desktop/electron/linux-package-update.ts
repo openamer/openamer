@@ -16,9 +16,7 @@ import { releaseTagForVersion } from './linux-appimage-update'
 type LinuxPackageKind = 'deb' | 'rpm'
 
 function linuxPackageAssetName(version: string, kind: LinuxPackageKind): string {
-  return kind === 'deb'
-    ? `OpenAmer-${version}-linux-amd64.deb`
-    : `OpenAmer-${version}-linux-x86_64.rpm`
+  return kind === 'deb' ? `OpenAmer-${version}-linux-amd64.deb` : `OpenAmer-${version}-linux-x86_64.rpm`
 }
 
 function linuxPackageDownloadUrl(version: string, kind: LinuxPackageKind): string {
