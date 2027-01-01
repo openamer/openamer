@@ -2068,6 +2068,28 @@ export interface Translations {
     change: string
     startChatting: string
     docs: (provider: string) => string
+    teamLink: string
+    team: {
+      title: string
+      description: string
+      registryLabel: string
+      registryPlaceholder: string
+      registryHint: string
+      invalidRegistry: string
+      nodeNameLabel: string
+      nodeNamePlaceholder: string
+      roleLabel: string
+      roleNone: string
+      tokenLabel: string
+      tokenOptional: string
+      tokenPlaceholder: string
+      tokenHint: string
+      tokenAlreadySet: string
+      connect: string
+      saveFailed: string
+      savedTitle: string
+      savedHint: string
+    }
   }
 
   modelPicker: {

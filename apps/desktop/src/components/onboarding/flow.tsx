@@ -29,12 +29,14 @@ export function FlowPanel({
   ctx,
   flow,
   leaving,
-  onBegin
+  onBegin,
+  onOpenTeam
 }: {
   ctx: OnboardingContext
   flow: OnboardingFlow
   leaving: boolean
   onBegin: () => void
+  onOpenTeam?: () => void
 }) {
   const { t } = useI18n()
   const title = 'provider' in flow && flow.provider ? providerTitle(flow.provider) : ''
@@ -52,7 +54,15 @@ export function FlowPanel({
   }
 
   if (flow.status === 'confirming_model') {
-    return <ConfirmingModelPanel flow={flow} leaving={leaving} onBegin={onBegin} profile={ctx.profile} />
+    return (
+      <ConfirmingModelPanel
+        flow={flow}
+        leaving={leaving}
+        onBegin={onBegin}
+        onOpenTeam={onOpenTeam}
+        profile={ctx.profile}
+      />
+    )
   }
 
   if (flow.status === 'error') {
@@ -218,11 +228,13 @@ function ConfirmingModelPanel({
   flow,
   leaving,
   onBegin,
+  onOpenTeam,
   profile
 }: {
   flow: Extract<OnboardingFlow, { status: 'confirming_model' }>
   leaving: boolean
   onBegin: () => void
+  onOpenTeam?: () => void
   profile?: string
 }) {
   const { t } = useI18n()
@@ -306,6 +318,23 @@ function ConfirmingModelPanel({
           onClick={onBegin}
         />
       </div>
+
+      {/* Optional team step (#522): offered once on the confirm screen; the
+          panel writes the same `team:` block as `openamer setup team`. */}
+      {onOpenTeam ? (
+        <Button
+          className={cn(
+            '-mt-4 text-xs transition duration-[360ms] ease-out',
+            leaving ? 'pointer-events-none opacity-0' : 'opacity-100'
+          )}
+          disabled={flow.saving || leaving}
+          onClick={onOpenTeam}
+          size="inline"
+          variant="text"
+        >
+          {t.onboarding.teamLink}
+        </Button>
+      ) : null}
 
       {/*
         ModelPickerDialog defaults to z-130 on its content, which renders
