@@ -2201,7 +2201,7 @@ def get_model_context_length(
           cache fallback with suffix/version normalisation.  Only
           portal-derived values are persisted to disk.
        c. Codex OAuth /models probe
-       d. GMI /models endpoint
+       d. GMI and AI API (aiapi.network) /models endpoints
        e. Ollama native /api/show probe (any base_url, provider-agnostic)
        f. models.dev registry lookup (with :cloud/-cloud suffix fallback)
     6. OpenRouter live API metadata (Kimi-family 32k guard)
@@ -2553,8 +2553,8 @@ def get_model_context_length(
             if base_url and codex_source == "live":
                 save_context_length(model, base_url, codex_ctx)
             return codex_ctx
-    if effective_provider == "gmi" and base_url:
-        # GMI exposes authoritative context_length via /models, but it is not
+    if effective_provider in {"gmi", "aiapi-network"} and base_url:
+        # These expose authoritative context_length via /models, but are not
         # in models.dev yet. Preserve that higher-fidelity endpoint lookup.
         ctx = _resolve_endpoint_context_length(model, base_url, api_key=api_key)
         if ctx is not None:

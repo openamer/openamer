@@ -111,6 +111,7 @@ Good defaults:
 | **Arcee AI** | Trinity models | Set `ARCEEAI_API_KEY` |
 | **GMI Cloud** | Multi-model direct API | Set `GMI_API_KEY` |
 | **DemonRoute** | Anonymous OpenAI-compatible API for uncensored open-weight models | Set `DEMONROUTE_API_KEY` |
+| **AI API (aiapi.network)** | Prepaid OpenAI-compatible API for models from several labs | Set `AIAPI_NETWORK_API_KEY` |
 | **MiniMax (OAuth)** | MiniMax frontier model via browser OAuth — no API key needed (model name in `openamer_cli/models.py` may change between releases) | `openamer model` → MiniMax (OAuth) |
 | **MiniMax** | International MiniMax endpoint | Set `MINIMAX_API_KEY` |
 | **MiniMax China** | China-region MiniMax endpoint | Set `MINIMAX_CN_API_KEY` |

@@ -28,6 +28,7 @@ You need at least one way to connect to an LLM. Use `openamer model` to switch p
 | **Arcee AI** | `ARCEEAI_API_KEY` in `~/.openamer/.env` (provider: `arcee`; aliases: `arcee-ai`, `arceeai`) |
 | **GMI Cloud** | `GMI_API_KEY` in `~/.openamer/.env` (provider: `gmi`; aliases: `gmi-cloud`, `gmicloud`) |
 | **DemonRoute** | `DEMONROUTE_API_KEY` in `~/.openamer/.env` (provider: `demonroute`; alias: `demon-route`) |
+| **AI API (aiapi.network)** | `AIAPI_NETWORK_API_KEY` in `~/.openamer/.env` (provider: `aiapi-network`; alias: `aiapi`) |
 | **MiniMax** | `MINIMAX_API_KEY` in `~/.openamer/.env` (provider: `minimax`) |
 | **MiniMax China** | `MINIMAX_CN_API_KEY` in `~/.openamer/.env` (provider: `minimax-cn`) |
 | **xAI (Grok) — Responses API** | `XAI_API_KEY` in `~/.openamer/.env` (provider: `xai`) |
@@ -542,6 +543,25 @@ model:
 The base URL can be overridden with `DEMONROUTE_BASE_URL` (default: `https://api.demonroute.com/v1`).
 
 The default model clears the agent's 64,000-token minimum context with a 1,000,000-token window.
+
+### AI API (aiapi.network)
+
+Models from several labs via [AI API](https://aiapi.network) — prepaid OpenAI-compatible API, API key authentication.
+
+```bash
+# AI API (aiapi.network)
+openamer chat --provider aiapi-network --model glm-5.3-flash
+# Requires: AIAPI_NETWORK_API_KEY in ~/.openamer/.env
+```
+
+Or set it permanently in `config.yaml`:
+```yaml
+model:
+  provider: "aiapi-network"
+  default: "glm-5.3-flash"
+```
+
+Create a key at [aiapi.network/keys](https://aiapi.network/keys). The base URL can be overridden with `AIAPI_NETWORK_BASE_URL` (default: `https://api.aiapi.network/v1`).
 
 ### StepFun
 
