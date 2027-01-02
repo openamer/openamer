@@ -15,6 +15,8 @@ the tag onto main HEAD before it emits `sha` for the installer jobs.
 from __future__ import annotations
 
 import importlib.util
+import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -122,3 +124,36 @@ def test_repoint_only_ever_targets_main_head() -> None:
 
     assert 'git("fetch", "origin", "main")' in body
     assert 'git("rev-parse", "origin/main")' in body
+
+
+def test_ci_state_for_commit_survives_the_workflow_invocation() -> None:
+    """`python scripts/daily-release.py` puts scripts/, not the repo root, on
+    sys.path — that is how release-daily.yml starts the script. Measured
+    2026-12-31 .. 2027-01-02: the scheduled (noop) run crashed there with
+    `ModuleNotFoundError: No module named 'openamer_cli'` three days in a row
+    while the workflow_dispatch run passed, because it never took the noop
+    path and never reached ci_state_for_commit.
+
+    Run the deferred import in a child interpreter whose sys.path looks like
+    the script's own (no repo root), with the network stubbed out. `-S` and a
+    stripped PYTHONPATH keep a developer's editable install / PYTHONPATH from
+    hiding the failure the CI runner saw.
+    """
+    code = "\n".join(
+        [
+            "import importlib.util, sys",
+            f"sys.path[:] = [{str(SCRIPT.parent)!r}] + "
+            f"[p for p in sys.path if p not in ('', {str(REPO_ROOT)!r})]",
+            f"spec = importlib.util.spec_from_file_location('daily_release', {str(SCRIPT)!r})",
+            "m = importlib.util.module_from_spec(spec)",
+            "spec.loader.exec_module(m)",
+            "m._gh_json = lambda *a, **k: {'workflow_runs': []}",
+            "print('state=' + m.ci_state_for_commit('openamer/openamer', '0' * 40))",
+        ]
+    )
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    proc = subprocess.run(
+        [sys.executable, "-S", "-c", code], capture_output=True, text=True, env=env
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert "state=missing" in proc.stdout

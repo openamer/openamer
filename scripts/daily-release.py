@@ -25,6 +25,14 @@ from datetime import datetime
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+# `python scripts/daily-release.py` — how .github/workflows/release-daily.yml
+# starts this file — puts scripts/ (not the repo root) on sys.path, so the
+# deferred `from openamer_cli.release_provenance import evaluate_ci` inside
+# ci_state_for_commit raised ModuleNotFoundError on every scheduled, already-
+# released (noop) run: three in a row, 2026-12-31 .. 2027-01-02, while the
+# early workflow_dispatch run kept passing because it never took the noop path.
+# Same one-liner the sibling scripts/verify-release-source.py already carries.
+sys.path.insert(0, str(REPO_ROOT))
 VERSION_FILE = REPO_ROOT / "openamer_cli" / "__init__.py"
 PYPROJECT_FILE = REPO_ROOT / "pyproject.toml"
 DESKTOP_PKG = REPO_ROOT / "apps" / "desktop" / "package.json"
