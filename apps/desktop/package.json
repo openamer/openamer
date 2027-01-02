@@ -2,7 +2,7 @@
   "name": "openamer",
   "productName": "OpenAmer",
   "private": true,
-  "version": "2027.01.01",
+  "version": "2027.01.02",
   "license": "Apache-2.0",
   "description": "Native desktop shell for OpenAmer Agent.",
   "author": "Damir Šaćirović",
