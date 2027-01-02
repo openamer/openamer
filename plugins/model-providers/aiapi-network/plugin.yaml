@@ -1,0 +1,5 @@
+name: aiapi-network-provider
+kind: model-provider
+version: 1.0.0
+description: AI API (aiapi.network) — models from several labs, OpenAI-compatible
+author: deepa-wagent

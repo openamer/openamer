@@ -443,6 +443,12 @@ _PROVIDER_MODELS: dict[str, list[str]] = {
         "qwen3.8-max-uncensored",
         "deepseek-v4-pro-uncensored",
     ],
+    "aiapi-network": [
+        # Mirrors plugins/model-providers/aiapi-network fallback_models.
+        "glm-5.3-flash",
+        "glm-5.4",
+        "gpt-6.1-terra",
+    ],
     "opencode-zen": [
         "kimi-k2.5",
         "kimi-k2.6",
@@ -1300,6 +1306,7 @@ _PROVIDER_ALIASES = {
     "gmi-cloud": "gmi",
     "gmicloud": "gmi",
     "demon-route": "demonroute",
+    "aiapi": "aiapi-network",
     "fireworks-ai": "fireworks",
     "fw": "fireworks",
     "minimax-china": "minimax-cn",
