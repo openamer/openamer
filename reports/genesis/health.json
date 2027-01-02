@@ -1,6 +1,6 @@
 {
- "measured_at": 1798844624.5052288,
- "measured_at_iso": "2027-01-02T00:03:44+0100",
+ "measured_at": 1798858934.038825,
+ "measured_at_iso": "2027-01-02T04:02:14+0100",
  "constitution": {
   "ok": true,
   "version": 1,
@@ -11,8 +11,8 @@
  },
  "restricted": false,
  "runtime_state": {
-  "measured_at_iso": "2027-01-01T23:50:43",
-  "aged_seconds": 781.0,
+  "measured_at_iso": "2027-01-02T03:52:02",
+  "aged_seconds": 611.4,
   "levels": {
    "partial": 7,
    "gated": 12,
