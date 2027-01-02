@@ -1,6 +1,6 @@
 # Genesis Health
 
-measured: 2027-01-02T04:02:14+0100
+measured: 2027-01-02T12:03:25+0100
 
 - constitution: OK -- v0001, 24 directives, hash `8d111d0689f8`
 - restricted mode: False
