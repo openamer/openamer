@@ -28,6 +28,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 VERSION_FILE = REPO_ROOT / "openamer_cli" / "__init__.py"
 PYPROJECT_FILE = REPO_ROOT / "pyproject.toml"
 DESKTOP_PKG = REPO_ROOT / "apps" / "desktop" / "package.json"
+DOCS_INDEX = REPO_ROOT / "docs" / "index.html"
 REPO_URL = "https://github.com/openamer/openamer"
 
 
@@ -60,6 +61,7 @@ def update_version_files(vernum: str, date_str: str) -> None:
     import re as _re
 
     version = date_str if _re.fullmatch(r"\d+\.\d+\.\d+", date_str) else vernum
+    previous = current_version()
     content = VERSION_FILE.read_text(encoding="utf-8")
     content = re.sub(r'__version__\s*=\s*"[^"]+"', f'__version__ = "{version}"', content)
     content = re.sub(
@@ -77,6 +79,17 @@ def update_version_files(vernum: str, date_str: str) -> None:
         dkg = DESKTOP_PKG.read_text(encoding="utf-8")
         dkg = re.sub(r'("version"\s*:\s*)"[^"]+"', rf'\g<1>"{version}"', dkg, count=1)
         DESKTOP_PKG.write_text(dkg, encoding="utf-8")
+
+    # The landing page shows the released version in the hero pill and in the
+    # terminal mock ("· v2026.12.31"). Left manual, it went stale within a day
+    # (three fix PRs in five days: 2026-12-29, 2026-12-31, 2027-01-02), so the
+    # bump that the release already makes in every other version field carries
+    # this one too. Only the "v<previous>" token is rewritten.
+    if DOCS_INDEX.exists() and previous and previous != version:
+        html = DOCS_INDEX.read_text(encoding="utf-8")
+        bumped = re.sub(rf"v{re.escape(previous)}(?![\w.])", f"v{version}", html)
+        if bumped != html:
+            DOCS_INDEX.write_text(bumped, encoding="utf-8")
 
 
 def git(*args: str) -> subprocess.CompletedProcess:
