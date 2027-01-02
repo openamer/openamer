@@ -44,9 +44,17 @@ def dr(monkeypatch, tmp_path):
     (desk / "package.json").write_text(
         '{\n  "name": "openamer",\n  "version": "0.0.1"\n}\n', encoding="utf-8"
     )
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "index.html").write_text(
+        '<span class="pill">Open source · Apache-2.0 <em>· v0.0.1</em></span>\n'
+        '<div class="row">◆ OpenAmer <span>v0.0.1 · provider: local · tools: 126</span></div>\n'
+        '<span>not a version: v0.0.10 and v0.0.1x</span>\n',
+        encoding="utf-8",
+    )
     monkeypatch.setattr(mod, "VERSION_FILE", pkg / "__init__.py")
     monkeypatch.setattr(mod, "PYPROJECT_FILE", tmp_path / "pyproject.toml")
     monkeypatch.setattr(mod, "DESKTOP_PKG", desk / "package.json")
+    monkeypatch.setattr(mod, "DOCS_INDEX", tmp_path / "docs" / "index.html")
     return mod
 
 
@@ -88,6 +96,19 @@ def test_version_is_pep440_parseable(dr, tmp_path):
     m = re.search(r'__version__\s*=\s*"([^"]+)"', t["init"]).group(1)
     parsed = str(pv.Version(m))
     assert parsed == m, f"PEP-440 failed to round-trip {m!r} -> {parsed!r}"
+
+
+def test_landing_page_version_follows_the_bump(dr, tmp_path):
+    """The hero pill and the terminal mock in docs/index.html carry the
+    version. Left manual they went stale within a day (fix PRs on 12-29,
+    12-31, 01-02), so the same bump that writes the other version fields
+    must write these two."""
+    dr.update_version_files("260816", "2026.8.16")
+    html = (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
+    assert html.count("v2026.8.16") == 2
+    assert "· v0.0.1<" not in html
+    # tokens that merely share the prefix must survive
+    assert "v0.0.10 and v0.0.1x" in html
 
 
 def test_tag_stays_compact_but_version_is_dotted(dr):
