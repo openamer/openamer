@@ -149,12 +149,25 @@ jobs:
       - name: Apply patch and push to bot branch
         env:
           BOT_BRANCH: bot/js-autofix
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
 
           # Empty patch = nothing to do.
           if [ ! -s "$RUNNER_TEMP/js-fix.patch" ]; then
             echo "Patch is empty. No fixes to apply."
+            exit 0
+          fi
+
+          # A token-authored PR cannot merge itself in this repository:
+          # allow_auto_merge=false, branch protection requires 1 approving
+          # review and 14 status checks, and a PR authored by GITHUB_TOKEN
+          # starts no workflow runs. Measured 2027-01-02: 28 PRs titled
+          # "fmt(js): `npm run fix` auto-fix" were opened and 0 merged --
+          # every one closed unmerged. So unless the repository allows
+          # auto-merge, skip the push: no branch, no orphan PR.
+          if [ "$(gh api "repos/${{ github.repository }}" --jq '.allow_auto_merge')" != "true" ]; then
+            echo "::warning::allow_auto_merge is false for this repository — not opening an auto-fix PR (measured 2027-01-02: 28 opened, 0 merged). Run \`npm run fix\` locally; the patch is kept for 1 day as the js-fix-patch artifact of this run."
             exit 0
           fi
 
